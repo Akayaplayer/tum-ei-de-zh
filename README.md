@@ -3,6 +3,7 @@
 面向德语授课的电气工程与信息技术课程。覆盖电路、数字技术、半导体、计算机技术、编程和数学。非 TUM 官方项目。
 
 [浏览和编辑词条](terms.tsv) · [贡献指南](CONTRIBUTING.md) · [AI 协作规范](AGENTS.md) · [下载 macOS 专业版](https://github.com/dingyuanda44-a11y/tum-ei-de-zh/releases/latest)
+
 <img width="363" height="231" alt="image" src="https://github.com/user-attachments/assets/2a7e7f58-08aa-49f1-976c-61e889799867" />
 
 
