@@ -834,7 +834,7 @@ Spannungsmessung	Spannungsmessungen	电路理论	电压测量		die
 Strommessung	Strommessungen	电路理论	电流测量		die
 Spannungsmesser	Spannungsmesser	电路理论	电压表	Spannungsmessers	der
 Strommesser	Strommesser	电路理论	电流表	Strommessers	der
-Newton-Raphson-Verfahren	Newton-Raphson-Verfahren	电路理论	牛顿-拉弗森法，迭代求解非线性方程	Newton-Raphson-Verfahrens	das
+Newton-Raphson-Verfahren	Newton-Raphson-Verfahren	电路理论	牛顿-拉弗森法，迭代求解非线性方程	Newton-Raphson-Verfahrens|Newton-Raphson	das
 Newton-Verfahren	Newton-Verfahren	电路理论	牛顿法	Newton-Verfahrens	das
 Fixpunkt	Fixpunkte	电路理论	不动点；固定点	Fixpunktes|Fixpunkts	der
 Iterationsschritt	Iterationsschritte	电路理论	迭代步骤	Iterationsschritts|Iterationsschrittes	der
@@ -905,7 +905,7 @@ planar	-	电路理论	平面的，可画在平面上而支路不相交的	planar
 zusammenhängend	-	电路理论	连通的；相互关联的	zusammenhängende|zusammenhängenden|zusammenhängender|zusammenhängendes|zusammenhängendem	
 sinusförmig	-	电路理论	正弦形的	sinusförmige|sinusförmigen|sinusförmiger|sinusförmiges|sinusförmigem	
 eingeschwungen	-	电路理论	达到稳态的	eingeschwungene|eingeschwungenen|eingeschwungener|eingeschwungenes|eingeschwungenem	
-stationär	-	电路理论	稳态的，静止的	stationäre|stationären|stationärer|stationäres|stationärem	
+stationär	-	电路理论	稳态的，静止的；stationärer Punkt 驻点，导数为零的点	stationäre|stationären|stationärer|stationäres|stationärem	
 transient	-	电路理论	瞬态的，暂态的	transiente|transienten|transienter|transientes|transientem	
 konzentriert	-	电路理论	集总的；集中的；浓的	konzentrierte|konzentrierten|konzentrierter|konzentriertes|konzentriertem	
 schiefsymmetrisch	-	电路理论	斜对称的，反对称的	schiefsymmetrische|schiefsymmetrischen|schiefsymmetrischer|schiefsymmetrisches|schiefsymmetrischem	
@@ -1581,7 +1581,7 @@ Rückgabetyp	Rückgabetypen	编程	返回类型	Rückgabetyps	der
 Parameter	Parameter	编程	参数	Parameters	der
 Parameterübergabe	Parameterübergaben	编程	参数传递		die
 Parameterliste	Parameterlisten	编程	参数列表		die
-Argument	Argumente	编程	实参，自变量；论据	Argumentes|Arguments	das
+Argument	Argumente	编程	实参，自变量；（复数的）辐角；论据	Argumentes|Arguments	das
 Aufruf	Aufrufe	编程	调用	Aufrufs|Aufrufes	der
 Aufrufer	Aufrufer	编程	调用者	Aufrufers	der
 Aufrufkonvention	Aufrufkonventionen	编程	调用约定		die
@@ -1662,7 +1662,7 @@ Vergleichsoperator	Vergleichsoperatoren	编程	比较运算符	Vergleichsoperato
 Schiebeoperator	Schiebeoperatoren	编程	移位运算符	Schiebeoperators|Schiebe-Operator|Schiebe-Operatoren|Schiebe-Operators	der
 Divisionsrest	Divisionsreste	编程	余数	Divisionsrests|Divisionsrestes|Divisions-Rest|Divisions-Resten|Divisions-Restes|Divisions-Rests|Divisions-Reste	der
 Ganzzahldivision	Ganzzahldivisionen	编程	整数除法	Ganzzahl-Division|Ganzzahl-Divisionen	die
-Operatorrangfolge	Operatorrangfolgen	编程	运算符优先级		die
+Operatorrangfolge	Operatorrangfolgen	编程	运算符优先级	Operatorrang|Operatorrangs|Operatorranges	die
 Rangfolge	Rangfolgen	编程	优先级，次序		die
 Assoziativität	-	编程	结合性		die
 Auswertungsreihenfolge	Auswertungsreihenfolgen	编程	求值顺序		die
@@ -4170,7 +4170,7 @@ Aktion	Aktionen	课程基础词汇	动作，操作		die
 Logik	-	课程基础词汇	逻辑		die
 Modell	Modelle	课程基础词汇	模型	Modells	das
 Modellierung	Modellierungen	课程基础词汇	建模		die
-Rolle	Rollen	课程基础词汇	作用，角色；滚轮		die
+Rolle	Rollen	课程基础词汇	作用，角色；滚轮；人名，如 Satz von Rolle 罗尔定理		die
 Computer	Computer	课程基础词汇	计算机	Computers	der
 Typ	Typen	课程基础词汇	类型	Typs	der
 Komma	Kommas	课程基础词汇	小数点（德语数字中以逗号表示）；逗号		das
@@ -4499,7 +4499,7 @@ Zweipolschaltung	Zweipolschaltungen	电路理论	二端电路		die
 Zweipolkennlinie	Zweipolkennlinien	电路理论	二端元件的特性曲线		die
 Elementarzweipol	Elementarzweipole	电路理论	基本二端元件	Elementarzweipols	der
 Norton-Ersatzzweipol	Norton-Ersatzzweipole	电路理论	诺顿等效二端网络，电流源并联内阻	Norton-Ersatzzweipols	der
-Mayer-Norton-Ersatzschaltbild	Mayer-Norton-Ersatzschaltbilder	电路理论	诺顿等效电路，电流源并联内阻	Mayer-Norton-Ersatzschaltbildes|Mayer-Norton-Ersatzschaltbilds	das
+Mayer-Norton-Ersatzschaltbild	Mayer-Norton-Ersatzschaltbilder	电路理论	诺顿等效电路，电流源并联内阻	Mayer-Norton-Ersatzschaltbildes|Mayer-Norton-Ersatzschaltbilds|Mayer-Norton	das
 Thevenin-Ersatzschaltbild	Thevenin-Ersatzschaltbilder	电路理论	戴维南等效电路，电压源串联内阻	Thevenin-Ersatzschaltbildes|Thevenin-Ersatzschaltbilds	das
 Richtungspfeil	Richtungspfeile	电路理论	参考方向箭头	Richtungspfeils|Richtungspfeiles	der
 Pfeilrichtung	Pfeilrichtungen	电路理论	箭头方向		die
@@ -6881,3 +6881,92 @@ schmalbandig	-	信号处理	窄带的	schmalbandige|schmalbandigen|schmalbandige
 rauschäquivalent	-	光电子学	噪声等效的，如 rauschäquivalente Leistung（噪声等效功率）	rauschäquivalente|rauschäquivalenten|rauschäquivalenter|rauschäquivalentes|rauschäquivalentem	
 photovoltaisch	-	光电子学	光伏的	photovoltaische|photovoltaischen|photovoltaischer|photovoltaisches|photovoltaischem|fotovoltaisch|fotovoltaische|fotovoltaischen|fotovoltaischer|fotovoltaisches|fotovoltaischem	
 photogeneriert	-	光电子学	光生的，由光照产生的	photogenerierte|photogenerierten|photogenerierter|photogeneriertes|photogeneriertem|fotogeneriert|fotogenerierte|fotogenerierten|fotogenerierter|fotogeneriertes|fotogeneriertem	
+Mengendiagramm	Mengendiagramme	数学	集合图，文氏图	Mengendiagramms	das
+Mengenlehre	-	数学	集合论		die
+Grundbegriff	Grundbegriffe	学术德语	基本概念	Grundbegriffs|Grundbegriffes	der
+Grundobjekt	Grundobjekte	数学	基本对象，理论中不再加以定义的对象	Grundobjekts|Grundobjektes	das
+Grundoperation	Grundoperationen	数学	基本运算		die
+Axiomensystem	Axiomensysteme	数学	公理系统	Axiomensystems	das
+Vollständigkeitsaxiom	Vollständigkeitsaxiome	分析	完备性公理：实数中有上界的非空集合必有上确界	Vollständigkeitsaxioms	das
+Nachfolger	Nachfolger	数学	后继，后继数；后继结点	Nachfolgers	der
+Theorem	Theoreme	数学	定理	Theorems	das
+Vermutung	Vermutungen	数学	猜想；推测		die
+Nachweis	Nachweise	学术德语	证明，验证；检测	Nachweises	der
+Beweisskizze	Beweisskizzen	数学	证明概要		die
+Gegenteil	Gegenteile	学术德语	反面，相反的情况	Gegenteils|Gegenteiles	das
+Dezimalbruch	Dezimalbrüche	数学	小数，十进制小数；periodischer Dezimalbruch 循环小数	Dezimalbruchs|Dezimalbruches	der
+Bruchzahl	Bruchzahlen	数学	分数		die
+Wurzelbegriff	Wurzelbegriffe	数学	方根的概念	Wurzelbegriffs|Wurzelbegriffes	der
+Unendlichkeit	-	数学	无穷，无限性		die
+Ordnungsrelation	Ordnungsrelationen	数学	序关系		die
+Ungleichungsrelation	Ungleichungsrelationen	数学	不等关系		die
+Transitivität	-	数学	传递性		die
+Zahlenpaar	Zahlenpaare	数学	数对	Zahlenpaares|Zahlenpaars	das
+Paar	Paare	数学	对，一对；geordnetes Paar 有序对	Paares|Paars	das
+Glied	Glieder	数学	项，数列或级数中的一项；环节，单元	Glieds|Gliedes	das
+Grad	Grade	数学	次数，多项式的次数；度（角度、温度）；程度	Grads|Grades	der
+Polynomgrad	Polynomgrade	数学	多项式的次数	Polynomgrads|Polynomgrades	der
+Laufindex	Laufindizes	数学	求和指标，循环下标	Laufindexes|laufender Index|laufenden Index|laufende Index	der
+Indexumbenennung	Indexumbenennungen	数学	更换求和指标的名称		die
+Kreislinie	Kreislinien	数学	圆周		die
+Kreiszahl	-	数学	圆周率 π		die
+Kreisscheibe	Kreisscheiben	分析	圆盘；offene Kreisscheibe 开圆盘		die
+Kreissektor	Kreissektoren	数学	扇形	Kreissektors	der
+Sektor	Sektoren	数学	扇形；区段，扇区	Sektors	der
+Bogenlänge	Bogenlängen	数学	弧长		die
+Bogenmaß	Bogenmaße	数学	弧度制，弧度	Bogenmaßes	das
+Winkelmaß	Winkelmaße	数学	角的度量	Winkelmaßes	das
+Uhrzeigersinn	-	数学	顺时针方向；gegen den Uhrzeigersinn 逆时针	Uhrzeigersinns|Uhrzeigersinnes	der
+Periodizität	Periodizitäten	数学	周期性		die
+Koordinatenebene	Koordinatenebenen	数学	坐标平面		die
+x-Achse	x-Achsen	数学	x 轴，横轴		die
+y-Achse	y-Achsen	数学	y 轴，纵轴		die
+Zentrum	Zentren	数学	中心；圆心，幂级数的展开中心	Zentrums	das
+Strahl	Strahlen	数学	射线；光束，射束	Strahls|Strahles	der
+Satz des Pythagoras	-	数学	勾股定理	Satzes des Pythagoras|Pythagoras	der
+Logarithmusfunktion	Logarithmusfunktionen	数学	对数函数		die
+ln	-	数学	自然对数，以 e 为底的对数		
+Pyramide	Pyramiden	数学	棱锥；金字塔		die
+Epsilon-Umgebung	Epsilon-Umgebungen	分析	ε 邻域，与给定点距离小于 ε 的点的集合		die
+Monotoniebestimmung	Monotoniebestimmungen	分析	单调性的判定		die
+Satz von Bolzano-Weierstraß	-	分析	波尔查诺—魏尔斯特拉斯定理：有界数列必有收敛子列	Satzes von Bolzano-Weierstraß|Bolzano-Weierstraß	der
+Vergleichsreihe	Vergleichsreihen	分析	比较级数，用于比较判别法		die
+Quotientenfolge	Quotientenfolgen	分析	相邻两项之比构成的数列		die
+Dirichlet-Kriterium	Dirichlet-Kriterien	分析	狄利克雷判别法	Dirichlet-Kriteriums	das
+Limes superior	-	分析	上极限，数列最大的聚点	limsup|lim sup|Superior	der
+Limes inferior	-	分析	下极限，数列最小的聚点	liminf|lim inf|Inferior	der
+Gaußklammer	Gaußklammern	数学	高斯取整函数，不超过 x 的最大整数	Gauß-Klammer|Gauß-Klammern	die
+Fortsetzung	Fortsetzungen	分析	延拓；stetige Fortsetzung 连续延拓；继续，后续		die
+Zwischenwert	Zwischenwerte	分析	中间值，介值	Zwischenwerts|Zwischenwertes	der
+Nullstellentest	Nullstellentests	分析	零点存在性判定		der
+Summenregel	Summenregeln	分析	和的求导法则		die
+Satz von Rolle	-	分析	罗尔定理：区间两端函数值相等的可导函数，内部至少有一个驻点	Satzes von Rolle	der
+Kandidat	Kandidaten	学术德语	候选对象，如可能的极值点；候选人		der
+Krümmungsrichtung	Krümmungsrichtungen	分析	弯曲方向，曲线的凹凸方向		die
+Bijektion	Bijektionen	数学	双射，一一对应		die
+Dimensionierung	Dimensionierungen	电路理论	参数设计，确定元件的数值；尺寸设计		die
+Analyseverfahren	Analyseverfahren	电路理论	分析方法	Analyseverfahrens	das
+Baumprinzip	Baumprinzipien	电路理论	树方法，用树选取独立的 KCL 和 KVL 方程	Baumprinzips	das
+Teilast	Teiläste	电路理论	支路的一部分，子支路	Teilasts|Teilastes	der
+Satz von Tellegen	-	电路理论	特勒根定理：支路电压向量与支路电流向量正交	Satzes von Tellegen|Tellegen	der
+Geltungsbereich	Geltungsbereiche	学术德语	适用范围；作用域	Geltungsbereichs|Geltungsbereiches	der
+axiomatisch	-	数学	公理化的，公理的	axiomatische|axiomatischen|axiomatischer|axiomatisches|axiomatischem	
+einleuchtend	-	学术德语	显而易见的，容易理解的	einleuchtende|einleuchtenden|einleuchtender|einleuchtendes|einleuchtendem|einleuchtendere|einleuchtenderen|einleuchtenderer|einleuchtenderes|einleuchtenderem|einleuchtendste|einleuchtendsten|einleuchtendster|einleuchtendstes|einleuchtendstem	
+natürlich	-	数学	自然的；natürliche Zahl 自然数；当然（副词）	natürliche|natürlichen|natürlicher|natürliches|natürlichem|natürlichere|natürlicheren|natürlicherer|natürlicheres|natürlicherem|natürlichste|natürlichsten|natürlichster|natürlichstes|natürlichstem	
+ganz	-	数学	整个的；ganze Zahl 整数；完全（副词）	ganze|ganzen|ganzer|ganzes|ganzem	
+binomisch	-	数学	二项式的；binomische Formel 二项式公式	binomische|binomischen|binomischer|binomisches|binomischem	
+pascalsch	-	数学	帕斯卡的；pascalsches Dreieck 帕斯卡三角，杨辉三角	pascalsche|pascalschen|pascalscher|pascalsches|pascalschem	
+eulersch	-	数学	欧拉的；eulersche Zahl 自然常数 e	eulersche|eulerschen|eulerscher|eulersches|eulerschem	
+tellegenscher Satz	-	电路理论	特勒根定理，同 Satz von Tellegen	tellegensche Satz|tellegenschen Satz|tellegenschen Satzes	
+streng	-	数学	严格的；streng monoton 严格单调	strenge|strengen|strenger|strenges|strengem|strengere|strengeren|strengerer|strengeres|strengerem|strengste|strengsten|strengster|strengstes|strengstem	
+zweifach	-	数学	二重的；两倍的；zweifache Nullstelle 二重零点	zweifache|zweifachen|zweifacher|zweifaches|zweifachem	
+mehrfach	-	数学	多重的；多次的	mehrfache|mehrfachen|mehrfacher|mehrfaches|mehrfachem	
+eineindeutig	-	数学	一一对应的，双射的	eineindeutige|eineindeutigen|eineindeutiger|eineindeutiges|eineindeutigem	
+diffbar	-	分析	可微的，可导的，differenzierbar 的缩写	diffbare|diffbaren|diffbarer|diffbares|diffbarem	
+gesondert	-	学术德语	单独的，另外的	gesonderte|gesonderten|gesonderter|gesondertes|gesondertem	
+sogenannt	-	学术德语	所谓的，称作……的	sogenannte|sogenannten|sogenannter|sogenanntes|sogenanntem	
+bekanntlich	-	学术德语	众所周知		
+insofern	-	学术德语	就此而言，在这一点上		
+identifizieren	-	学术德语	识别；mit etwas identifizieren 把……与……视为等同	identifiziere|identifizierst|identifiziert|identifizierest|identifizieret|identifizierte|identifiziertest|identifizierten|identifiziertet|identifizierend|identifizierende|identifizierenden|identifizierender|identifizierendes|identifizierendem|identifizierter|identifiziertes|identifiziertem|identifizier	
+nachrechnen	-	数学	验算，核算	nachrechne|nachrechnest|nachrechnet|nachrechnete|nachrechnetest|nachrechneten|nachrechnetet|rechne nach|rechnest nach|rechnet nach|rechnete nach|rechnetest nach|rechneten nach|rechnetet nach|rechnen nach|nachzurechnen|nachrechnend|nachrechnende|nachrechnenden|nachrechnender|nachrechnendes|nachrechnendem|nachgerechnet|nachgerechnete|nachgerechneten|nachgerechneter|nachgerechnetes|nachgerechnetem	
+verwechseln	-	学术德语	混淆，弄混	verwechsle|verwechsele|verwechselst|verwechselt|verwechselte|verwechseltest|verwechselten|verwechseltet|verwechsel|verwechselnd|verwechselnde|verwechselnden|verwechselnder|verwechselndes|verwechselndem|verwechselter|verwechseltes|verwechseltem	
