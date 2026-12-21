@@ -1478,7 +1478,7 @@ Charakteristik	Charakteristiken	计算机技术	阶码，移码形式的指数�
 Unterlauf	Unterläufe	计算机技术	下溢	Unterlaufes|Unterlaufs
 Rundung	Rundungen	计算机技术	舍入，取整	
 Rundungsfehler	Rundungsfehler	计算机技术	舍入误差	Rundungsfehlers
-Rundungsmodus	-	计算机技术	舍入模式	Rundungsmodi
+Rundungsmodus	Rundungsmodi	计算机技术	舍入模式	
 Wertebereich	Wertebereiche	计算机技术	值域，取值范围	Wertebereiches|Wertebereichs
 Nachkommastelle	Nachkommastellen	计算机技术	小数位	
 Vorkommastelle	Vorkommastellen	计算机技术	整数位，小数点前的数位	
@@ -1600,7 +1600,7 @@ Escape-Sequenz	Escape-Sequenzen	编程	转义序列
 Leerzeichen	Leerzeichen	编程	空格	Leerzeichens
 Zeilenumbruch	Zeilenumbrüche	编程	换行	Zeilenumbruchs|Zeilenumbruches
 Anführungszeichen	Anführungszeichen	编程	引号	Anführungszeichens
-Semikolon	-	编程	分号	Semikolons|Semikola
+Semikolon	Semikola	编程	分号	Semikolons
 Strichpunkt	Strichpunkte	编程	分号	Strichpunkts|Strichpunktes
 Sonderzeichen	Sonderzeichen	编程	特殊字符	Sonderzeichens
 Klammer	Klammern	编程	括号；夹子	
@@ -1790,16 +1790,16 @@ Additionstheorem	Additionstheoreme	分析	（三角函数的）和角公式，�
 Binomialkoeffizient	Binomialkoeffizienten	分析	二项式系数	
 Fakultät	Fakultäten	分析	阶乘；学院（大学）	
 Beschränkung	Beschränkungen	分析	限制，约束	
-Supremum	-	分析	上确界，最小上界	Supremums|Suprema
-Infimum	-	分析	下确界，最大下界	Infimums|Infima
-Maximum	-	分析	最大值，极大值	Maximums|Maxima
-Minimum	-	分析	最小值，极小值	Minimums|Minima
-Extremum	-	分析	极值	Extremums|Extrema
+Supremum	Suprema	分析	上确界，最小上界	Supremums
+Infimum	Infima	分析	下确界，最大下界	Infimums
+Maximum	Maxima	分析	最大值，极大值	Maximums
+Minimum	Minima	分析	最小值，极小值	Minimums
+Extremum	Extrema	分析	极值	Extremums
 Extremwert	Extremwerte	分析	极值	Extremwertes|Extremwerts
 Extremstelle	Extremstellen	分析	极值点	
 Maximalstelle	Maximalstellen	分析	极大值点，最大值点	
 Minimalstelle	Minimalstellen	分析	极小值点，最小值点	
-Randextremum	-	分析	边界极值	Randextremums|Randextrema
+Randextremum	Randextrema	分析	边界极值	Randextremums
 Wendepunkt	Wendepunkte	分析	拐点	Wendepunkts|Wendepunktes
 Sattelpunkt	Sattelpunkte	分析	鞍点	Sattelpunktes|Sattelpunkts
 Monotonie	-	分析	单调性；单调	
@@ -1863,7 +1863,7 @@ Diskriminante	Diskriminanten	分析	判别式
 Satz	Sätze	分析	定理；句子；一组	Satzes
 Lehrsatz	Lehrsätze	分析	定理	Lehrsatzes
 Hilfssatz	Hilfssätze	分析	引理	Hilfssatzes
-Lemma	-	分析	引理；词条	Lemmas|Lemmata
+Lemma	Lemmata	分析	引理；词条	Lemmas
 Korollar	Korollare	分析	推论	Korollars
 Axiom	Axiome	分析	公理	Axioms
 Beweis	Beweise	分析	证明；证据	Beweises
@@ -3222,7 +3222,7 @@ Polarisation	Polarisationen	电磁场	极化；偏振
 Permittivität	Permittivitäten	电磁场	介电常数，电容率	
 Permittivitätszahl	Permittivitätszahlen	电磁场	相对介电常数	
 Dielektrizitätskonstante	Dielektrizitätskonstanten	电磁场	介电常数	
-Dielektrikum	-	电磁场	电介质	Dielektrikums|Dielektrika
+Dielektrikum	Dielektrika	电磁场	电介质	Dielektrikums
 Durchflutung	Durchflutungen	电磁场	磁通势，全电流	
 Durchflutungsgesetz	Durchflutungsgesetze	电磁场	安培环路定律，全电流定律	Durchflutungsgesetzes
 Induktionsspannung	Induktionsspannungen	电磁场	感应电压	
@@ -3277,7 +3277,7 @@ Abschirmung	Abschirmungen	电磁场	屏蔽
 Skineffekt	Skineffekte	电磁场	趋肤效应	Skineffekts|Skineffektes
 Eindringtiefe	Eindringtiefen	电磁场	穿透深度，趋肤深度	
 Ebene Welle	-	电磁场	平面波	Ebenen Welle|Ebene Wellen|Ebenen Wellen
-Vakuum	-	电磁场	真空	Vakuums|Vakua
+Vakuum	Vakua	电磁场	真空	Vakuums
 elektrisches Feld	-	电磁场	电场	elektrische Feld|elektrischen Feld|elektrischem Feld|elektrischen Feldes|elektrischen Felds|elektrische Felder|elektrischen Feldern|elektrischer Felder|elektrischen Felder
 magnetisches Feld	-	电磁场	磁场	magnetische Feld|magnetischen Feld|magnetischem Feld|magnetischen Feldes|magnetischen Felds|magnetische Felder|magnetischen Feldern|magnetischer Felder|magnetischen Felder
 elektrische Feldstärke	-	电磁场	电场强度	elektrischen Feldstärke|elektrischer Feldstärke|elektrische Feldstärken|elektrischen Feldstärken|elektrischer Feldstärken
@@ -4089,7 +4089,7 @@ elastisch	-	工程力学	弹性的	elastische|elastischen|elastischer|elastische
 plastisch	-	工程力学	塑性的	plastische|plastischen|plastischer|plastisches|plastischem
 starr	-	工程力学	刚性的	starre|starren|starrer|starres|starrem
 Physik	-	物理	物理学	
-Volumen	-	物理	体积	Volumens|Volumina
+Volumen	Volumina	物理	体积	Volumens
 Dichte	Dichten	物理	密度	
 Geschwindigkeit	Geschwindigkeiten	物理	速度	
 Winkelgeschwindigkeit	Winkelgeschwindigkeiten	物理	角速度	
