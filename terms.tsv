@@ -1091,7 +1091,7 @@ Multiplikator	Multiplikatoren	数字技术	乘数	Multiplikators	der
 Faktor	Faktoren	数字技术	因子，因数；系数	Faktors	der
 Teilprodukt	Teilprodukte	数字技术	部分积	Teilproduktes|Teilprodukts	das
 Akkumulator	Akkumulatoren	数字技术	累加器；蓄电池	Akkumulators	der
-Barrel-Shifter	Barrel-Shifter	数字技术	桶形移位器		der
+Barrel-Shifter	Barrel-Shifter	数字技术	桶形移位器	Barrel-Shifters	der
 Volladdiererschaltung	Volladdiererschaltungen	数字技术	全加器电路	Volladdierer-Schaltung	die
 Vergleicher	Vergleicher	数字技术	比较器	Vergleichers	der
 Zähler	Zähler	数字技术	计数器；分子；电表	Zählers	der
@@ -2350,8 +2350,8 @@ Ionisation	Ionisationen	半导体物理	电离		die
 Ionisierung	Ionisierungen	半导体物理	电离		die
 Ionisierungsenergie	Ionisierungsenergien	半导体物理	电离能		die
 Germanium	-	半导体物理	锗，元素符号 Ge	Germaniums	das
-Galliumarsenid	-	半导体物理	砷化镓，GaAs		das
-Siliziumkarbid	-	半导体物理	碳化硅，SiC	Siliciumcarbid|Siliciumcarbids|Siliziumcarbid	das
+Galliumarsenid	-	半导体物理	砷化镓，GaAs	Galliumarsenids|Galliumarsenides	das
+Siliziumkarbid	-	半导体物理	碳化硅，SiC	Siliciumcarbid|Siliciumcarbids|Siliziumcarbid|Siliziumkarbids|Siliziumkarbides	das
 Galliumnitrid	-	半导体物理	氮化镓，GaN	Galliumnitrids|Galliumnitrides	das
 Verbindungshalbleiter	Verbindungshalbleiter	半导体物理	化合物半导体	Verbindungshalbleiters	der
 Elementhalbleiter	Elementhalbleiter	半导体物理	元素半导体	Elementhalbleiters	der
@@ -3412,7 +3412,7 @@ Pulsamplitudenmodulation	Pulsamplitudenmodulationen	通信	脉冲幅度调制（
 Phasenumtastung	Phasenumtastungen	通信	相移键控（PSK）		die
 Frequenzumtastung	Frequenzumtastungen	通信	频移键控（FSK）		die
 Modulationsgrad	Modulationsgrade	通信	调制度	Modulationsgrads|Modulationsgrades	der
-Modulationsindex	Modulationsindizes	通信	调制指数		der
+Modulationsindex	Modulationsindizes	通信	调制指数	Modulationsindexes|Modulationsindexe|Modulationsindexen	der
 Trägersignal	Trägersignale	通信	载波信号	Trägersignals	das
 Trägerfrequenz	Trägerfrequenzen	通信	载波频率		die
 Seitenband	Seitenbänder	通信	边带	Seitenbands|Seitenbandes	das
@@ -3426,8 +3426,8 @@ Mobilfunk	-	通信	移动通信	Mobilfunks	der
 Mobilfunknetz	Mobilfunknetze	通信	移动通信网络	Mobilfunknetzes	das
 Mehrwegeausbreitung	Mehrwegeausbreitungen	通信	多径传播		die
 Schwund	-	通信	衰落	Schwunds|Schwundes	der
-Frequenzmultiplex	-	通信	频分复用		der
-Zeitmultiplex	-	通信	时分复用		der
+Frequenzmultiplex	-	通信	频分复用	Frequenzmultiplexes	der
+Zeitmultiplex	-	通信	时分复用	Zeitmultiplexes	der
 Augendiagramm	Augendiagramme	通信	眼图	Augendiagramms	das
 Intersymbolinterferenz	Intersymbolinterferenzen	通信	码间串扰		die
 Übersprechen	-	通信	串扰	Übersprechens	das
@@ -3779,7 +3779,7 @@ Ringresonator	Ringresonatoren	光子学	环形谐振腔	Ringresonators	der
 Hohlraumresonator	Hohlraumresonatoren	光子学	空腔谐振器	Hohlraumresonators	der
 Verstärkungsmedium	Verstärkungsmedien	光子学	增益介质	Verstärkungsmediums	das
 Brechung	Brechungen	光子学	折射		die
-Brechungsindex	Brechungsindizes	光子学	折射率		der
+Brechungsindex	Brechungsindizes	光子学	折射率	Brechungsindexes|Brechungsindexe|Brechungsindexen	der
 Brechungsgesetz	Brechungsgesetze	光子学	折射定律	Brechungsgesetzes	das
 Brechzahl	Brechzahlen	光子学	折射率		die
 Totalreflexion	Totalreflexionen	光子学	全反射		die
@@ -4927,7 +4927,7 @@ Gray-Kodierung	Gray-Kodierungen	数字技术	格雷编码，相邻码字只差�
 Oktalziffer	Oktalziffern	数字技术	八进制数字		die
 Hexadezimalziffer	Hexadezimalziffern	数字技术	十六进制数字	Hexziffer|Hexziffern	die
 Dezimalwert	Dezimalwerte	数字技术	十进制值	Dezimalwertes|Dezimalwerts	der
-Dezimalindex	Dezimalindizes	数字技术	十进制编号		der
+Dezimalindex	Dezimalindizes	数字技术	十进制编号	Dezimalindexes|Dezimalindexe|Dezimalindexen	der
 Zahlbasis	Zahlbasen	数字技术	数制的基数		die
 Ziffernstelle	Ziffernstellen	数字技术	数位		die
 BCD-Ziffer	BCD-Ziffern	数字技术	BCD 码数字，用四位二进制表示一位十进制		die
@@ -4965,7 +4965,7 @@ Entwurfsablauf	Entwurfsabläufe	数字技术	设计流程	Entwurfsablaufs|Entwur
 Netzliste	Netzlisten	数字技术	网表，描述元件及其连接的清单		die
 Hardwarebeschreibung	Hardwarebeschreibungen	数字技术	硬件描述		die
 Hardwarebeschleuniger	Hardwarebeschleuniger	数字技术	硬件加速器	Hardwarebeschleunigers	der
-System-on-Chip	Systems-on-Chip	数字技术	片上系统		das
+System-on-Chip	Systems-on-Chip	数字技术	片上系统	System-on-Chips	das
 Instanziierung	Instanziierungen	数字技术	实例化		die
 Blockdiagramm	Blockdiagramme	数字技术	方框图	Blockdiagramms	das
 Realisierungsform	Realisierungsformen	数字技术	实现形式		die
@@ -5277,7 +5277,7 @@ Elternprozess	Elternprozesse	编程	父进程	Elternprozesses|Eltern-Prozess|Elt
 Prozesskontext	Prozesskontexte	编程	进程上下文	Prozesskontexts|Prozesskontextes|Prozess-Kontexte|Prozess-Kontexten|Prozess-Kontexts|Prozess-Kontextes|Prozess-Kontext	der
 Zeitscheibe	Zeitscheiben	编程	时间片，调度时分给进程的运行时间		die
 Scheduler	Scheduler	编程	调度程序	Schedulers	der
-Scheduling	-	编程	调度		das
+Scheduling	-	编程	调度	Schedulings	das
 Thread	Threads	编程	线程		der
 Dateideskriptor	Dateideskriptoren	编程	文件描述符	Dateideskriptors	der
 Dateiinhalt	Dateiinhalte	编程	文件内容	Dateiinhalts|Dateiinhaltes|Datei-Inhalt|Datei-Inhalts	der
@@ -5310,8 +5310,8 @@ Wertübergabe	Wertübergaben	编程	按值传递，传入参数的副本	Wert-Ü
 Referenzübergabe	Referenzübergaben	编程	按引用传递，传入参数的地址	Referenz-Übergabe	die
 Verschachtelungstiefe	Verschachtelungstiefen	编程	嵌套深度		die
 Puffergröße	Puffergrößen	编程	缓冲区大小		die
-Entprellen	-	编程	消抖，消除按键触点抖动的影响		das
-Polling	-	编程	轮询，反复主动查询状态		das
+Entprellen	-	编程	消抖，消除按键触点抖动的影响	Entprellens	das
+Polling	-	编程	轮询，反复主动查询状态	Pollings	das
 Timer-Interrupt	Timer-Interrupts	编程	定时器中断		der
 Overflow-Interrupt	Overflow-Interrupts	编程	溢出中断		der
 Timerüberlauf	Timerüberläufe	编程	定时器溢出	Timerüberlaufs|Timerüberlaufes|Timer-Überläufe|Timer-Überläufen|Timer-Überlaufs|Timer-Überlaufes|Timer-Überlauf	der
@@ -5524,8 +5524,8 @@ Koordinatenvektor	Koordinatenvektoren	线性代数	坐标向量	Koordinatenvekto
 Dimensionssatz	Dimensionssätze	线性代数	维数定理	Dimensionssatzes	der
 Gaußelimination	Gaußeliminationen	线性代数	高斯消元		die
 Gauß-Jordan-Verfahren	Gauß-Jordan-Verfahren	线性代数	高斯—若尔当消元法，化为行最简形	Gauß-Jordan-Verfahrens	das
-Zeilenindex	Zeilenindizes	线性代数	行下标		der
-Spaltenindex	Spaltenindizes	线性代数	列下标		der
+Zeilenindex	Zeilenindizes	线性代数	行下标	Zeilenindexes|Zeilenindexe|Zeilenindexen	der
+Spaltenindex	Spaltenindizes	线性代数	列下标	Spaltenindexes|Spaltenindexe|Spaltenindexen	der
 Zeilenzahl	Zeilenzahlen	线性代数	行数		die
 Spaltenzahl	Spaltenzahlen	线性代数	列数		die
 Spaltentausch	-	线性代数	列交换	Spaltentauschs|Spaltentausches	der
@@ -6020,7 +6020,7 @@ Designentscheidung	Designentscheidungen	微电子	设计决策		die
 Designproduktivität	-	微电子	设计效率	Design-Produktivität	die
 Entwurfsansatz	Entwurfsansätze	微电子	设计思路	Entwurfsansatzes	der
 Entwurfsaufwand	-	微电子	设计工作量	Entwurfsaufwands|Entwurfsaufwandes	der
-Fowler-Nordheim-Tunneln	-	微电子	福勒—诺德海姆隧穿，强电场下电子隧穿氧化层		das
+Fowler-Nordheim-Tunneln	-	微电子	福勒—诺德海姆隧穿，强电场下电子隧穿氧化层	Fowler-Nordheim-Tunnelns	das
 Integrationsstufe	Integrationsstufen	微电子	集成度等级		die
 Isolierschicht	Isolierschichten	微电子	绝缘层		die
 Metallabscheidung	Metallabscheidungen	微电子	金属淀积		die
@@ -6174,7 +6174,7 @@ Ursprungsebene	Ursprungsebenen	数学	过原点的平面		die
 Widerspruchsargument	Widerspruchsargumente	数学	反证论证	Widerspruchsargumentes|Widerspruchsarguments	das
 Winkelberechnung	Winkelberechnungen	数学	角度计算		die
 Winkelformel	Winkelformeln	数学	角度公式		die
-Wurzelziehen	-	数学	开方		das
+Wurzelziehen	-	数学	开方	Wurzelziehens	das
 Zahlenstrahl	Zahlenstrahlen	数学	数轴	Zahlenstrahles|Zahlenstrahls	der
 Zählerpolynom	Zählerpolynome	数学	分子多项式	Zählerpolynoms	das
 Zufälligkeit	Zufälligkeiten	数学	随机性		die
@@ -6256,7 +6256,7 @@ Mindestanforderung	Mindestanforderungen	学术德语	最低要求		die
 Mindestanzahl	Mindestanzahlen	学术德语	最少数量		die
 Modulbeschreibung	Modulbeschreibungen	学术德语	课程模块说明		die
 Modulprüfung	Modulprüfungen	学术德语	课程模块考试		die
-Notenbonus	Notenboni	学术德语	成绩加分		der
+Notenbonus	Notenboni	学术德语	成绩加分	Notenbonusses|Notenbonusse|Notenbonussen	der
 Probeklausur	Probeklausuren	学术德语	模拟考试		die
 Problemformulierung	Problemformulierungen	学术德语	问题表述		die
 Prüfungsbeginn	-	学术德语	考试开始	Prüfungsbeginnes|Prüfungsbeginns	der
