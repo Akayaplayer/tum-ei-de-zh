@@ -1,0 +1,76 @@
+"""Build the standalone glossary, or check proposed terminology changes."""
+import argparse
+import csv
+import html
+import os
+from pathlib import Path
+import plistlib
+import re
+import shutil
+import subprocess
+
+ROOT = Path(__file__).resolve().parent
+HEAD = ['lemma', 'plural', 'subject', 'zh_CN', 'aliases']
+
+
+def read_terms(path=ROOT / 'terms.tsv'):
+    terms = {}
+    with path.open(encoding='utf-8-sig', newline='') as stream:
+        rows = csv.reader(stream, delimiter='\t')
+        if next(rows, []) != HEAD:
+            raise ValueError('Unexpected TSV header')
+        for line, row in enumerate(rows, 2):
+            if len(row) != 5 or any(cell.strip() != cell for cell in row):
+                raise ValueError(f'Line {line}: check columns and whitespace')
+            word, plural, subject, meaning, aliases = row
+            forms = set(aliases.split('|')) if aliases else set()
+            if plural != '-':
+                forms.add(plural)
+                if not plural.endswith(('n', 's')):
+                    forms.add(plural + 'n')
+            if not word or word in terms or not subject or not re.search('[一-鿿]', meaning):
+                raise ValueError(f'Line {line}: duplicate or missing field')
+            if any(not re.fullmatch(r'[A-Za-zÄÖÜäöüßẞ0-9][A-Za-zÄÖÜäöüßẞ0-9 -]*', x)
+                   for x in forms | {word}) or re.search(r'[@<>\r\n]|https?://|/Users/|\d{7}', subject + meaning):
+                raise ValueError(f'Line {line}: invalid form or non-glossary content')
+            terms[word] = (subject, plural, meaning, forms - {word})
+    return terms
+
+
+def build(terms, kit):
+    out = ROOT / 'build'
+    out.mkdir(exist_ok=True)
+    kit = kit.resolve()
+    escape = html.escape
+    with (out / 'terms.xml').open('w', encoding='utf-8') as xml:
+        print('<d:dictionary xmlns="http://www.w3.org/1999/xhtml" xmlns:d="http://www.apple.com/DTDs/DictionaryService-1.0.rng">', file=xml)
+        for i, (word, (subject, plural, meaning, forms)) in enumerate(sorted(terms.items())):
+            print(f'<d:entry id="e{i}" d:title="{word}">', file=xml)
+            for form in [word] + sorted(forms):
+                print(f'<d:index d:value="{form}" d:title="{word}"/>', file=xml)
+            plural_text = '' if plural == '-' else ' · Pl. ' + plural
+            print(f'<h1>{word}</h1><b>{escape(subject)}</b>{plural_text}<p>{escape(meaning)}</p></d:entry>', file=xml)
+        print('</d:dictionary>', file=xml)
+    name = '德汉简体 · EI 专业术语'
+    info = dict(CFBundleIdentifier='org.eiglossary.dezh.terms', CFBundleName=name,
+                CFBundleDisplayName=name, CFBundleShortVersionString='1.0',
+                DCSDictionaryCSS='DefaultStyle.css',
+                DCSDictionaryLanguages=[dict(DCSDictionaryIndexLanguage='de',
+                                             DCSDictionaryDescriptionLanguage='zh')])
+    with (out / 'Info.plist').open('wb') as stream:
+        plistlib.dump(info, stream)
+    shutil.copyfile(ROOT / 'DefaultStyle.css', out / 'DefaultStyle.css')
+    env = dict(os.environ, LC_ALL='en_US.UTF-8', DICT_DEV_KIT_OBJ_DIR='objects')
+    subprocess.run([str(kit), '-v', '10.11', '-c', '0', '-s', '0', 'EI-Glossary',
+                    'terms.xml', 'DefaultStyle.css', 'Info.plist'], cwd=out, env=env, check=True)
+    print(out / 'objects/EI-Glossary.dictionary')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--kit', type=Path, help='path to build_dict.sh')
+    args = parser.parse_args()
+    data = read_terms()
+    print(len(data), 'entries')
+    if args.kit:
+        build(data, args.kit)

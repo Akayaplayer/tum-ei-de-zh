@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/terms.tsv
+!/glossary.py
+!/test_glossary.py
+!/DefaultStyle.css
+!/scan.py
+!/README.md
+!/CONTRIBUTING.md

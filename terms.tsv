@@ -1,0 +1,384 @@
+lemma	plural	subject	zh_CN	aliases
+Strom	Ströme	电路理论	电流，单位为安培（A）	Stroms|Stromes
+Spannung	Spannungen	电路理论	电压，单位为伏特（V）	
+Widerstand	Widerstände	电路理论	电阻，单位为欧姆（Ω）	Widerstands|Widerstandes
+Leitwert	Leitwerte	电路理论	电导，G = 1/R，单位为西门子（S）	
+Zweitor	Zweitore	电路理论	二端口网络，有两对端子，每个端口的流入与流出电流相等	Zweitors|Zweitores
+Eintor	Eintore	电路理论	单端口网络	Eintors|Eintores
+Zweipol	Zweipole	电路理论	二端元件，二端网络	
+Vierpol	Vierpole	电路理论	四端网络	
+Schaltungstheorie	-	电路理论	电路理论	
+Ersatzschaltbild	Ersatzschaltbilder	电路理论	等效电路图。在指定端口保持相同外部电压与电流关系。Thévenin 为电压源串联内阻，Norton 为电流源并联内阻。	
+Ersatzschaltung	Ersatzschaltungen	电路理论	等效电路	
+Leerlaufspannung	Leerlaufspannungen	电路理论	开路电压，端口电流为零时的电压	
+Kurzschlussstrom	Kurzschlussströme	电路理论	短路电流，端口电压为零时的电流	
+Kurzschluss	Kurzschlüsse	电路理论	短路	
+Leerlauf	Leerläufe	电路理论	开路，空载	
+Spannungsquelle	Spannungsquellen	电路理论	电压源	
+Stromquelle	Stromquellen	电路理论	电流源	
+Quellenumwandlung	Quellenumwandlungen	电路理论	电源等效变换	
+Spannungsteiler	Spannungsteiler	电路理论	分压器	
+Stromteiler	Stromteiler	电路理论	分流器	
+Innenwiderstand	Innenwiderstände	电路理论	内阻	
+Ersatzwiderstand	Ersatzwiderstände	电路理论	等效电阻	
+Lastwiderstand	Lastwiderstände	电路理论	负载电阻	
+Eingangswiderstand	Eingangswiderstände	电路理论	输入电阻	
+Ausgangswiderstand	Ausgangswiderstände	电路理论	输出电阻	
+Kennlinie	Kennlinien	电路理论	特性曲线，常指电压与电流之间的关系曲线	
+Arbeitspunkt	Arbeitspunkte	电路理论	工作点，非线性元件小信号线性化所取的基准点	
+Kleinsignalmodell	Kleinsignalmodelle	电路理论	小信号模型，在工作点附近用线性关系近似微小变化	
+Kleinsignalersatzschaltbild	Kleinsignalersatzschaltbilder	电路理论	小信号等效电路图	
+Kleinsignalwiderstand	Kleinsignalwiderstände	电路理论	小信号电阻，工作点处的微分电阻	
+Linearisierung	Linearisierungen	电路理论	线性化	
+Verlustlosigkeit	-	电路理论	无损性	
+Reziprozität	-	电路理论	互易性	
+Passivität	-	电路理论	无源性	
+Schaltung	Schaltungen	电路理论	电路，接线方式	
+Netzwerk	Netzwerke	电路理论	网络，电网络	
+Netzwerkelement	Netzwerkelemente	电路理论	网络元件	
+Serienschaltung	Serienschaltungen	电路理论	串联	
+Reihenschaltung	Reihenschaltungen	电路理论	串联	
+Parallelschaltung	Parallelschaltungen	电路理论	并联	
+Knoten	Knoten	电路理论	节点	
+Zweig	Zweige	电路理论	支路	
+Masche	Maschen	电路理论	回路，网孔	
+Knotenregel	Knotenregeln	电路理论	节点电流定律（KCL）	
+Maschenregel	Maschenregeln	电路理论	回路电压定律（KVL）	
+Knotenanalyse	Knotenanalysen	电路理论	节点分析法	
+Knotenpotential	Knotenpotentiale	电路理论	节点电位	
+Bezugsrichtung	Bezugsrichtungen	电路理论	参考方向	
+Zählpfeil	Zählpfeile	电路理论	电压或电流的参考方向箭头	
+Verbraucherzählpfeilsystem	Verbraucherzählpfeilsysteme	电路理论	负载参考方向，正功率表示吸收功率	
+Leistung	Leistungen	电路理论	功率，单位为瓦特（W）	
+Verlustleistung	Verlustleistungen	电路理论	损耗功率	
+Operationsverstärker	Operationsverstärker	电路理论	运算放大器	Operationsverstärkers
+Gegenkopplung	Gegenkopplungen	电路理论	负反馈	
+Mitkopplung	Mitkopplungen	电路理论	正反馈	
+Sättigung	Sättigungen	电路理论	饱和	
+Verstärkung	Verstärkungen	电路理论	增益，放大倍数	
+Kettenmatrix	Kettenmatrizen	电路理论	传输矩阵，链参数矩阵	
+Widerstandsmatrix	Widerstandsmatrizen	电路理论	电阻参数矩阵	
+Leitwertmatrix	Leitwertmatrizen	电路理论	电导参数矩阵	
+Betriebsmatrix	Betriebsmatrizen	电路理论	工作矩阵	
+Hybridmatrix	Hybridmatrizen	电路理论	混合参数矩阵	
+Übertrager	Übertrager	电路理论	变压器，耦合器	
+Gyrator	Gyratoren	电路理论	回转器	
+Kondensator	Kondensatoren	电路理论	电容器	
+Spule	Spulen	电路理论	线圈	
+Induktivität	Induktivitäten	电路理论	电感	
+Kapazität	Kapazitäten	电路理论	电容，容量	
+Diode	Dioden	电路理论	二极管	
+Sperrrichtung	Sperrrichtungen	电路理论	反向，截止方向	
+Durchlassrichtung	Durchlassrichtungen	电路理论	正向，导通方向	
+Schwellspannung	Schwellspannungen	电路理论	阈值电压	
+Impedanz	Impedanzen	电路理论	阻抗	
+Admittanz	Admittanzen	电路理论	导纳	
+Digitaltechnik	-	数字技术	数字技术	
+Zustand	Zustände	数字技术	状态	
+Zustandsautomat	Zustandsautomaten	数字技术	状态机	
+Zustandsübergang	Zustandsübergänge	数字技术	状态转移	
+Zustandsdiagramm	Zustandsdiagramme	数字技术	状态图	
+Zustandstabelle	Zustandstabellen	数字技术	状态表	
+Zustandskodierung	Zustandskodierungen	数字技术	状态编码	
+Folgezustand	Folgezustände	数字技术	下一状态	
+Anfangszustand	Anfangszustände	数字技术	初始状态	
+Schaltwerk	Schaltwerke	数字技术	时序逻辑电路，具有记忆功能	
+Schaltnetz	Schaltnetze	数字技术	组合逻辑电路，输出仅由当前输入决定	
+Taktflanke	Taktflanken	数字技术	时钟边沿。steigende 表示上升沿，fallende 表示下降沿	
+Taktfrequenz	Taktfrequenzen	数字技术	时钟频率	
+Taktperiode	Taktperioden	数字技术	时钟周期	
+Takt	Takte	数字技术	时钟，节拍	
+Flipflop	Flipflops	数字技术	触发器，存储一位二进制信息	
+Flip-Flop	Flip-Flops	数字技术	触发器	
+Ausgangsvariable	Ausgangsvariablen	数字技术	输出变量	
+Eingangsvariable	Eingangsvariablen	数字技术	输入变量	
+Wahrheitstabelle	Wahrheitstabellen	数字技术	真值表	
+Logikgatter	Logikgatter	数字技术	逻辑门	
+Gatter	Gatter	数字技术	门电路	
+Gatterschaltung	Gatterschaltungen	数字技术	门电路组合	
+Inverter	Inverter	数字技术	反相器，非门	
+Logikminimierung	Logikminimierungen	数字技术	逻辑化简	
+Logikgleichung	Logikgleichungen	数字技术	逻辑方程	
+Logikfunktion	Logikfunktionen	数字技术	逻辑函数	
+Normalform	Normalformen	数字技术	范式	
+Minterm	Minterme	数字技术	最小项	
+Maxterm	Maxterme	数字技术	最大项	
+Literal	Literale	数字技术	文字，变量或其取反	
+Karnaugh-Diagramm	Karnaugh-Diagramme	数字技术	卡诺图	
+Addierer	Addierer	数字技术	加法器	
+Volladdierer	Volladdierer	数字技术	全加器	
+Halbaddierer	Halbaddierer	数字技术	半加器	
+Übertrag	Überträge	数字技术	进位	
+Überlauf	Überläufe	数字技术	溢出	
+Zweierkomplement	Zweierkomplemente	数字技术	二进制补码	
+Einerkomplement	Einerkomplemente	数字技术	反码	
+Zahlensystem	Zahlensysteme	数字技术	计数制	
+Verzögerungszeit	Verzögerungszeiten	数字技术	延迟时间	
+Versorgungsspannung	Versorgungsspannungen	数字技术	电源电压	
+Eingang	Eingänge	数字技术	输入端	
+Ausgang	Ausgänge	数字技术	输出端	
+Schieberegister	Schieberegister	数字技术	移位寄存器	
+Speicher	Speicher	计算机技术与编程	存储器，内存	
+Register	Register	计算机技术与编程	寄存器	
+Zeichenkette	Zeichenketten	计算机技术与编程	字符串	
+Zeiger	Zeiger	计算机技术与编程	指针	
+Rückgabewert	Rückgabewerte	计算机技术与编程	返回值	
+Anweisung	Anweisungen	计算机技术与编程	语句，指令	
+Bezeichner	Bezeichner	计算机技术与编程	标识符	
+Ausdruck	Ausdrücke	计算机技术与编程	表达式	
+Datentyp	Datentypen	计算机技术与编程	数据类型	
+Schleife	Schleifen	计算机技术与编程	循环	
+Initialisierung	Initialisierungen	计算机技术与编程	初始化	
+Wortbreite	Wortbreiten	计算机技术与编程	字长，位宽	
+Gleitkommazahl	Gleitkommazahlen	计算机技术与编程	浮点数	
+Gleitpunktzahl	Gleitpunktzahlen	计算机技术与编程	浮点数	
+Mantisse	Mantissen	计算机技术与编程	尾数	
+Vorzeichenbit	Vorzeichenbits	计算机技术与编程	符号位	
+Befehlssatz	Befehlssätze	计算机技术与编程	指令集	
+Maschinencode	Maschinencodes	计算机技术与编程	机器码	
+Speicheradresse	Speicheradressen	计算机技术与编程	内存地址	
+Ganzzahl	Ganzzahlen	计算机技术与编程	整数	
+Eigenwert	Eigenwerte	分析与线性代数	特征值	Eigenwerts|Eigenwertes
+Eigenvektor	Eigenvektoren	分析与线性代数	特征向量	
+Eigenraum	Eigenräume	分析与线性代数	特征子空间	
+Abbildung	Abbildungen	分析与线性代数	映射，也可指插图	
+Abbildungsmatrix	Abbildungsmatrizen	分析与线性代数	映射的表示矩阵	
+Koeffizientenmatrix	Koeffizientenmatrizen	分析与线性代数	系数矩阵	
+Zeilenstufenform	Zeilenstufenformen	分析与线性代数	行阶梯形	
+Linearkombination	Linearkombinationen	分析与线性代数	线性组合	
+Unterraum	Unterräume	分析与线性代数	子空间	
+Lösungsmenge	Lösungsmengen	分析与线性代数	解集	
+Gleichungssystem	Gleichungssysteme	分析与线性代数	方程组	
+Dreiecksmatrix	Dreiecksmatrizen	分析与线性代数	三角矩阵	
+Diagonalmatrix	Diagonalmatrizen	分析与线性代数	对角矩阵	
+Orthogonalbasis	Orthogonalbasen	分析与线性代数	正交基	
+Skalarprodukt	Skalarprodukte	分析与线性代数	内积，标量积	
+Kern	Kerne	分析与线性代数	核，映射到零向量的原像集合（线性映射）	
+Rang	Ränge	分析与线性代数	秩	
+Nullvektor	Nullvektoren	分析与线性代数	零向量	
+Grenzwert	Grenzwerte	分析与线性代数	极限	
+Differenzierbarkeit	-	分析与线性代数	可微性	
+Stetigkeit	-	分析与线性代数	连续性	
+Mittelwertsatz	Mittelwertsätze	分析与线性代数	中值定理	
+Extremwertsatz	Extremwertsätze	分析与线性代数	最值定理	
+Ableitung	Ableitungen	分析与线性代数	导数	
+Nullstelle	Nullstellen	分析与线性代数	零点	
+Folge	Folgen	分析与线性代数	数列，序列	
+Teilfolge	Teilfolgen	分析与线性代数	子列	
+Folgenglied	Folgenglieder	分析与线性代数	数列的项	
+Nullfolge	Nullfolgen	分析与线性代数	零数列，极限为零的数列	
+Schranke	Schranken	分析与线性代数	界	
+Beschränktheit	-	分析与线性代数	有界性	
+Konvergenz	-	分析与线性代数	收敛性	
+Häufungspunkt	Häufungspunkte	分析与线性代数	聚点	
+Induktionsvoraussetzung	Induktionsvoraussetzungen	分析与线性代数	归纳假设	
+Induktionsanfang	Induktionsanfänge	分析与线性代数	归纳起始步骤	
+Induktionsschritt	Induktionsschritte	分析与线性代数	归纳步骤	
+Polardarstellung	Polardarstellungen	分析与线性代数	极坐标表示	
+Partialbruchzerlegung	Partialbruchzerlegungen	分析与线性代数	部分分式分解	
+Spezialregister	Spezialregister	计算机技术	专用寄存器	
+Allzweckregister	Allzweckregister	计算机技术	通用寄存器	
+Befehlswort	Befehlswörter	计算机技术	指令字	Befehlsworte
+Datenwort	Datenwörter	计算机技术	数据字	Datenworte
+Datenpfad	Datenpfade	计算机技术	数据通路	
+Funktionsaufruf	Funktionsaufrufe	计算机技术	函数调用	
+Multiplexer	Multiplexer	计算机技术	多路选择器	
+Universalrechner	Universalrechner	计算机技术	通用计算机	
+Multiplizierer	Multiplizierer	计算机技术	乘法器	
+Namensraum	Namensräume	计算机技术	命名空间	
+Knotenspannungsanalyse	Knotenspannungsanalysen	电路理论	节点电压分析法	
+Knotenspannung	Knotenspannungen	电路理论	节点电压	
+Maschenstrom	Maschenströme	电路理论	网孔电流	
+Mehrtor	Mehrtore	电路理论	多端口网络	Mehrtors|Mehrtores
+Verschaltung	Verschaltungen	电路理论	连接方式，互连	
+Betriebspunkt	Betriebspunkte	电路理论	工作点	
+Nullator	Nullatoren	电路理论	电压与电流同时为零的理想二端元件	
+Norator	Noratoren	电路理论	电压与电流均不受元件自身约束的理想二端元件	
+Nullor	Nulloren	电路理论	由一个 Nullator 和一个 Norator 组成的理想二端口	
+resistiv	-	电路理论	电阻性的，瞬时电压与电流满足代数关系	resistive|resistiven|resistiver|resistivem|resistives
+MOSFET	MOSFETs	电路理论	金属氧化物半导体场效应晶体管	
+Steilheit	Steilheiten	电路理论	跨导，输出电流对控制电压的局部变化率	
+Übertragungsfunktion	Übertragungsfunktionen	电路理论	传递函数	
+Überlagerungssatz	Überlagerungssätze	电路理论	叠加定理	
+Quellenspannung	Quellenspannungen	电路理论	电源电压	
+Spannungsabfall	Spannungsabfälle	电路理论	电压降	
+Zweipolgleichung	Zweipolgleichungen	电路理论	二端元件的特性方程	
+Primimplikant	Primimplikanten	数字技术	质蕴含项，无法再消去文字的蕴含项	
+Kernprimimplikant	Kernprimimplikanten	数字技术	必要质蕴含项	
+Schaltungsentwurf	Schaltungsentwürfe	数字技术	电路设计	
+CMOS	-	数字技术	互补金属氧化物半导体技术	
+Moore-Automat	Moore-Automaten	数字技术	输出仅由当前状态决定的状态机	
+Mealy-Automat	Mealy-Automaten	数字技术	输出由当前状态和当前输入共同决定的状态机	
+Zustandsfolge	Zustandsfolgen	数字技术	状态序列	
+Ausgangsfunktion	Ausgangsfunktionen	数字技术	输出函数	
+Übergangsfunktion	Übergangsfunktionen	数字技术	转移函数	
+Schaltfunktion	Schaltfunktionen	数字技术	开关函数，布尔函数	
+Schaltalgebra	Schaltalgebren	数字技术	开关代数	
+Bit	Bits	数字技术	比特，二进制位	
+Byte	Bytes	数字技术	字节	
+Computertechnik	-	计算机技术	计算机技术	
+MMIX	-	计算机技术	课程使用的教学用指令集架构	
+MMIX-Prozessor	MMIX-Prozessoren	计算机技术	MMIX 处理器	
+Befehlszähler	Befehlszähler	计算机技术	程序计数器	
+Steuerwerk	Steuerwerke	计算机技术	控制单元	
+Rechenwerk	Rechenwerke	计算机技术	运算单元	
+Vektor	Vektoren	数学与习题	向量	
+Matrix	Matrizen	数学与习题	矩阵	
+Vektorraum	Vektorräume	数学与习题	向量空间	
+Teilaufgabe	Teilaufgaben	数学与习题	小题，子问题	
+Zentralübung	Zentralübungen	数学与习题	大班习题课	
+begründen	-	数学与习题	说明理由，给出依据	
+bestimmen	-	数学与习题	求出，确定	
+vervollständigen	-	数学与习题	补全	
+berechnen	-	数学与习题	计算	
+zeigen	-	数学与习题	证明，说明	
+angeben	-	数学与习题	写出，指出。Geben Sie … an 要求直接给出结果。	
+Dotierung	Dotierungen	半导体物理	掺杂。向半导体中有控制地引入杂质原子，改变载流子浓度。n 型以电子为多数载流子，p 型以空穴为多数载流子。	
+dotieren	-	半导体物理	掺杂，在半导体中引入杂质原子	
+dotiert	-	半导体物理	掺杂的，已掺杂的	dotierte|dotierten|dotierter|dotiertem|dotiertes
+undotiert	-	半导体物理	未掺杂的	undotierte|undotierten|undotierter|undotiertem|undotiertes
+n-dotiert	-	半导体物理	n 型掺杂的，多数载流子是电子	n-dotierte|n-dotierten|n-dotierter|n-dotiertem|n-dotiertes
+p-dotiert	-	半导体物理	p 型掺杂的，多数载流子是空穴	p-dotierte|p-dotierten|p-dotierter|p-dotiertem|p-dotiertes
+n-Dotierung	n-Dotierungen	半导体物理	n 型掺杂，施主掺杂。多数载流子为电子。	
+p-Dotierung	p-Dotierungen	半导体物理	p 型掺杂，受主掺杂。多数载流子为空穴。	
+Dotierstoff	Dotierstoffe	半导体物理	掺杂剂	
+Dotieratom	Dotieratome	半导体物理	掺杂原子	Dotieratoms
+Dotierungsdichte	Dotierungsdichten	半导体物理	掺杂浓度，单位体积内的掺杂原子数	
+Dotierungskonzentration	Dotierungskonzentrationen	半导体物理	掺杂浓度	
+Dotierungsprofil	Dotierungsprofile	半导体物理	掺杂浓度的空间分布	
+Kanaldotierung	Kanaldotierungen	半导体物理	沟道掺杂	
+Dotierungsregion	Dotierungsregionen	半导体物理	掺杂区	
+Dotierregion	Dotierregionen	半导体物理	掺杂区	
+Donator	Donatoren	半导体物理	施主，能提供电子的杂质，如硅中的磷	
+Donatoratom	Donatoratome	半导体物理	施主原子	Donator-Atom|Donator-Atome|Donator-Atomen|Donator-Atoms|Donatoratoms
+Akzeptor	Akzeptoren	半导体物理	受主，能接受电子并产生空穴的杂质，如硅中的硼	
+Akzeptoratom	Akzeptoratome	半导体物理	受主原子	Akzeptor-Atom|Akzeptor-Atome|Akzeptor-Atomen|Akzeptor-Atoms|Akzeptoratoms
+Ladungsträger	Ladungsträger	半导体物理	载流子，半导体中可移动的电子和空穴	Ladungsträgers
+Majoritätsladungsträger	Majoritätsladungsträger	半导体物理	多数载流子。n 型半导体中为电子，p 型中为空穴。	Majoritätsladungsträgers
+Minoritätsladungsträger	Minoritätsladungsträger	半导体物理	少数载流子。n 型半导体中为空穴，p 型中为电子。	Minoritätsladungsträgers
+Majoritätsträger	Majoritätsträger	半导体物理	多数载流子	Majoritätsträgers
+Minoritätsträger	Minoritätsträger	半导体物理	少数载流子	Minoritätsträgers
+Elektron	Elektronen	半导体物理	电子，带负电	
+Loch	Löcher	半导体物理	空穴，价带中缺少一个电子所形成的等效正电载流子	
+Defektelektron	Defektelektronen	半导体物理	空穴	
+Elektron-Loch-Paar	Elektron-Loch-Paare	半导体物理	电子空穴对	
+Valenzelektron	Valenzelektronen	半导体物理	价电子	
+Elektronenpaarbindung	Elektronenpaarbindungen	半导体物理	电子对键，共价键	
+Elektronenüberschuss	Elektronenüberschüsse	半导体物理	电子过剩	
+Ladungsträgerdichte	Ladungsträgerdichten	半导体物理	载流子数密度	
+Ladungsträgerkonzentration	Ladungsträgerkonzentrationen	半导体物理	载流子浓度	
+Ladungsträgerbeweglichkeit	Ladungsträgerbeweglichkeiten	半导体物理	载流子迁移率	
+Ladungsträgertyp	Ladungsträgertypen	半导体物理	载流子类型	
+Ladungsträgerverteilung	Ladungsträgerverteilungen	半导体物理	载流子分布	
+Ladungstransport	-	半导体物理	电荷输运	
+Ladungsdichte	Ladungsdichten	半导体物理	电荷密度	
+Ladungsverteilung	Ladungsverteilungen	半导体物理	电荷分布	
+Halbleiter	Halbleiter	半导体物理	半导体	Halbleiters
+Halbleiterbauelement	Halbleiterbauelemente	半导体物理	半导体器件	
+Halbleitermaterial	Halbleitermaterialien	半导体物理	半导体材料	
+Halbleitersubstrat	Halbleitersubstrate	半导体物理	半导体衬底	
+Silizium	-	半导体物理	硅，元素符号 Si	
+n-Silizium	-	半导体物理	n 型硅	
+p-Silizium	-	半导体物理	p 型硅	
+Eigenleitung	-	半导体物理	本征导电	
+Eigenleitungsdichte	Eigenleitungsdichten	半导体物理	本征载流子浓度	
+Störstellenleitung	-	半导体物理	杂质导电	
+Bandlücke	Bandlücken	半导体物理	带隙，导带底与价带顶之间的能量差	
+Leitungsband	Leitungsbänder	半导体物理	导带	
+Valenzband	Valenzbänder	半导体物理	价带	
+Ferminiveau	Ferminiveaus	半导体物理	费米能级	Fermi-Niveau
+Rekombination	Rekombinationen	半导体物理	复合，电子与空穴成对消失的过程	
+Rekombinationsrate	Rekombinationsraten	半导体物理	复合速率	
+Raumladungszone	Raumladungszonen	半导体物理	空间电荷区，在 pn 结中通常指耗尽区	
+Sperrschicht	Sperrschichten	半导体物理	阻挡层，耗尽层	
+Verarmungszone	Verarmungszonen	半导体物理	耗尽区	
+pn-Übergang	pn-Übergänge	半导体物理	pn 结，p 型和 n 型半导体的交界区域	p-n-Übergang|pn-Übergangs
+Diffusionsstrom	Diffusionsströme	半导体物理	扩散电流，源于载流子浓度梯度	
+Driftstrom	Driftströme	半导体物理	漂移电流，源于电场作用下的载流子定向运动	
+Transistor	Transistoren	电路与器件	晶体管	
+Feldeffekttransistor	Feldeffekttransistoren	电路与器件	场效应晶体管	
+Bipolartransistor	Bipolartransistoren	电路与器件	双极型晶体管	
+Beschaltung	Beschaltungen	电路与器件	外接电路，接线方式	
+Ausgangsspannung	Ausgangsspannungen	电路与器件	输出电压	
+Eingangsspannung	Eingangsspannungen	电路与器件	输入电压	
+Eingangsstrom	Eingangsströme	电路与器件	输入电流	
+Ausgangsstrom	Ausgangsströme	电路与器件	输出电流	
+Innenleitwert	Innenleitwerte	电路与器件	内电导	
+Netzwerkgraph	Netzwerkgraphen	电路与器件	网络图，表示电路拓扑的图	
+Knoteninzidenzmatrix	Knoteninzidenzmatrizen	电路与器件	节点关联矩阵	
+Knotenleitwertsmatrix	Knotenleitwertsmatrizen	电路与器件	节点电导矩阵	
+Leitwertsmatrix	Leitwertsmatrizen	电路与器件	电导矩阵	
+Zweitormatrix	Zweitormatrizen	电路与器件	二端口矩阵	
+Kettenbeschreibung	Kettenbeschreibungen	电路与器件	链参数表示法	
+Hybridbeschreibung	Hybridbeschreibungen	电路与器件	混合参数表示法	
+Beschreibungsform	Beschreibungsformen	电路与器件	表示形式	
+Nullraumdarstellung	Nullraumdarstellungen	电路与器件	零空间表示	
+Bezugsknoten	Bezugsknoten	电路与器件	参考节点，其电位定义为零	
+Wechselstromrechnung	-	电路与器件	交流电路计算	
+Betriebsgröße	Betriebsgrößen	电路与器件	工作变量	
+Torgröße	Torgrößen	电路与器件	端口变量，端口电压或电流	
+Betriebsraum	Betriebsräume	电路与器件	工作空间	
+Bauteilgröße	Bauteilgrößen	电路与器件	元件参数或元件变量	
+Dualwandlung	Dualwandlungen	电路与器件	对偶变换	
+Quellwandlung	Quellwandlungen	电路与器件	电源等效变换	
+Dualitätskonstante	Dualitätskonstanten	电路与器件	对偶常数	
+Reaktanz	Reaktanzen	电路与器件	电抗，阻抗的虚部	
+Suszeptanz	Suszeptanzen	电路与器件	电纳，导纳的虚部	
+Gesamtschaltung	Gesamtschaltungen	电路与器件	整体电路	
+Widerstandsgerade	Widerstandsgeraden	电路与器件	电阻特性直线	
+Transistorschaltung	Transistorschaltungen	电路与器件	晶体管电路	
+Operationsverstärkerschaltung	Operationsverstärkerschaltungen	电路与器件	运算放大器电路	
+Bauelement	Bauelemente	电路与器件	元器件	
+Elementsymbol	Elementsymbole	电路与器件	元件符号	
+Mikrocontroller	Mikrocontroller	数字与计算机技术	微控制器，单片机	
+Festkommazahl	Festkommazahlen	数字与计算机技术	定点数	
+Integer	Integer	数字与计算机技术	整数，整型	
+Array	Arrays	数字与计算机技术	数组	
+Interrupt	Interrupts	数字与计算机技术	中断	
+Timer	Timer	数字与计算机技术	定时器	
+Pipelining	-	数字与计算机技术	流水线技术	
+Stackpointer	Stackpointer	数字与计算机技术	栈指针	
+Direktoperand	Direktoperanden	数字与计算机技术	立即数操作数	
+Zieloperand	Zieloperanden	数字与计算机技术	目标操作数	
+Registerblock	Registerblöcke	数字与计算机技术	寄存器组	
+Befehlsregister	Befehlsregister	数字与计算机技术	指令寄存器	
+Programmausführung	Programmausführungen	数字与计算机技术	程序执行	
+Funktionsdeklaration	Funktionsdeklarationen	数字与计算机技术	函数声明	
+Funktionsdefinition	Funktionsdefinitionen	数字与计算机技术	函数定义	
+Typspezifizierer	Typspezifizierer	数字与计算机技术	类型说明符	
+Umwandlungsspezifizierer	Umwandlungsspezifizierer	数字与计算机技术	转换说明符	
+Bitmuster	Bitmuster	数字与计算机技术	位模式	
+Eingangssignal	Eingangssignale	数字与计算机技术	输入信号	
+Ausgangssignal	Ausgangssignale	数字与计算机技术	输出信号	
+Demultiplexer	Demultiplexer	数字与计算机技术	数据分配器，多路解复用器	
+Subtrahierer	Subtrahierer	数字与计算机技术	减法器	
+Implikant	Implikanten	数字与计算机技术	蕴含项	
+Logiktabelle	Logiktabellen	数字与计算机技术	逻辑表	
+Überdeckungstabelle	Überdeckungstabellen	数字与计算机技术	覆盖表	
+KDNF	-	数字与计算机技术	完全析取范式，主析取范式	
+KKNF	-	数字与计算机技术	完全合取范式，主合取范式	
+DNF	-	数字与计算机技术	析取范式	
+KNF	-	数字与计算机技术	合取范式	
+High-Pegel	High-Pegel	数字与计算机技术	高电平	
+Low-Pegel	Low-Pegel	数字与计算机技术	低电平	
+Zeilenumformung	Zeilenumformungen	数学与课程	行变换	
+Spaltenvektor	Spaltenvektoren	数学与课程	列向量	
+Zeilenvektor	Zeilenvektoren	数学与课程	行向量	
+Übungsblatt	Übungsblätter	数学与课程	习题单	
+Tutorübung	Tutorübungen	数学与课程	助教习题课	
+Vorkurs	Vorkurse	数学与课程	预备课程	
+Prüfungstag	Prüfungstage	课程与技术	考试当天	
+Rechenregel	Rechenregeln	课程与技术	运算规则	
+Daten	-	课程与技术	数据，资料	
+LeseDaten	-	课程与技术	读取的数据	
+Bildraumdarstellung	Bildraumdarstellungen	课程与技术	像空间表示法	
+Gatterlaufzeit	Gatterlaufzeiten	课程与技术	门传播延迟	
+Zweigspannung	Zweigspannungen	课程与技术	支路电压	
+Zweigstrom	Zweigströme	课程与技术	支路电流	
+Signalverlauf	Signalverläufe	课程与技术	信号变化曲线	
+Übertragungskennlinie	Übertragungskennlinien	课程与技术	传输特性曲线	
+Kettenschaltung	Kettenschaltungen	课程与技术	级联电路	
+Quelloperand	Quelloperanden	课程与技术	源操作数	
+Sättigungsbereich	Sättigungsbereiche	课程与技术	饱和区	
+Zeitverhalten	-	课程与技术	时序特性，随时间变化的特性	
+Zweier-Komplement	Zweier-Komplemente	课程与技术	二进制补码	
