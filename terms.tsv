@@ -382,3 +382,13 @@ Quelloperand	Quelloperanden	课程与技术	源操作数
 Sättigungsbereich	Sättigungsbereiche	课程与技术	饱和区	
 Zeitverhalten	-	课程与技术	时序特性，随时间变化的特性	
 Zweier-Komplement	Zweier-Komplemente	课程与技术	二进制补码	
+Siliziumkristall	Siliziumkristalle	半导体物理	硅晶体，由硅原子按晶格排列形成。	Siliziumkristalls|Siliciumkristall|Siliciumkristalle|Siliciumkristallen
+Ladung	Ladungen	电学	电荷，电荷量 Q，单位为库仑（C）。正电荷为 positive Ladung，负电荷为 negative Ladung。	
+Phosphor	-	半导体物理	磷（P），在硅中通常作为施主，形成 n 型掺杂。	Phosphors
+Bor	-	半导体物理	硼（B），在硅中通常作为受主，形成 p 型掺杂。	Bors
+Kristall	Kristalle	固体物理	晶体	Kristalls
+Ion	Ionen	半导体物理	离子，带有净电荷的原子或原子团。	Ions
+ortsfest	-	半导体物理	位置固定的。掺杂离子固定在晶格中，不随载流子漂移。	ortsfeste|ortsfesten|ortsfester|ortsfestem|ortsfestes
+Phosphorion	Phosphorionen	半导体物理	磷离子。硅中的磷施主释放一个电子后，成为固定的正离子 P⁺。	Phosphorions
+Borion	Borionen	半导体物理	硼离子。硅中的硼受主接受一个电子后，成为固定的负离子 B⁻。	Borions
+Elementarladung	Elementarladungen	电学	元电荷 e，电子带电量为 −e，空穴带电量为 +e。	
