@@ -53,7 +53,7 @@ def scan(root, state):
     total = collections.Counter()
     for item in new.values():
         total.update(item['counts'])
-    known = {form.lower() for w, (_, _, _, forms) in read_terms().items() for form in forms | {w}}
+    known = {form.lower() for w, (_, _, _, forms, _) in read_terms().items() for form in forms | {w}}
     for name, counter in [('candidates', total), ('changed', delta)]:
         (state / (name + '.tsv')).write_text(''.join(
             f'{word}\t{n}\n' for word, n in counter.most_common() if word.lower() not in known))
