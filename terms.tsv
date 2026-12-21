@@ -4803,7 +4803,7 @@ Resolutionsgesetz	Resolutionsgesetze	数字技术	归结律，一致性定理。
 Resolutionsverfahren	Resolutionsverfahren	数字技术	归结法，反复应用归结律求全部质蕴含项	Resolutionsverfahrens	das
 Konsenssatz	Konsenssätze	数字技术	一致性定理	Konsenssatzes	der
 Konstanzgesetz	Konstanzgesetze	数字技术	常量律，变量与 0 或 1 运算的规则	Konstanzgesetzes	das
-Primterm	Primterme	数字技术	质项，质蕴含项或质隐含项	Primterms	der
+Primterm	Primterme	数字技术	质项，质蕴含项或质蕴含式	Primterms	der
 Primtermtabelle	Primtermtabellen	数字技术	质项表，用于选取最小覆盖		die
 Primimplikantenbestimmung	Primimplikantenbestimmungen	数字技术	求质蕴含项		die
 Dominanzrelation	Dominanzrelationen	数字技术	支配关系		die
@@ -6414,3 +6414,63 @@ vordere	-	学术德语	前面的	vorderer|vorderen|vorderes|vorderem|vorderste|v
 hintere	-	学术德语	后面的	hinterer|hinteren|hinteres|hinterem|hinterste|hintersten	
 vorletzte	-	学术德语	倒数第二的	vorletzter|vorletzten|vorletztes|vorletztem	
 drittletzte	-	学术德语	倒数第三的	drittletzter|drittletzten|drittletztes|drittletztem	
+Wyde	Wydes	计算机技术	双字节，16 位（MMIX 数据单位）		
+Tetra	Tetras	计算机技术	四字节，32 位（MMIX 数据单位）	Tetrabyte|Tetrabytes	
+Octa	Octas	计算机技术	八字节，64 位（MMIX 数据单位）	Octabyte|Octabytes	
+MMIX-Code	MMIX-Codes	计算机技术	MMIX 代码		der
+Loaderbefehl	Loaderbefehle	计算机技术	加载器指令，供加载器处理而不由处理器执行	Loaderbefehls|Loaderbefehles|Loader-Befehl|Loader-Befehle|Loader-Befehlen|Loader-Befehls	der
+Registerwortbreite	Registerwortbreiten	计算机技术	寄存器字宽		die
+Befehlszählerregister	Befehlszählerregister	计算机技术	程序计数器寄存器	Befehlszählerregisters|Befehlszähler-Register|Befehlszähler-Registers	das
+Maschinencodeebene	Maschinencodeebenen	计算机技术	机器码层面	Maschinencode-Ebene	die
+Hochsprachenebene	Hochsprachenebenen	计算机技术	高级语言层面	Hochsprachen-Ebene	die
+Assemblerebene	Assemblerebenen	计算机技术	汇编层面	Assembler-Ebene	die
+Radixpunkt	Radixpunkte	计算机技术	小数点，数的整数部分与小数部分的分界	Radixpunkts|Radixpunktes|Radix-Punkt|Radix-Punkts	der
+Endianness	-	计算机技术	字节序，多字节数据在内存中的排列次序	Endianess	die
+Ergebnisauswahl	-	计算机技术	结果选择		die
+Whitespace	Whitespaces	编程	空白字符，如空格、制表符和换行		der
+Cast	Casts	编程	强制类型转换		der
+Übersetzungsregel	Übersetzungsregeln	编程	编译规则，转换规则		die
+Adressvariable	Adressvariablen	编程	地址变量，指针变量		die
+Hex-Editor	Hex-Editoren	编程	十六进制编辑器	Hex-Editors	der
+Home-Verzeichnis	Home-Verzeichnisse	编程	用户主目录	Home-Verzeichnisses	das
+Desktop-Rechner	Desktop-Rechner	编程	台式计算机	Desktop-Rechners	der
+Bereichsprüfung	Bereichsprüfungen	编程	范围检查		die
+LCD-Display	LCD-Displays	编程	液晶显示屏		das
+PWM-Signal	PWM-Signale	编程	脉宽调制信号	PWM-Signals	das
+Quine-Verfahren	Quine-Verfahren	数字技术	奎因法，逐步合并只差一个变量的项以求全部质蕴含项	Quine-Verfahrens	das
+Kernprimimplikat	Kernprimimplikate	数字技术	必要质蕴含式，化简为或与式时必须保留	Kernprimimplikats|Kernprimimplikates	das
+Summenlaufzeit	Summenlaufzeiten	数字技术	总传播时间		die
+Gatterschwellspannung	Gatterschwellspannungen	数字技术	门的阈值电压，输出发生翻转时的输入电压		die
+Carry-Look-Ahead-Einheit	Carry-Look-Ahead-Einheiten	数字技术	超前进位单元	CLA-Einheit|CLA-Einheiten	die
+Ripple-Carry-Schaltung	Ripple-Carry-Schaltungen	数字技术	行波进位电路		die
+Bitvergleicher	Bitvergleicher	数字技术	位比较器	Bitvergleichers|Bit-Vergleicher|Bit-Vergleichers	der
+Pegelübergang	Pegelübergänge	数字技术	电平跳变	Pegelübergangs|Pegelüberganges	der
+Schreibdaten	-	数字技术	待写入的数据		
+Funktionalitätsäquivalenz	-	数字技术	功能等价		die
+Worst-Case	Worst-Cases	数字技术	最坏情况		der
+Blackbox	Blackboxes	数字技术	黑箱，只关心输入输出而不管内部结构	Black-Box	die
+Pinch-off	-	半导体物理	夹断，沟道在漏端消失	Pinch-offs	der
+Optimalsteuerung	Optimalsteuerungen	控制工程	最优控制		die
+Op-Amp-Realisierung	Op-Amp-Realisierungen	电路理论	运算放大器实现		die
+Nullorrealisierung	Nullorrealisierungen	电路理论	用零泛器实现	Nullor-Realisierung|Nullor-Realisierungen	die
+Nullorschaltung	Nullorschaltungen	电路理论	含零泛器的电路		die
+Negativimmittanzkonverter	Negativimmittanzkonverter	电路理论	负导抗变换器	Negativimmittanzkonverters|Negativ-Immittanz-Konverter|Negativ-Immittanz-Konverters	der
+Beschreibungsmatrix	Beschreibungsmatrizen	电路理论	描述矩阵，如电阻、电导或级联矩阵		die
+Spannungskennlinie	Spannungskennlinien	电路理论	电压特性曲线		die
+Aufhängepunkt	Aufhängepunkte	物理	悬挂点	Aufhängepunkts|Aufhängepunktes	der
+Laständerung	Laständerungen	电路理论	负载变化		die
+Gleichungsumformung	Gleichungsumformungen	数学	方程变形		die
+Einsetzverfahren	Einsetzverfahren	数学	代入法	Einsetzverfahrens	das
+Morgansche Gesetze	-	数字技术	德摩根定律。对与、或整体取反时，运算互换并各自取反	Morganschen Gesetze|De-Morgansche Gesetze	
+Gaußsches Eliminationsverfahren	-	线性代数	高斯消元法	Gaußschen Eliminationsverfahren|Gaußschen Eliminationsverfahrens	das
+Rücktrittsantrag	Rücktrittsanträge	学术德语	退考申请	Rücktrittsantrags|Rücktrittsantrages	der
+Anwesenheitskontrolle	Anwesenheitskontrollen	学术德语	考勤，核对到场人员		die
+Unterschriftenfeld	Unterschriftenfelder	学术德语	签名栏	Unterschriftenfelds|Unterschriftenfeldes	das
+Ersatzergebnis	Ersatzergebnisse	学术德语	替代结果，前一问未解出时可用来继续计算的给定值	Ersatzergebnisses	das
+Gruppenübung	Gruppenübungen	学术德语	小班习题课		die
+Textaufgabe	Textaufgaben	学术德语	应用题，文字题		die
+Datenpunkt	Datenpunkte	学术德语	数据点	Datenpunkts|Datenpunktes	der
+Nummerierung	Nummerierungen	学术德语	编号		die
+desweiteren	-	学术德语	此外，另外	des Weiteren	
+bedingt	-	学术德语	有条件的；由……引起的	bedingte|bedingten|bedingter|bedingtes|bedingtem	
+LED	LEDs	光电子学	发光二极管		die
