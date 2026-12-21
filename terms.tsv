@@ -33,7 +33,7 @@ Linearisierung	Linearisierungen	电路理论	线性化
 Verlustlosigkeit	-	电路理论	无损性	
 Reziprozität	-	电路理论	互易性	
 Passivität	-	电路理论	无源性	
-Schaltung	Schaltungen	电路理论	电路，接线方式	
+Schaltung	Schaltungen	电路理论	电路；接线方式	
 Netzwerk	Netzwerke	电路理论	网络，电网络	
 Netzwerkelement	Netzwerkelemente	电路理论	网络元件	
 Serienschaltung	Serienschaltungen	电路理论	串联	
@@ -66,7 +66,7 @@ Gyrator	Gyratoren	电路理论	回转器
 Kondensator	Kondensatoren	电路理论	电容器	
 Spule	Spulen	电路理论	线圈	
 Induktivität	Induktivitäten	电路理论	电感	
-Kapazität	Kapazitäten	电路理论	电容，容量	
+Kapazität	Kapazitäten	电路理论	电容；容量	
 Diode	Dioden	电路理论	二极管	
 Sperrrichtung	Sperrrichtungen	电路理论	反向，截止方向	
 Durchlassrichtung	Durchlassrichtungen	电路理论	正向，导通方向	
@@ -141,7 +141,7 @@ Ganzzahl	Ganzzahlen	计算机技术与编程	整数
 Eigenwert	Eigenwerte	分析与线性代数	特征值	Eigenwerts|Eigenwertes
 Eigenvektor	Eigenvektoren	分析与线性代数	特征向量	
 Eigenraum	Eigenräume	分析与线性代数	特征子空间	
-Abbildung	Abbildungen	分析与线性代数	映射，也可指插图	
+Abbildung	Abbildungen	分析与线性代数	映射（数学）；插图，图示（教材）	
 Abbildungsmatrix	Abbildungsmatrizen	分析与线性代数	映射的表示矩阵	
 Koeffizientenmatrix	Koeffizientenmatrizen	分析与线性代数	系数矩阵	
 Zeilenstufenform	Zeilenstufenformen	分析与线性代数	行阶梯形	
@@ -298,7 +298,7 @@ Driftstrom	Driftströme	半导体物理	漂移电流，源于电场作用下的�
 Transistor	Transistoren	电路与器件	晶体管	
 Feldeffekttransistor	Feldeffekttransistoren	电路与器件	场效应晶体管	
 Bipolartransistor	Bipolartransistoren	电路与器件	双极型晶体管	
-Beschaltung	Beschaltungen	电路与器件	外接电路，接线方式	
+Beschaltung	Beschaltungen	电路与器件	外接电路；接线方式	
 Ausgangsspannung	Ausgangsspannungen	电路与器件	输出电压	
 Eingangsspannung	Eingangsspannungen	电路与器件	输入电压	
 Eingangsstrom	Eingangsströme	电路与器件	输入电流	
@@ -392,3 +392,4 @@ ortsfest	-	半导体物理	位置固定的。掺杂离子固定在晶格中，�
 Phosphorion	Phosphorionen	半导体物理	磷离子。硅中的磷施主释放一个电子后，成为固定的正离子 P⁺。	Phosphorions
 Borion	Borionen	半导体物理	硼离子。硅中的硼受主接受一个电子后，成为固定的负离子 B⁻。	Borions
 Elementarladung	Elementarladungen	电学	元电荷 e，电子带电量为 −e，空穴带电量为 +e。	
+bezeichnen	-	学术德语	表示，指的是；把……称为……；标明，标记	bezeichnet|bezeichne|bezeichnest|bezeichnete|bezeichneten|bezeichnetest|bezeichnetet

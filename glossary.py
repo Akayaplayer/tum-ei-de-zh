@@ -37,23 +37,30 @@ def read_terms(path=ROOT / 'terms.tsv'):
     return terms
 
 
+def render_entry(word, subject, plural, meaning):
+    senses = dict.fromkeys(part.strip() for part in meaning.split('；') if part.strip())
+    if not senses:
+        raise ValueError(f'No meaning for {word}')
+    lines = ''.join(f'<p>{html.escape(sense)}</p>' for sense in senses)
+    note = subject if plural == '-' else f'{subject} · Pl. {plural}'
+    return f'<h1>{html.escape(word)}</h1>{lines}<p><small>{html.escape(note)}</small></p>'
+
+
 def build(terms, kit):
     out = ROOT / 'build'
     out.mkdir(exist_ok=True)
     kit = kit.resolve()
-    escape = html.escape
     with (out / 'terms.xml').open('w', encoding='utf-8') as xml:
         print('<d:dictionary xmlns="http://www.w3.org/1999/xhtml" xmlns:d="http://www.apple.com/DTDs/DictionaryService-1.0.rng">', file=xml)
         for i, (word, (subject, plural, meaning, forms)) in enumerate(sorted(terms.items())):
             print(f'<d:entry id="e{i}" d:title="{word}">', file=xml)
             for form in [word] + sorted(forms):
                 print(f'<d:index d:value="{form}" d:title="{word}"/>', file=xml)
-            plural_text = '' if plural == '-' else ' · Pl. ' + plural
-            print(f'<h1>{word}</h1><b>{escape(subject)}</b>{plural_text}<p>{escape(meaning)}</p></d:entry>', file=xml)
+            print(render_entry(word, subject, plural, meaning) + '</d:entry>', file=xml)
         print('</d:dictionary>', file=xml)
     name = '德汉简体 · EI 专业术语'
     info = dict(CFBundleIdentifier='org.eiglossary.dezh.terms', CFBundleName=name,
-                CFBundleDisplayName=name, CFBundleShortVersionString='1.0',
+                CFBundleDisplayName=name, CFBundleShortVersionString='1.1.0',
                 DCSDictionaryCSS='DefaultStyle.css',
                 DCSDictionaryLanguages=[dict(DCSDictionaryIndexLanguage='de',
                                              DCSDictionaryDescriptionLanguage='zh')])
