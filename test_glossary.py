@@ -12,6 +12,16 @@ class TestGlossary(unittest.TestCase):
                                ('Majoritätsladungsträger', '多数载流子')]:
             self.assertIn(expected, index[form])
 
+    def test_foreign_plurals_take_no_dative_n(self):
+        terms = read_terms()
+        for word, plural in [('Maximum', 'Maxima'), ('Lemma', 'Lemmata'),
+                             ('Rundungsmodus', 'Rundungsmodi')]:
+            _, shown, _, forms = terms[word]
+            self.assertEqual(plural, shown)
+            self.assertIn(plural, forms)
+            self.assertNotIn(plural + 'n', forms)
+        self.assertIn('Widerständen', terms['Widerstand'][3])
+
     def test_senses_before_metadata(self):
         self.assertEqual(render_entry('Abbildung', '数学', 'Abbildungen', '映射；插图'),
                          '<h1>Abbildung</h1><p>映射</p><p>插图</p>'

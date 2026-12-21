@@ -26,7 +26,8 @@ def read_terms(path=ROOT / 'terms.tsv'):
             forms = set(aliases.split('|')) if aliases else set()
             if plural != '-':
                 forms.add(plural)
-                if not plural.endswith(('n', 's')):
+                # Foreign plurals (Maxima, Modi) keep their form in the dative.
+                if not plural.endswith(('n', 's', 'a', 'i')):
                     forms.add(plural + 'n')
             if not word or word in terms or not subject or not re.search('[一-鿿]', meaning):
                 raise ValueError(f'Line {line}: duplicate or missing field')
