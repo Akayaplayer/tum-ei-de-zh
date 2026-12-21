@@ -6752,3 +6752,51 @@ interruptfähig	-	计算机技术	支持中断的	interruptfähige|interruptfäh
 unärer Ausdruck	-	编程	一元表达式，文法中包括后缀表达式和施加一元运算符形成的表达式	Unärer-Ausdruck|unäre Ausdruck|unären Ausdruck|unärem Ausdruck|unären Ausdrucks|unären Ausdruckes|unäre Ausdrücke|unären Ausdrücken|unärer Ausdrücke|unären Ausdrücke	
 additiver Ausdruck	-	编程	加法类表达式，包含加法和减法所在的优先级	Additiver-Ausdruck|additive Ausdruck|additiven Ausdruck|additivem Ausdruck|additiven Ausdrucks|additiven Ausdruckes|additive Ausdrücke|additiven Ausdrücken|additiver Ausdrücke|additiven Ausdrücke	
 multiplikativer Ausdruck	-	编程	乘法类表达式，包含乘法、除法和取余所在的优先级	Multiplikativer-Ausdruck|multiplikative Ausdruck|multiplikativen Ausdruck|multiplikativem Ausdruck|multiplikativen Ausdrucks|multiplikativen Ausdruckes|multiplikative Ausdrücke|multiplikativen Ausdrücken|multiplikativer Ausdrücke|multiplikativen Ausdrücke	
+Lichterzeugung	-	光电子学	发光，光的产生		die
+Kantenemitter	Kantenemitter	光电子学	边发射激光器，从芯片侧面出光的激光二极管	Kantenemitters	der
+Oberflächenemitter	Oberflächenemitter	光电子学	面发射激光器，垂直于芯片表面出光，例如 VCSEL	Oberflächenemitters	der
+Lichtwellenleitertechnik	-	光电子学	光纤技术，光波导技术		die
+Strahlquelle	Strahlquellen	光电子学	光源，辐射源		die
+Detektor	Detektoren	测量技术	探测器，检测器	Detektors	der
+Halbleiterstrahlungsemitter	Halbleiterstrahlungsemitter	光电子学	半导体发光器件	Halbleiterstrahlungsemitters	der
+Lichtemitter	Lichtemitter	光电子学	发光器件，光发射器	Lichtemitters	der
+optoelektronisch	-	光电子学	光电子的	optoelektronische|optoelektronischen|optoelektronischer|optoelektronisches|optoelektronischem	
+strahlend	-	半导体物理	辐射的，伴随发光的，如 strahlende Rekombination（辐射复合）	strahlende|strahlenden|strahlender|strahlendes|strahlendem	
+nichtstrahlend	-	半导体物理	非辐射的，不发光的，如 nichtstrahlende Rekombination（非辐射复合）	nichtstrahlende|nichtstrahlenden|nichtstrahlender|nichtstrahlendes|nichtstrahlendem|nicht strahlend|nicht strahlende|nicht strahlenden|nicht strahlender|nicht strahlendes|nicht strahlendem	
+lichtemittierend	-	光电子学	发光的	lichtemittierende|lichtemittierenden|lichtemittierender|lichtemittierendes|lichtemittierendem	
+Banddiagramm	Banddiagramme	半导体物理	能带图	Banddiagramms	das
+Ratengleichung	Ratengleichungen	光电子学	速率方程		die
+Lumineszenz	Lumineszenzen	光电子学	发光，冷发光。不由高温引起的光辐射		die
+Rekombinationszentrum	Rekombinationszentren	半导体物理	复合中心	Rekombinationszentrums	das
+Fangstelle	Fangstellen	半导体物理	陷阱，俘获中心。禁带中能暂时俘获载流子的能级		die
+Elektron-Loch-Rekombination	Elektron-Loch-Rekombinationen	半导体物理	电子-空穴复合		die
+Phonon	Phononen	半导体物理	声子，晶格振动的能量量子	Phonons	das
+Rotverschiebung	Rotverschiebungen	光电子学	红移，谱线向长波方向移动		die
+Emissionsenergie	Emissionsenergien	光电子学	发射能量，发射光子的能量		die
+Emissionswellenlänge	Emissionswellenlängen	光电子学	发射波长		die
+Wellenlängenbreite	Wellenlängenbreiten	光电子学	波长宽度，谱宽		die
+emittieren	-	光电子学	发射，发出	emittiere|emittierst|emittiert|emittierest|emittieret|emittierte|emittiertest|emittierten|emittiertet|emittierend|emittierende|emittierenden|emittierender|emittierendes|emittierendem|emittierter|emittiertes|emittiertem	
+Festkörperlaser	Festkörperlaser	光电子学	固体激光器	Festkörperlasers	der
+Populationsinversion	Populationsinversionen	光电子学	粒子数反转		die
+Füllfaktor	Füllfaktoren	光电子学	填充因子。太阳能电池最大功率与开路电压、短路电流乘积之比	Füllfaktors	der
+Halbleiter-Heterostruktur	Halbleiter-Heterostrukturen	光电子学	半导体异质结构	Halbleiterheterostruktur|Halbleiterheterostrukturen	die
+Halbleiter-Scheibenlaser	Halbleiter-Scheibenlaser	光电子学	半导体薄片激光器，半导体碟片激光器	Halbleiter-Scheibenlasers|Halbleiterscheibenlaser|Halbleiterscheibenlasers|Halbleiterscheibenlasern	der
+Pumpquelle	Pumpquellen	光电子学	泵浦源		die
+Pumplaser	Pumplaser	光电子学	泵浦激光器	Pumplasers	der
+Pumpleistung	Pumpleistungen	光电子学	泵浦功率		die
+Linienbreite	Linienbreiten	光电子学	线宽，谱线宽度		die
+Konversionseffizienz	Konversionseffizienzen	光电子学	转换效率		die
+Wellenlängenrauschen	-	光电子学	波长噪声	Wellenlängenrauschens	das
+einmodig	-	光电子学	单模的	einmodige|einmodigen|einmodiger|einmodiges|einmodigem	
+verlustarm	-	光电子学	低损耗的	verlustarme|verlustarmen|verlustarmer|verlustarmes|verlustarmem|verlustärmer|verlustärmere|verlustärmeren|verlustärmerer|verlustärmeres|verlustärmerem|verlustärmste|verlustärmsten|verlustärmster|verlustärmstes|verlustärmstem	
+rauscharm	-	电路理论	低噪声的	rauscharme|rauscharmen|rauscharmer|rauscharmes|rauscharmem|rauschärmer|rauschärmere|rauschärmeren|rauschärmerer|rauschärmeres|rauschärmerem|rauschärmste|rauschärmsten|rauschärmster|rauschärmstes|rauschärmstem	
+Photomultiplier	Photomultiplier	光电子学	光电倍增管	Photomultipliers	der
+Optosensorik	-	光电子学	光传感技术		die
+Energielücke	Energielücken	半导体物理	能隙，带隙		die
+vorspannen	-	电路理论	加偏置电压；预紧，施加预应力	vorspanne|vorspannst|vorspannt|vorspannte|vorspanntest|vorspannten|vorspanntet|vorspannest|vorspannet|spanne vor|spannst vor|spannt vor|spannen vor|spannte vor|spanntest vor|spannten vor|spanntet vor|vorzuspannen|vorspannend|vorspannende|vorspannenden|vorspannender|vorspannendes|vorspannendem|vorgespannt|vorgespannte|vorgespannten|vorgespannter|vorgespanntes|vorgespanntem	
+einkoppeln	-	光电子学	耦合输入，把光或信号耦合进去	einkopple|einkoppele|einkoppelst|einkoppelt|einkoppelte|einkoppeltest|einkoppelten|einkoppeltet|kopple ein|koppele ein|koppelst ein|koppelt ein|koppeln ein|koppelte ein|koppeltest ein|koppelten ein|koppeltet ein|einzukoppeln|einkoppelnd|einkoppelnde|einkoppelnden|einkoppelnder|einkoppelndes|einkoppelndem|eingekoppelt|eingekoppelte|eingekoppelten|eingekoppelter|eingekoppeltes|eingekoppeltem	
+anregen	-	物理	激发，激励；建议，促使	anrege|anregst|anregt|anregte|anregtest|anregten|anregtet|anregest|anreget|rege an|regst an|regt an|regen an|regte an|regtest an|regten an|regtet an|anzuregen|anregend|anregende|anregenden|anregender|anregendes|anregendem|angeregt|angeregte|angeregten|angeregter|angeregtes|angeregtem	
+Quantenfilm	Quantenfilme	光电子学	量子阱	Quantenfilms|Quantenfilmes	der
+Strahlqualität	Strahlqualitäten	光电子学	光束质量		die
+Modulationsfrequenz	Modulationsfrequenzen	通信	调制频率		die
+teildurchlässig	-	光电子学	部分透射的，半透明的	teildurchlässige|teildurchlässigen|teildurchlässiger|teildurchlässiges|teildurchlässigem	
