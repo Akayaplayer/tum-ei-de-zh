@@ -3486,7 +3486,7 @@ Phasenreserve	Phasenreserven	控制工程	相位裕度		die
 Amplitudenreserve	Amplitudenreserven	控制工程	幅值裕度，增益裕度		die
 Durchtrittsfrequenz	Durchtrittsfrequenzen	控制工程	穿越频率		die
 Übertragungsglied	Übertragungsglieder	控制工程	传递环节	Übertragungsglieds|Übertragungsgliedes	das
-Totzeit	Totzeiten	控制工程	时滞，死区时间		die
+Totzeit	Totzeiten	控制工程	时滞，死区时间；探测器的死时间，此间无法响应新信号		die
 Totzeitglied	Totzeitglieder	控制工程	时滞环节	Totzeitglieds|Totzeitgliedes	das
 Integrierglied	Integrierglieder	控制工程	积分环节	Integrierglieds|Integriergliedes	das
 Einschwingzeit	Einschwingzeiten	控制工程	调节时间，建立时间	Einschwingdauer|Einschwingdauern	die
@@ -6778,7 +6778,7 @@ Wellenlängenbreite	Wellenlängenbreiten	光电子学	波长宽度，谱宽		die
 emittieren	-	光电子学	发射，发出	emittiere|emittierst|emittiert|emittierest|emittieret|emittierte|emittiertest|emittierten|emittiertet|emittierend|emittierende|emittierenden|emittierender|emittierendes|emittierendem|emittierter|emittiertes|emittiertem	
 Festkörperlaser	Festkörperlaser	光电子学	固体激光器	Festkörperlasers	der
 Populationsinversion	Populationsinversionen	光电子学	粒子数反转		die
-Füllfaktor	Füllfaktoren	光电子学	填充因子。太阳能电池最大功率与开路电压、短路电流乘积之比	Füllfaktors	der
+Füllfaktor	Füllfaktoren	光电子学	填充因子。太阳能电池最大功率与开路电压、短路电流乘积之比；探测器有效感光面积占总面积的比例	Füllfaktors	der
 Halbleiter-Heterostruktur	Halbleiter-Heterostrukturen	光电子学	半导体异质结构	Halbleiterheterostruktur|Halbleiterheterostrukturen	die
 Halbleiter-Scheibenlaser	Halbleiter-Scheibenlaser	光电子学	半导体薄片激光器，半导体碟片激光器	Halbleiter-Scheibenlasers|Halbleiterscheibenlaser|Halbleiterscheibenlasers|Halbleiterscheibenlasern	der
 Pumpquelle	Pumpquellen	光电子学	泵浦源		die
@@ -6800,3 +6800,84 @@ Quantenfilm	Quantenfilme	光电子学	量子阱	Quantenfilms|Quantenfilmes	der
 Strahlqualität	Strahlqualitäten	光电子学	光束质量		die
 Modulationsfrequenz	Modulationsfrequenzen	通信	调制频率		die
 teildurchlässig	-	光电子学	部分透射的，半透明的	teildurchlässige|teildurchlässigen|teildurchlässiger|teildurchlässiges|teildurchlässigem	
+Avalanche-Photodiode	Avalanche-Photodioden	光电子学	雪崩光电二极管（APD），即 Lawinenphotodiode	Avalanchephotodiode|Avalanchephotodioden|Avalanche-Fotodiode|Avalanche-Fotodioden|Avalanchefotodiode|Avalanchefotodioden	die
+Hybridphotodetektor	Hybridphotodetektoren	光电子学	混合光电探测器，由光电阴极和雪崩光电二极管组合而成	Hybridphotodetektors|Hybridfotodetektor|Hybridfotodetektoren|Hybridfotodetektors	der
+Photoleitungsdetektor	Photoleitungsdetektoren	光电子学	光电导探测器，受光照后电导率发生变化	Photoleitungsdetektors|Fotoleitungsdetektor|Fotoleitungsdetektoren|Fotoleitungsdetektors	der
+Quantentopf-Infrarot-Photodetektor	Quantentopf-Infrarot-Photodetektoren	光电子学	量子阱红外光电探测器（QWIP）	Quantentopf-Infrarot-Photodetektors|Quantentopf-Infrarot-Fotodetektor|Quantentopf-Infrarot-Fotodetektoren|Quantentopf-Infrarot-Fotodetektors	der
+Silizium-Photomultiplier	Silizium-Photomultiplier	光电子学	硅光电倍增管（SiPM），由大量并联的雪崩光电二极管微单元组成	Silizium-Photomultipliers|Siliziumphotomultiplier|Siliziumphotomultipliers|Siliziumphotomultipliern|Silizium-Fotomultiplier|Silizium-Fotomultipliers|Siliziumfotomultiplier|Siliziumfotomultipliers|Siliziumfotomultipliern|Silizium-Fotomultipliern	der
+Einzelphotonendetektor	Einzelphotonendetektoren	光电子学	单光子探测器	Einzelphotonendetektors|Einzelfotonendetektor|Einzelfotonendetektoren|Einzelfotonendetektors	der
+Transimpedanzverstärker	Transimpedanzverstärker	电路理论	跨阻放大器（TIA），把输入电流转换为电压	Transimpedanzverstärkers	der
+Photodiodenverstärker	Photodiodenverstärker	光电子学	光电二极管放大器	Photodiodenverstärkers|Fotodiodenverstärker|Fotodiodenverstärkers|Fotodiodenverstärkern	der
+Absorptionszone	Absorptionszonen	光电子学	吸收区，光子被吸收并产生电子-空穴对的区域		die
+Multiplikationszone	Multiplikationszonen	光电子学	倍增区，载流子发生雪崩倍增的强电场区域		die
+Driftzone	Driftzonen	半导体物理	漂移区，载流子在电场作用下漂移的低掺杂区或本征区		die
+Antireflexionsschicht	Antireflexionsschichten	光电子学	减反射膜，增透膜	Anti-Reflexionsschicht|Anti-Reflexionsschichten	die
+Passivierung	Passivierungen	微电子	钝化；钝化层		die
+Deckschicht	Deckschichten	微电子	覆盖层，顶层		die
+Schichtaufbau	Schichtaufbauten	微电子	层结构，各层的排布方式	Schichtaufbaus|Schichtaufbaues	der
+Schichtabfolge	Schichtabfolgen	微电子	层序，各层的堆叠次序		die
+Mikrozelle	Mikrozellen	光电子学	微单元，硅光电倍增管的基本单元		die
+Löschwiderstand	Löschwiderstände	光电子学	淬灭电阻，与雪崩二极管串联，使雪崩放电停止	Löschwiderstands|Löschwiderstandes	der
+Photokathode	Photokathoden	光电子学	光电阴极，受光照后发射电子的电极	Fotokathode|Fotokathoden	die
+Gasphasenepitaxie	Gasphasenepitaxien	微电子	气相外延		die
+Diffusionsfläche	Diffusionsflächen	半导体物理	扩散面积，扩散区面积		die
+Stoßionisation	Stoßionisationen	半导体物理	碰撞电离。高能载流子撞击晶格，产生新的电子-空穴对		die
+Ladungslawine	Ladungslawinen	半导体物理	电荷雪崩，载流子雪崩		die
+Lawinenbildung	Lawinenbildungen	半导体物理	雪崩的形成		die
+Sekundärionisation	Sekundärionisationen	物理	二次电离，次级电离		die
+Schwellenspannung	Schwellenspannungen	电路理论	阈值电压；二极管的开启电压		die
+Sättigungssperrstrom	Sättigungssperrströme	电路理论	反向饱和电流，同 Sperrsättigungsstrom	Sättigungssperrstroms|Sättigungssperrstromes	der
+Reststrom	Restströme	电路理论	剩余电流，截止时仍存在的微小电流	Reststroms|Reststromes	der
+Eigenphotoleitung	-	光电子学	本征光电导，由带间跃迁引起	Eigenfotoleitung	die
+Störstellenphotoleitung	-	光电子学	杂质光电导，由杂质能级的光电离引起	Störstellenfotoleitung	die
+Photoionisation	Photoionisationen	物理	光电离	Fotoionisation|Fotoionisationen	die
+Ladungstrennung	Ladungstrennungen	物理	电荷分离		die
+Ladungssammlungseffizienz	Ladungssammlungseffizienzen	光电子学	电荷收集效率		die
+Parallelkapazität	Parallelkapazitäten	电路理论	并联电容		die
+Rückkopplungskapazität	Rückkopplungskapazitäten	电路理论	反馈电容		die
+Photoelektron	Photoelektronen	光电子学	光电子，物质吸收光子后释放的电子	Photoelektrons|Fotoelektron|Fotoelektronen|Fotoelektrons	das
+Sekundärelektron	Sekundärelektronen	物理	二次电子，次级电子	Sekundärelektrons	das
+Emissionskoeffizient	Emissionskoeffizienten	半导体物理	发射系数；二极管方程中的理想因子		der
+Feldstärkeverlauf	Feldstärkeverläufe	电磁场	场强的变化曲线，场强分布	Feldstärkeverlaufs|Feldstärkeverlaufes	der
+Feldstärkeverteilung	Feldstärkeverteilungen	电磁场	场强分布		die
+Raumladungsverteilung	Raumladungsverteilungen	半导体物理	空间电荷分布		die
+Quanteneffizienz	Quanteneffizienzen	光电子学	量子效率，产生的载流子数与入射光子数之比		die
+Stromempfindlichkeit	Stromempfindlichkeiten	光电子学	电流响应度，光电流与入射光功率之比（A/W）；电流灵敏度		die
+Detektivität	Detektivitäten	光电子学	探测率，噪声等效功率的倒数，表示探测弱光的能力		die
+Dunkelstromkennlinie	Dunkelstromkennlinien	光电子学	暗电流特性曲线		die
+Dunkelzählrate	Dunkelzählraten	光电子学	暗计数率（DCR），无光照时单光子探测器的误计数频率		die
+Dunkelrate	Dunkelraten	光电子学	暗计数率，Dunkelzählrate 的简称		die
+Nachweiswahrscheinlichkeit	Nachweiswahrscheinlichkeiten	测量技术	探测概率，探测效率		die
+Ionisationskoeffizient	Ionisationskoeffizienten	半导体物理	电离系数，单位漂移长度内的平均碰撞电离次数		der
+Zusatzrauschfaktor	Zusatzrauschfaktoren	光电子学	过剩噪声因子，表示雪崩倍增引入的附加噪声	Zusatzrauschfaktors	der
+Schrotrauschen	-	电路理论	散粒噪声，由载流子的离散性引起	Schrotrauschens	das
+Wärmerauschen	-	电路理论	热噪声	Wärmerauschens	das
+Stromrauschen	-	电路理论	电流噪声	Stromrauschens	das
+Verstärkerrauschen	-	电路理论	放大器噪声	Verstärkerrauschens	das
+Detektorrauschstrom	Detektorrauschströme	光电子学	探测器噪声电流	Detektorrauschstroms|Detektorrauschstromes	der
+Rauschstrom	Rauschströme	电路理论	噪声电流	Rauschstroms|Rauschstromes	der
+Abklingzeit	Abklingzeiten	电路理论	衰减时间		die
+Abklingflanke	Abklingflanken	电路理论	脉冲的衰减沿，后沿		die
+Packungsdichte	Packungsdichten	微电子	集成密度，封装密度；堆积密度		die
+Verstärkungs-Bandbreite-Produkt	Verstärkungs-Bandbreite-Produkte	电路理论	增益带宽积	Verstärkungs-Bandbreite-Produkts|Verstärkungs-Bandbreite-Produktes|Verstärkungs-Bandbreiten-Produkt|Verstärkungs-Bandbreiten-Produkts|Verstärkungs-Bandbreiten-Produktes|Verstärkungs-Bandbreiten-Produkte|Verstärkungs-Bandbreiten-Produkten	das
+Amplitudenüberhöhung	Amplitudenüberhöhungen	电路理论	幅频响应的峰值，增益尖峰		die
+Überschwinger	Überschwinger	控制工程	过冲，超调	Überschwingers	der
+Linearitätsbereich	Linearitätsbereiche	测量技术	线性范围，线性区	Linearitätsbereichs|Linearitätsbereiches	der
+Empfindlichkeitsschwankung	Empfindlichkeitsschwankungen	测量技术	灵敏度波动		die
+Integrationszeit	Integrationszeiten	测量技术	积分时间		die
+Empfangswellenlänge	Empfangswellenlängen	光电子学	接收波长		die
+Spektralbereich	Spektralbereiche	光电子学	光谱范围，波段	Spektralbereichs|Spektralbereiches	der
+einstrahlen	-	光电子学	照射，射入	einstrahle|einstrahlst|einstrahlt|einstrahlest|einstrahlet|einstrahlte|einstrahltest|einstrahlten|einstrahltet|strahle ein|strahlst ein|strahlt ein|strahlest ein|strahlet ein|strahlte ein|strahltest ein|strahlten ein|strahltet ein|strahlen ein|einzustrahlen|einstrahlend|einstrahlende|einstrahlenden|einstrahlender|einstrahlendes|einstrahlendem|eingestrahlt|eingestrahlte|eingestrahlten|eingestrahlter|eingestrahltes|eingestrahltem|strahl ein	
+abziehen	-	学术德语	减去，扣除；引出，抽走	abziehe|abziehst|abzieht|abziehest|abziehet|abzog|abzogst|abzogen|abzogt|abzöge|abzögest|abzögen|abzöget|ziehe ab|ziehst ab|zieht ab|ziehest ab|ziehet ab|zog ab|zogst ab|zogen ab|zogt ab|zöge ab|zögest ab|zögen ab|zöget ab|ziehen ab|abzuziehen|abziehend|abziehende|abziehenden|abziehender|abziehendes|abziehendem|abgezogen|abgezogene|abgezogenen|abgezogener|abgezogenes|abgezogenem|zieh ab	
+abtransportieren	-	学术德语	运走，导出	abtransportiere|abtransportierst|abtransportiert|abtransportierest|abtransportieret|abtransportierte|abtransportiertest|abtransportierten|abtransportiertet|transportiere ab|transportierst ab|transportiert ab|transportierest ab|transportieret ab|transportierte ab|transportiertest ab|transportierten ab|transportiertet ab|transportieren ab|abzutransportieren|abtransportierend|abtransportierende|abtransportierenden|abtransportierender|abtransportierendes|abtransportierendem|abtransportierter|abtransportiertes|abtransportiertem|transportier ab	
+freisetzen	-	物理	释放	freisetze|freisetzt|freisetzest|freisetzet|freisetzte|freisetztest|freisetzten|freisetztet|setze frei|setzt frei|setzest frei|setzet frei|setzte frei|setztest frei|setzten frei|setztet frei|setzen frei|freizusetzen|freisetzend|freisetzende|freisetzenden|freisetzender|freisetzendes|freisetzendem|freigesetzt|freigesetzte|freigesetzten|freigesetzter|freigesetztes|freigesetztem|setz frei	
+vervielfältigen	-	学术德语	使倍增；复制	vervielfältige|vervielfältigst|vervielfältigt|vervielfältigest|vervielfältiget|vervielfältigte|vervielfältigtest|vervielfältigten|vervielfältigtet|vervielfältigend|vervielfältigende|vervielfältigenden|vervielfältigender|vervielfältigendes|vervielfältigendem|vervielfältigter|vervielfältigtes|vervielfältigtem|vervielfältig	
+abklingen	-	电路理论	衰减，逐渐减弱	abklinge|abklingst|abklingt|abklingest|abklinget|abklang|abklangst|abklangen|abklangt|abklänge|abklängest|abklängen|abklänget|klinge ab|klingst ab|klingt ab|klingest ab|klinget ab|klang ab|klangst ab|klangen ab|klangt ab|klänge ab|klängest ab|klängen ab|klänget ab|klingen ab|abzuklingen|abklingend|abklingende|abklingenden|abklingender|abklingendes|abklingendem|abgeklungen|abgeklungene|abgeklungenen|abgeklungener|abgeklungenes|abgeklungenem|kling ab	
+einbrechen	-	学术德语	骤降，急剧下跌	einbreche|einbrichst|einbricht|einbrechest|einbrechet|einbrach|einbrachst|einbrachen|einbracht|einbräche|einbrächest|einbrächen|einbrächet|einbrecht|breche ein|brichst ein|bricht ein|brechest ein|brechet ein|brach ein|brachst ein|brachen ein|bracht ein|bräche ein|brächest ein|brächen ein|brächet ein|brechen ein|brecht ein|einzubrechen|einbrechend|einbrechende|einbrechenden|einbrechender|einbrechendes|einbrechendem|eingebrochen|eingebrochene|eingebrochenen|eingebrochener|eingebrochenes|eingebrochenem|brich ein	
+lichtempfindlich	-	光电子学	光敏的，感光的	lichtempfindliche|lichtempfindlichen|lichtempfindlicher|lichtempfindliches|lichtempfindlichem|lichtempfindlichere|lichtempfindlicheren|lichtempfindlicherer|lichtempfindlicheres|lichtempfindlicherem|lichtempfindlichste|lichtempfindlichsten|lichtempfindlichster|lichtempfindlichstes|lichtempfindlichstem	
+lichtdurchlässig	-	光电子学	透光的	lichtdurchlässige|lichtdurchlässigen|lichtdurchlässiger|lichtdurchlässiges|lichtdurchlässigem|lichtdurchlässigere|lichtdurchlässigeren|lichtdurchlässigerer|lichtdurchlässigeres|lichtdurchlässigerem|lichtdurchlässigste|lichtdurchlässigsten|lichtdurchlässigster|lichtdurchlässigstes|lichtdurchlässigstem	
+großflächig	-	学术德语	大面积的	großflächige|großflächigen|großflächiger|großflächiges|großflächigem|großflächigere|großflächigeren|großflächigerer|großflächigeres|großflächigerem|großflächigste|großflächigsten|großflächigster|großflächigstes|großflächigstem	
+schmalbandig	-	信号处理	窄带的	schmalbandige|schmalbandigen|schmalbandiger|schmalbandiges|schmalbandigem|schmalbandigere|schmalbandigeren|schmalbandigerer|schmalbandigeres|schmalbandigerem|schmalbandigste|schmalbandigsten|schmalbandigster|schmalbandigstes|schmalbandigstem	
+rauschäquivalent	-	光电子学	噪声等效的，如 rauschäquivalente Leistung（噪声等效功率）	rauschäquivalente|rauschäquivalenten|rauschäquivalenter|rauschäquivalentes|rauschäquivalentem	
+photovoltaisch	-	光电子学	光伏的	photovoltaische|photovoltaischen|photovoltaischer|photovoltaisches|photovoltaischem|fotovoltaisch|fotovoltaische|fotovoltaischen|fotovoltaischer|fotovoltaisches|fotovoltaischem	
+photogeneriert	-	光电子学	光生的，由光照产生的	photogenerierte|photogenerierten|photogenerierter|photogeneriertes|photogeneriertem|fotogeneriert|fotogenerierte|fotogenerierten|fotogenerierter|fotogeneriertes|fotogeneriertem	
