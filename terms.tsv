@@ -7833,7 +7833,7 @@ Tiefentladung	Tiefentladungen	电能技术	深度放电		die
 Ladezustand	Ladezustände	电能技术	荷电状态，SOC	Ladezustands|Ladezustandes	der
 Energiewandler	Energiewandler	电能技术	能量转换器	Energiewandlers	der
 Energiemenge	Energiemengen	电能技术	能量数量		die
-Hochspannungs-Gleichstrom-Übertragung	Hochspannungs-Gleichstrom-Übertragungen	电能技术	高压直流输电	HGÜ	die
+Hochspannungs-Gleichstrom-Übertragung	Hochspannungs-Gleichstrom-Übertragungen	电能技术	高压直流输电	HGÜ|Hochspannungsgleichstromübertragung|Hochspannungsgleichstromübertragungen	die
 Teilentladung	Teilentladungen	电能技术	局部放电		die
 Durchschlag	Durchschläge	电能技术	击穿	Durchschlags|Durchschlages	der
 Durchschlagfestigkeit	Durchschlagfestigkeiten	电能技术	击穿强度，介电强度	Durchschlagsfestigkeit	die
@@ -10692,7 +10692,7 @@ Array-Multiplizierer	Array-Multiplizierer	数字技术	阵列乘法器	Array-Mul
 Wallace-Tree-Multiplizierer	Wallace-Tree-Multiplizierer	数字技术	华莱士树乘法器	Wallace-Tree-Multiplizierers	der
 Booth-Algorithmus	-	数字技术	布斯乘法算法	Booth-Algorithmuses	der
 Dividierer-Schaltung	Dividierer-Schaltungen	数字技术	除法器电路		die
-Multiplizierer-Schaltung	Multiplizierer-Schaltungen	数字技术	乘法器电路		die
+Multiplizierer-Schaltung	Multiplizierer-Schaltungen	数字技术	乘法器电路	Multipliziererschaltung|Multipliziererschaltungen	die
 Gleichheitskomparator	Gleichheitskomparatoren	数字技术	相等比较器	Gleichheitskomparators	der
 Größenkomparator	Größenkomparatoren	数字技术	数值大小比较器	Größenkomparators	der
 Adressdekodierer	Adressdekodierer	数字技术	地址译码器	Adressdekodierers	der
@@ -12525,7 +12525,6 @@ Modularität	-	编程	模块化程度，模块性		die
 Backspace	-	编程	退格，退格键	Backspaces	der
 Tastatureingabe	Tastatureingaben	编程	键盘输入		die
 Verknüpfungsoperator	Verknüpfungsoperatoren	数字技术	逻辑运算符，连接运算符	Verknüpfungsoperators	der
-Multipliziererschaltung	Multipliziererschaltungen	数字技术	乘法器电路		die
 Minimierungsmethode	Minimierungsmethoden	数字技术	（逻辑函数的）化简方法，最小化方法		die
 Resolventenbildung	Resolventenbildungen	数字技术	求归结项，构造消解式		die
 Inverterring	Inverterringe	数字技术	反相器环	Inverterrings|Inverter-Ring|Inverter-Rings|Inverter-Ringe	der
@@ -12536,7 +12535,7 @@ Restfunktion	Restfunktionen	数字技术	余函数，固定某变量取值后剩
 Multibitvektor	Multibitvektoren	数字技术	多位向量	Multibitvektors	der
 Tautologiebeweis	Tautologiebeweise	数字技术	永真性证明	Tautologiebeweises	der
 Sequenzdetektion	Sequenzdetektionen	数字技术	序列检测		die
-Paritätswort	Paritätsworte	数字技术	奇偶校验字	Paritätsworts|Paritätswortes	das
+Paritätswort	Paritätsworte	数字技术	奇偶校验字	Paritätsworts|Paritätswortes|Paritätswörter|Paritätswörtern	das
 Prüfsummenerzeugung	Prüfsummenerzeugungen	数字技术	校验和生成		die
 Prüfsummenberechnung	Prüfsummenberechnungen	数字技术	校验和计算		die
 Schaltungsentwickler	Schaltungsentwickler	数字技术	电路设计人员	Schaltungsentwicklers	der
@@ -12675,7 +12674,7 @@ Ohm	-	物理	欧姆，电阻单位 Ω	Ohms	das
 Normaldruck	-	物理	标准大气压	Normaldrucks|Normaldruckes	der
 Spurhalteassistent	Spurhalteassistenten	自动化	车道保持辅助系统		der
 Bremsassistent	Bremsassistenten	自动化	制动辅助系统		der
-Abstandsradar	Abstandsradare	自动化	测距雷达	Abstandsradars	der
+Abstandsradar	Abstandsradare	自动化	测距雷达	Abstandsradars	das
 Steuerungsanlage	Steuerungsanlagen	自动化	控制设备		die
 Telekommunikationstechnik	Telekommunikationstechniken	通信	电信技术		die
 Breitband	-	通信	宽带	Breitbands|Breitbandes	das
@@ -13287,7 +13286,6 @@ Leerlaufverlust	Leerlaufverluste	电能技术	空载损耗	Leerlaufverlustes|Lee
 Kernverlust	Kernverluste	电能技术	铁心损耗，磁芯损耗	Kernverlustes|Kernverlusts|Kernverlusten	der
 Schwungmasse	Schwungmassen	电能技术	转动惯量体，飞轮质量		die
 Lastflussberechnung	Lastflussberechnungen	电能技术	潮流计算		die
-Hochspannungsgleichstromübertragung	Hochspannungsgleichstromübertragungen	电能技术	高压直流输电（HGÜ）		die
 Hochspannungstransformator	Hochspannungstransformatoren	电能技术	高压变压器	Hochspannungstransformators	der
 Ringkerntransformator	Ringkerntransformatoren	电能技术	环形变压器	Ringkerntransformators	der
 Autotransformator	Autotransformatoren	电能技术	自耦变压器	Autotransformators	der
@@ -13783,7 +13781,7 @@ messtechnisch	-	测量技术	测量技术上的，用测量手段的	messtechnis
 mittig	-	工程力学	居中的	mittige|mittigen|mittiger|mittiges|mittigem	
 nachrangig	-	学术德语	次要的，优先级较低的	nachrangige|nachrangigen|nachrangiger|nachrangiges|nachrangigem	
 oberflächenmontiert	-	微电子	表面贴装的	oberflächenmontierte|oberflächenmontierten|oberflächenmontierter|oberflächenmontiertes|oberflächenmontiertem	
-speicherprogrammierbar	-	自动化	可编程的；speicherprogrammierbare Steuerung：可编程逻辑控制器（PLC，德语缩写 SPS）	speicherprogrammierbare|speicherprogrammierbaren|speicherprogrammierbarer|speicherprogrammierbares|speicherprogrammierbarem	
+speicherprogrammierbar	-	自动化	可编程的（speicherprogrammierbare Steuerung：PLC，德语缩写 SPS）	speicherprogrammierbare|speicherprogrammierbaren|speicherprogrammierbarer|speicherprogrammierbares|speicherprogrammierbarem	
 stoffspezifisch	-	材料科学	由材料决定的，材料特有的	stoffspezifische|stoffspezifischen|stoffspezifischer|stoffspezifisches|stoffspezifischem	
 ungekoppelt	-	电路理论	未耦合的	ungekoppelte|ungekoppelten|ungekoppelter|ungekoppeltes|ungekoppeltem	
 ungleichnamig	-	电磁场	异性的（电荷、磁极）；（分数）异分母的	ungleichnamige|ungleichnamigen|ungleichnamiger|ungleichnamiges|ungleichnamigem	
@@ -15198,7 +15196,7 @@ je nach	-	学术德语	取决于，视……而定（+ 第三格）
 je nachdem	-	学术德语	视情况而定		
 bis auf	-	学术德语	除了；bis auf eine Konstante：相差一个常数（+ 第四格）		
 in diesem Fall	-	学术德语	在这种情况下		
-vor allem	-	学术德语	首先，尤其		
+vor allem	-	学术德语	尤其，主要		
 unter Umständen	-	学术德语	可能，在某些情况下；缩写为 u. U.		
 ohne Weiteres	-	学术德语	直接，轻易地	ohne weiteres	
 bei Bedarf	-	学术德语	需要时		
@@ -15244,18 +15242,18 @@ hoch drei	-	数学	的三次方
 weder noch	-	学术德语	既不……也不……（weder A noch B）		
 sowohl als auch	-	学术德语	既……又……（sowohl A als auch B）		
 entweder oder	-	学术德语	要么……要么……（entweder A oder B）		
-i. A.	-	学术德语	一般来说（im Allgemeinen 的缩写）		
+i. A.	-	学术德语	一般来说（im Allgemeinen 的缩写）	i. A|i.A.|i.A	
 sog.	-	学术德语	所谓的（sogenannt 的缩写）		
 zzgl.	-	学术德语	另加（zuzüglich 的缩写）	zzgl	
-max.	-	学术德语	最大，最多（maximal 的缩写）		
-min.	-	学术德语	最小，至少（minimal 的缩写）；分钟		
-Nr.	-	学术德语	编号，第……号（Nummer 的缩写）		
-u. U.	-	学术德语	可能（unter Umständen 的缩写）		
-z. T.	-	学术德语	部分地（zum Teil 的缩写）		
-o. g.	-	学术德语	上述的（oben genannt 的缩写）		
-m. a. W.	-	学术德语	换句话说（mit anderen Worten 的缩写）		
-q. e. d.	-	数学	证毕		
-f. ü.	-	数学	几乎处处（fast überall 的缩写）		
+max.	-	学术德语	最大，最多（maximal 的缩写）	max	
+min.	-	学术德语	最小，至少（minimal 的缩写）；分钟	min	
+Nr.	-	学术德语	编号，第……号（Nummer 的缩写）	Nr	
+u. U.	-	学术德语	可能（unter Umständen 的缩写）	u. U|u.U.|u.U	
+z. T.	-	学术德语	部分地（zum Teil 的缩写）	z. T|z.T.|z.T	
+o. g.	-	学术德语	上述的（oben genannt 的缩写）	o. g|o.g.|o.g	
+m. a. W.	-	学术德语	换句话说（mit anderen Worten 的缩写）	m. a. W|m.a.W.|m.a.W	
+q. e. d.	-	数学	证毕	q. e. d|q.e.d.|q.e.d	
+f. ü.	-	数学	几乎处处（fast überall 的缩写）	f. ü|f.ü.|f.ü	
 entspr.	-	学术德语	相应的（entsprechend 的缩写）	entspr	
 insb.	-	学术德语	特别是（insbesondere 的缩写）	insb	
 jew.	-	学术德语	各自，每次（jeweils 的缩写）	jew	
@@ -15597,7 +15595,7 @@ Aufsichtsperson	Aufsichtspersonen	学术德语	监考人员		die
 Klausurbogen	Klausurbogen	学术德语	考卷，答题纸	Klausurbögen|Klausurbogens	der
 Angabenblatt	Angabenblätter	学术德语	题目卷	Angabenblatts|Angabenblattes|Angabenblättern	das
 Vorlesungsskript	Vorlesungsskripte	学术德语	讲义	Vorlesungsskripten|Vorlesungsskripts|Vorlesungsskriptes	das
-Semesterferien	-	学术德语	学期假期（复数）		
+Semesterferien	-	学术德语	两学期之间的假期，寒暑假（复数）		
 Lerngruppe	Lerngruppen	学术德语	学习小组		die
 Übungsgruppe	Übungsgruppen	学术德语	习题课小组		die
 Tutor	Tutoren	学术德语	助教，辅导员	Tutors	der
