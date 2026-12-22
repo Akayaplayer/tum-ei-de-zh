@@ -2,7 +2,7 @@
 
 面向德语授课的电气工程与信息技术课程。覆盖电路、数字技术、半导体、计算机技术、编程和数学。非 TUM 官方项目。
 
-[浏览和编辑词条](terms.tsv) · [贡献指南](CONTRIBUTING.md) · [AI 协作规范](AGENTS.md) · [下载 macOS 专业版](https://github.com/dingyuanda44-a11y/tum-ei-de-zh/releases/latest)
+[浏览和编辑词条](terms.tsv) · [贡献指南](CONTRIBUTING.md) · [AI 协作规范](AGENTS.md) · [下载 macOS 专业版](https://github.com/Ayakaplayer/tum-ei-de-zh/releases/latest)
 
 <img width="363" height="231" alt="image" src="https://github.com/user-attachments/assets/2a7e7f58-08aa-49f1-976c-61e889799867" />
 
@@ -20,12 +20,14 @@
 
 仅支持 macOS 自带的「词典」，不支持 Windows、iPhone 和 iPad。其他系统可以直接在网页上搜索[词条表](terms.tsv)。
 
-1. 从[发布页](https://github.com/dingyuanda44-a11y/tum-ei-de-zh/releases/latest)下载 EI-Glossary.zip 并解压。
+1. 从[发布页](https://github.com/Ayakaplayer/tum-ei-de-zh/releases/latest)下载 EI-Glossary.zip 并解压。
 2. 打开「词典」，点「文件 → 打开词典文件夹」，把 EI-Glossary.dictionary 放进去。
 3. 重新打开「词典」，在设置中勾选「德汉简体 · EI 专业术语」，并拖到靠前的位置。
 4. 在网页、PDF 等文字上用力点按单词，即可查词。德语中部分组合词可能未收录，可以尝试先分开选中再查询
 
 词典不会自动更新。需要新词条时，重新下载发布页的最新版，替换旧文件。发布页可能比词条表晚几天。
+
+有动手能力的话，也可以自己写脚本，定时拉取本仓库并重新构建词典。
 
 ## 使用前请了解
 
@@ -34,7 +36,7 @@
 
 ## 报错和补词
 
-发现错译、缺词或查不到的词形，请[提交 Issue](https://github.com/dingyuanda44-a11y/tum-ei-de-zh/issues/new)，写明德语词、现有释义和建议的释义。也可以按[贡献指南](CONTRIBUTING.md)提交 PR，由维护者审核后合并。
+发现错译、缺词或查不到的词形，请[提交 Issue](https://github.com/Ayakaplayer/tum-ei-de-zh/issues/new)，写明德语词、现有释义和建议的释义。也可以按[贡献指南](CONTRIBUTING.md)提交 PR，由维护者审核后合并。
 
 请不要上传讲义、习题、试题的原文或截图，也不要填写姓名、学号等个人信息。Issue 和 PR 都是公开的。
 
