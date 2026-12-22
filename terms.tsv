@@ -570,7 +570,7 @@ Sternschaltung	Sternschaltungen	电路理论	星形联结，Y 联结		die
 Dreieckschaltung	Dreieckschaltungen	电路理论	三角形联结，Δ 联结		die
 Brückenschaltung	Brückenschaltungen	电路理论	桥式电路，电桥		die
 Abzweigschaltung	Abzweigschaltungen	电路理论	梯形电路		die
-Serien-Parallel-Schaltung	Serien-Parallel-Schaltungen	电路理论	串并联连接；二端口网络的输入端串联、输出端并联	Serien-Parallelschaltung|Serien-Parallelschaltungen|Serien-Parallelverschaltung|Serien-Parallelverschaltungen|Serienparallelschaltung|Serienparallelschaltungen|Parallelserienschaltung	die
+Serien-Parallel-Schaltung	Serien-Parallel-Schaltungen	电路理论	串并联连接；二端口网络的输入端串联、输出端并联	Serien-Parallelschaltung|Serien-Parallelschaltungen|Serien-Parallelverschaltung|Serien-Parallelverschaltungen|Serienparallelschaltung|Serienparallelschaltungen	die
 Zusammenschaltung	Zusammenschaltungen	电路理论	互连，连接在一起		die
 Kaskadierung	Kaskadierungen	电路理论	级联		die
 Kurzschlussbrücke	Kurzschlussbrücken	电路理论	短路跨接线		die
@@ -4422,7 +4422,7 @@ Nebendiagonalelement	Nebendiagonalelemente	线性代数	非主对角元，位于
 Innenprodukt	Innenprodukte	线性代数	内积，用于定义向量的长度和夹角	Innenprodukts|Innenproduktes	das
 Schiefsymmetrie	-	线性代数	反对称性，矩阵的转置等于原矩阵的负矩阵		die
 Hybridschaltung	Hybridschaltungen	电路理论	混合连接，二端口网络的一侧串联、另一侧并联		die
-Parallel-Serien-Schaltung	Parallel-Serien-Schaltungen	电路理论	并串联连接，二端口网络的输入端并联、输出端串联	Parallel-Serienschaltung|Parallel-Serienschaltungen	die
+Parallel-Serien-Schaltung	Parallel-Serien-Schaltungen	电路理论	并串联连接，二端口网络的输入端并联、输出端串联	Parallel-Serienschaltung|Parallel-Serienschaltungen|Parallelserienschaltung|Parallelserienschaltungen	die
 Zeigerdarstellung	Zeigerdarstellungen	电路理论	相量表示法，用复数表示同频正弦量的幅值和相位		die
 Kleinsignalnäherung	Kleinsignalnäherungen	电路理论	小信号近似，在工作点附近用线性关系近似非线性特性	Kleinsignal-Näherung|Kleinsignal-Näherungen	die
 Eintorgrundschaltung	Eintorgrundschaltungen	电路理论	单端口网络的基本电路		die
@@ -8072,7 +8072,7 @@ Windung	Windungen	电路理论	（线圈）匝		die
 Streufluss	Streuflüsse	电路理论	漏磁通	Streuflusses	der
 Kreisgüte	-	电路理论	谐振回路品质因数		die
 Resonanzüberhöhung	Resonanzüberhöhungen	电路理论	谐振升高		die
-Kerbfilter	Kerbfilter	电路理论	陷波滤波器	Kerbfilters	das|der
+Kerbfilter	Kerbfilter	电路理论	陷波滤波器	Kerbfilters|Kerbenfilter|Kerbenfilters|Notch-Filter|Notch-Filters	das|der
 Bandpassfilter	Bandpassfilter	电路理论	带通滤波器	Bandpassfilters	das|der
 Gleichrichtwert	Gleichrichtwerte	电路理论	整流平均值	Gleichrichtwerts|Gleichrichtwertes	der
 Formfaktor	Formfaktoren	电路理论	波形因数，有效值与整流平均值之比	Formfaktors	der
@@ -9907,7 +9907,7 @@ Kleinsignalstromverstärkung	Kleinsignalstromverstärkungen	微电子	小信号�
 Normalbetrieb	-	微电子	正向放大工作模式	Normalbetriebes|Normalbetriebs|Vorwärtsbetrieb|aktiver Vorwärtsbetrieb	der
 Inversbetrieb	-	微电子	反向工作模式，倒置模式	Inversbetriebes|Inversbetriebs|Rückwärtsbetrieb	der
 Sättigungsbetrieb	-	微电子	饱和导通模式（双极型晶体管）	Sättigungsbetriebes|Sättigungsbetriebs	der
-Kollektorsperrstrom	Kollektorsperrströme	微电子	集电极反向截止电流	Kollektorsperrstromes|Kollektorsperrstroms|Reststrom|Reststromes|Reststroms	der
+Kollektorsperrstrom	Kollektorsperrströme	微电子	集电极反向截止电流	Kollektorsperrstromes|Kollektorsperrstroms	der
 Kollektor-Basis-Spannung	Kollektor-Basis-Spannungen	微电子	集基电压 U_CB = U_CE − U_BE		die
 Kollektor-Emitter-Sättigungsspannung	Kollektor-Emitter-Sättigungsspannungen	微电子	集射饱和压降 U_CE,sat	Restspannung|Restspannungen	die
 Basisbahnwiderstand	Basisbahnwiderstände	微电子	基区体扩展电阻 r_bb′	Basisbahnwiderstandes|Basisbahnwiderstands	der
@@ -9968,7 +9968,7 @@ Ausheilen	-	半导体物理	退火修复，晶格修复	Ausheilens|Ausheilung|Gi
 Tempern	-	半导体物理	退火，热处理	Annealing|Temperns	das
 schnelles thermisches Ausheilen	-	半导体物理	快速热退火	RTA|RTP|Rapid Thermal Annealing|Schnelles thermisches Ausheilen|schnellen thermischen Ausheilens	
 Eindiffusion	Eindiffusionen	半导体物理	热扩散掺杂		die
-Vordeposition	Vordepositionen	半导体物理	预沉积，两步热扩散掺杂的第一步	Belegung	die
+Vordeposition	Vordepositionen	半导体物理	预沉积，两步热扩散掺杂的第一步		die
 Eintreiben	-	半导体物理	推进扩散，再分布	Drive-in|Eintreibens|Nachdiffusion	das
 Homoepitaxie	-	半导体物理	同质外延		die
 Heteroepitaxie	-	半导体物理	异质外延		die
@@ -9983,7 +9983,7 @@ Aufdampfen	-	半导体物理	蒸镀，真空蒸发沉积	Aufdampfens|Elektronens
 Silizid	Silizide	半导体物理	金属硅化物	Salicide|Salicide-Prozess|Silizides|Silizids	das
 Diffusionsbarriere	Diffusionsbarrieren	半导体物理	扩散阻挡层		die
 Kontaktloch	Kontaktlöcher	半导体物理	接触孔	Kontaktloches|Kontaktlochs	das
-Via	Vias	微电子	过孔，通孔	TSV|Through-Silicon Via	das
+Via	Vias	微电子	过孔，通孔；TSV：硅通孔	TSV|Through-Silicon Via	das
 Damascene-Prozess	Damascene-Prozesse	半导体物理	大马士革工艺（先刻槽再填铜的互连工艺）	Damascene-Prozesses|Dual-Damascene-Prozess	der
 Elektromigration	-	半导体物理	电迁移		die
 Planarisierung	Planarisierungen	半导体物理	平坦化		die
@@ -10045,7 +10045,7 @@ LDW	-	计算机技术	MMIX 加载有符号双字节指令	LDW-Befehl|LDW-Befehle
 LDWU	-	计算机技术	MMIX 加载无符号双字节指令	LDWU-Befehl|LDWU-Befehle|LDWU-Befehlen|LDWU-Befehls	
 LDT	-	计算机技术	MMIX 加载有符号四字节指令	LDT-Befehl|LDT-Befehle|LDT-Befehlen|LDT-Befehls	
 LDTU	-	计算机技术	MMIX 加载无符号四字节指令	LDTU-Befehl|LDTU-Befehle|LDTU-Befehlen|LDTU-Befehls	
-LDO	-	计算机技术	MMIX 加载八字节指令	LDO-Befehl|LDO-Befehle|LDO-Befehlen|LDO-Befehls	
+LDO	-	计算机技术	MMIX 加载八字节指令；低压差稳压器（Low-Dropout-Regler）	LDO-Befehl|LDO-Befehle|LDO-Befehlen|LDO-Befehls	
 LDOU	-	计算机技术	MMIX 加载无符号八字节指令	LDOU-Befehl|LDOU-Befehle|LDOU-Befehlen|LDOU-Befehls	
 LDHT	-	计算机技术	MMIX 加载高四字节指令	LDHT-Befehl|LDHT-Befehle|LDHT-Befehlen|LDHT-Befehls	
 LDA	-	计算机技术	MMIX 加载有效地址助记指令	LDA-Befehl|LDA-Befehle|LDA-Befehlen|LDA-Befehls	
@@ -10078,7 +10078,7 @@ AND	-	计算机技术	MMIX 按位与指令：对两个 64 位操作数逐位执�
 ANDN	-	计算机技术	MMIX 按位与非指令：计算 Y 与非 Z（即 Y & ~Z）	ANDN-Befehl|ANDN-Befehle|ANDN-Befehlen|ANDN-Befehls	
 OR	-	计算机技术	MMIX 按位或指令：对两个 64 位操作数逐位执行逻辑或运算	OR-Befehl|OR-Befehle|OR-Befehlen|OR-Befehls	
 ORN	-	计算机技术	MMIX 按位或非指令	ORN-Befehl|ORN-Befehle|ORN-Befehlen|ORN-Befehls	
-XOR	-	计算机技术	MMIX 按位异或指令：对两个 64 位操作数逐位执行异或运算	XOR-Befehl|XOR-Befehle|XOR-Befehlen|XOR-Befehls	
+XOR	-	计算机技术	异或；MMIX 按位异或指令	XOR-Befehl|XOR-Befehle|XOR-Befehlen|XOR-Befehls	
 NXOR	-	计算机技术	MMIX 按位同或指令：两个操作数对应位相同置 1	NXOR-Befehl|NXOR-Befehle|NXOR-Befehlen|NXOR-Befehls	
 FLOT	-	计算机技术	MMIX 有符号整数转浮点指令	FLOT-Befehl|FLOT-Befehle|FLOT-Befehlen|FLOT-Befehls	
 FLOTU	-	计算机技术	MMIX 无符号整数转浮点指令	FLOTU-Befehl|FLOTU-Befehle|FLOTU-Befehlen|FLOTU-Befehls	
@@ -10609,7 +10609,7 @@ zeilenweise	-	学术德语	按行地，逐行地	zeilenweisem|zeilenweisen|zeile
 spaltenweise	-	学术德语	按列地，逐列地	spaltenweisem|spaltenweisen|spaltenweiser|spaltenweises	
 zeichenweise	-	学术德语	逐字符地；逐字符的	zeichenweisem|zeichenweisen|zeichenweiser|zeichenweises	
 genau dann wenn	-	学术德语	当且仅当（充要条件连接词）	gdw	
-unter Berücksichtigung	-	学术德语	在考虑……的情况下	unte Berücksichtigung|untem Berücksichtigung|unten Berücksichtigung|unten Berücksichtigungs	der
+unter Berücksichtigung	-	学术德语	考虑到		
 Klausuraufgabe	Klausuraufgaben	学术德语	考试题		die
 DMF	-	数字技术	析取最简式	Disjunktive Minimalform	
 KMF	-	数字技术	合取最简式	Konjunktive Minimalform	
@@ -10860,13 +10860,13 @@ Hilbert-Transformation	Hilbert-Transformationen	信号处理	希尔伯特变换	
 analytisches Signal	-	信号处理	解析信号 x_a(t) = x(t) + j·H{x(t)}	analytische Signal|analytischem Signal|analytischen Signal|analytischen Signals	das
 Wiener-Chintschin-Theorem	-	信号处理	维纳—辛钦定理	Wiener-Chintschin-Theorems	das
 adaptives Filter	-	信号处理	自适应滤波器	adaptive Filter|adaptivem Filter|adaptiven Filter|adaptiven Filters	das
-offene Kette	-	控制工程	开环回路传递函数 G₀(s) = K(s)·G(s)	offenen Kette|offener Kette|Kreisübertragungsfunktion	die
+offene Kette	-	控制工程	开环；开环传递函数 G₀(s)	offenen Kette|offener Kette|Kreisübertragungsfunktion	die
 PT1-Glied	PT1-Glieder	控制工程	一阶惯性环节 G(s) = K / (1 + T·s)	PT1-Gliedes|PT1-Glieds	das
 PT2-Glied	PT2-Glieder	控制工程	二阶振荡（惯性）环节 G(s) = K / (1 + 2·D·s/ω₀ + s²/ω₀²)	PT2-Gliedes|PT2-Glieds	das
 Durchgriffsmatrix	Durchgriffsmatrizen	控制工程	直接传递矩阵 D		die
 Polvorgabe	Polvorgaben	控制工程	极点配置法（如阿克曼公式）	Polplatzierung	die
 Separationsprinzip	-	控制工程	分离原理	Separationsprinzips	das
-linear-Quadratischer Regler	-	控制工程	线性二次型最优调节器（LQR）	linear-Quadratische Regler|linear-Quadratischem Regler|linear-Quadratischen Regler|linear-Quadratischen Reglers|LQR	der
+linear-quadratischer Regler	-	控制工程	线性二次型最优调节器（LQR）	linear-quadratische Regler|linear-quadratischem Regler|linear-quadratischen Regler|linear-quadratischen Reglers|LQR	der
 modellprädiktive Regelung	-	控制工程	模型预测控制（MPC）	modellprädiktiven Regelung|modellprädiktiver Regelung|MPC	die
 Ljapunow-Stabilität	-	控制工程	李雅普诺夫稳定性		die
 Flusswandler	Flusswandler	电力电子	正激式变换器（Forward）	Flusswandlers	der
@@ -11016,9 +11016,9 @@ argv	-	编程	C 命令行参数字符串数组
 clang	-	编程	C / C++ 编译器 Clang		
 avrdude	-	计算机技术	AVR 微控制器开源固件烧录命令行工具		
 SREG	-	计算机技术	AVR 微控制器 8 位状态寄存器		
-DDRD	-	计算机技术	AVR 微控制器端口 D 数据方向寄存器	DDRB|DDRC|DDRn	
-PORTD	-	计算机技术	AVR 端口 D 数据寄存器	PORTB|PORTC	
-PIND	-	计算机技术	AVR 端口 D 引脚输入寄存器	PINB|PINC	
+DDRD	-	计算机技术	AVR 端口数据方向寄存器（DDRB、DDRD）	DDRB|DDRC|DDRn	
+PORTD	-	计算机技术	AVR 端口数据寄存器（PORTB、PORTD）	PORTB|PORTC	
+PIND	-	计算机技术	AVR 端口引脚输入寄存器（PINB、PIND）	PINB|PINC	
 UQ	-	电路理论	电压源的源电压（Quellenspannung）		
 Uleer	-	电路理论	开路电压（Leerlaufspannung）		
 Ikurz	-	电路理论	短路电流（Kurzschlussstrom）		
@@ -11197,7 +11197,7 @@ Zustandsdichtefunktion	Zustandsdichtefunktionen	半导体物理	态密度函数 
 Diffusionsstromanteil	Diffusionsstromanteile	半导体物理	扩散电流分量	Diffusionsstromanteiles|Diffusionsstromanteils	der
 Driftstromanteil	Driftstromanteile	半导体物理	漂移电流分量	Driftstromanteiles|Driftstromanteils	der
 Differenzverstärkerstufe	Differenzverstärkerstufen	微电子	差分放大级		die
-Anstiegsgeschwindigkeit	Anstiegsgeschwindigkeiten	微电子	压摆率SR = |dU_out/dt|_max（单位 V/μs）	Slew-Rate	die
+Anstiegsgeschwindigkeit	Anstiegsgeschwindigkeiten	微电子	压摆率 SR；上升速率	Slew-Rate	die
 Offsetkompensation	Offsetkompensationen	微电子	失调调零补偿		die
 Energieinhalt	Energieinhalte	电磁场	储能总量；电容电场储能 W_e = ½·C·U²	Energieinhalts	der
 Maxwellsche Spannung	-	电磁场	麦克斯韦应力	Maxwellschen Spannung|Maxwellscher Spannung	die
@@ -11715,7 +11715,7 @@ morgansch	-	数字技术	德摩根的	Morgansch|Morgansche|Morganschen|morgansch
 zugänglich	-	计算机技术	可访问的，对外公开暴露的	zugängliche|zugänglichem|zugänglichen|zugänglicher|zugängliches	
 ausdrücklich	-	学术德语	明确显式指出的	ausdrückliche|ausdrücklichem|ausdrücklichen|ausdrücklicher|ausdrückliches	
 willkürlich	-	数学	任意的	willkürliche|willkürlichem|willkürlichen|willkürlicher|willkürliches	
-aufwendig	-	计算机技术	计算或硬件开销大的，繁琐耗时的	aufwendige|aufwendigem|aufwendigen|aufwendiger|aufwendigere|aufwendigerem|aufwendigeren|aufwendigerer|aufwendigeres|aufwendiges|aufwendigste|aufwendigstem|aufwendigsten|aufwendigster|aufwendigstes|aufwändig|aufwändige|aufwändigen|aufwändiger	
+aufwendig	-	计算机技术	开销大的，繁琐的	aufwendige|aufwendigem|aufwendigen|aufwendiger|aufwendigere|aufwendigerem|aufwendigeren|aufwendigerer|aufwendigeres|aufwendiges|aufwendigste|aufwendigstem|aufwendigsten|aufwendigster|aufwendigstes|aufwändig|aufwändige|aufwändigen|aufwändiger	
 selbständig	-	课程基础词汇	独立的，自主的	selbstständig|selbstständige|selbstständigen|selbständige|selbständigem|selbständigen|selbständiger|selbständiges	
 wahrscheinlich	-	概率论	大概率的，很可能的	wahrscheinliche|wahrscheinlichem|wahrscheinlichen|wahrscheinlicher|wahrscheinlichere|wahrscheinlicherem|wahrscheinlicheren|wahrscheinlicherer|wahrscheinlicheres|wahrscheinliches|wahrscheinlichste|wahrscheinlichstem|wahrscheinlichsten|wahrscheinlichster|wahrscheinlichstes	
 vollkommen	-	学术德语	完全彻底的	vollkommene|vollkommenem|vollkommenen|vollkommener|vollkommenes	
@@ -11817,7 +11817,6 @@ weiche Entscheidung	-	通信	软判决译码（Soft-Decision）	weichen Entschei
 harte Entscheidung	-	通信	硬判决译码（Hard-Decision）	harten Entscheidung|harter Entscheidung|Hard-Decision	die
 Log-Likelihood-Verhältnis	Log-Likelihood-Verhältnisse	通信	对数似然比 LLR = ln(P(b=0|y)/P(b=1|y))	LLR|Log-Likelihood-Verhältnises	das
 Kammfilter	Kammfilter	信号处理	梳状滤波器	Kammfilters	das
-Kerbenfilter	Kerbenfilter	信号处理	陷波器（Notch Filter）	Kerbenfilters|Notch-Filter|Notch-Filters	das
 Allpassfilter	Allpassfilter	信号处理	全通数字或模拟滤波器	Allpassfilters	das
 Wortlängeneffekt	Wortlängeneffekte	信号处理	有限字长效应	Wortlängeneffekts	der
 Überlaufoszillation	Überlaufoszillationen	信号处理	溢出振荡		die
@@ -11844,7 +11843,7 @@ Nullkomponente	Nullkomponenten	电能技术	零序分量		die
 Injektionsniveau	Injektionsniveaus	半导体物理	注入水平		das
 Durchbruchfeldstärke	Durchbruchfeldstärken	半导体物理	击穿场强		die
 Baliga-Gütezahl	-	半导体物理	巴利加优值（功率器件材料）		die
-chemisch-Mechanisches Polieren	-	微电子	化学机械平坦化抛光（CMP）	chemisch-Mechanische Polieren|chemisch-Mechanischem Polieren|chemisch-Mechanischen Polieren|chemisch-Mechanischen Polierens|CMP	das
+chemisch-mechanisches Polieren	-	微电子	化学机械平坦化抛光（CMP）	chemisch-mechanische Polieren|chemisch-mechanischem Polieren|chemisch-mechanischen Polieren|chemisch-mechanischen Polierens|CMP	das
 Kupfer-Damaszener-Prozess	Kupfer-Damaszener-Prozesse	微电子	铜大马士革镶嵌互连工艺	Kupfer-Damaszener-Prozesses	der
 erbiumdotierter Faserverstärker	-	光子学	掺铒光纤放大器（EDFA）	erbiumdotierte Faserverstärker|erbiumdotiertem Faserverstärker|erbiumdotierten Faserverstärker|erbiumdotierten Faserverstärkers|EDFA|erbium-dotierter Faserverstärker	der
 Kerr-Effekt	-	光子学	光学克尔效应	Kerr-Effekts	der
@@ -11879,7 +11878,7 @@ amortisierte Laufzeit	-	编程	平摊时间复杂度	amortisierten Laufzeit|amor
 Speicherbarriere	Speicherbarrieren	计算机技术	内存屏障		die
 kritischer Abschnitt	-	编程	临界区（Critical Section）	kritische Abschnitt|kritischem Abschnitt|kritischen Abschnitt|kritischen Abschnittes|kritischen Abschnitts	der
 atomare Operation	-	计算机技术	原子操作	atomaren Operation|atomarer Operation	die
-falsches Teilen	-	计算机技术	伪共享性能退化（False Sharing）	falsche Teilen|falschem Teilen|falschen Teilen|falschen Teilens|False-Sharing	das
+falsches Teilen	-	计算机技术	伪共享（False Sharing）	falsche Teilen|falschem Teilen|falschen Teilen|falschen Teilens|False-Sharing	das
 Sprungzielpuffer	Sprungzielpuffer	计算机技术	分支目标缓冲器（BTB）	Sprungzielpuffers	der
 superskalare Architektur	-	计算机技术	超标量架构	superskalaren Architektur|superskalarer Architektur	die
 Vektorbefehl	Vektorbefehle	计算机技术	向量指令	Vektorbefehls	der
@@ -11898,7 +11897,7 @@ strikte Diagonaldominanz	-	线性代数	严格对角占优性质	strikten Diagon
 Moore-Penrose-Inverse	Moore-Penrose-Inversen	线性代数	摩尔—彭罗斯伪逆矩阵 A⁺		die
 schwaches Gesetz der großen Zahlen	-	概率论	弱大数定律	schwache Gesetz der großen Zahlen|schwachem Gesetz der großen Zahlen|schwachen Gesetz der großen Zahlen|schwachen Gesetzes der großen Zahlen	das
 wechselrichten	-	电力电子	逆变	wechselrichte|wechselrichtest|wechselrichtet|wechselrichtete|wechselrichtetest|wechselrichteten|wechselrichtetet|wechselrichtend|wechselrichtende|wechselrichtenden|wechselrichtender|wechselrichtendes|wechselrichtendem|gewechselrichtet|gewechselrichtete|gewechselrichteten|gewechselrichteter|gewechselrichtetes|gewechselrichtetem|richten wechsel|richtet wechsel|richtete wechsel|richteten wechsel|wechselgerichtet|wechselgerichtete|wechselgerichtetem|wechselgerichteten|wechselgerichteter|wechselgerichtetes|wechselzurichten	
-ankoppeln	-	高频技术	耦合接入	ankoppele|ankoppelst|ankoppelt|ankoppelte|ankoppeltest|ankoppelten|ankoppeltet|koppele an|koppelst an|koppelt an|koppelte an|koppeltest an|koppelten an|koppeltet an|koppeln an|anzukoppeln|ankoppelnd|ankoppelnde|ankoppelnden|ankoppelnder|ankoppelndes|ankoppelndem|angekoppelt|angekoppelte|angekoppelten|angekoppelter|angekoppeltes|angekoppeltem|koppel an|ankopple|kopple an	
+ankoppeln	-	高频技术	耦合	ankoppele|ankoppelst|ankoppelt|ankoppelte|ankoppeltest|ankoppelten|ankoppeltet|koppele an|koppelst an|koppelt an|koppelte an|koppeltest an|koppelten an|koppeltet an|koppeln an|anzukoppeln|ankoppelnd|ankoppelnde|ankoppelnden|ankoppelnder|ankoppelndes|ankoppelndem|angekoppelt|angekoppelte|angekoppelten|angekoppelter|angekoppeltes|angekoppeltem|koppel an|ankopple|kopple an	
 berührungslos	-	自动化	非接触式的	berührungslose|berührungslosem|berührungslosen|berührungsloser|berührungsloses	
 rückwirkungsarm	-	测量技术	低反作用负载效应的	rückwirkungsarme|rückwirkungsarmem|rückwirkungsarmen|rückwirkungsarmer|rückwirkungsarmes	
 temperaturkompensiert	-	微电子	经过温度漂移抵消补偿的	temperaturkompensierte|temperaturkompensiertem|temperaturkompensierten|temperaturkompensierter|temperaturkompensiertes	
@@ -11910,12 +11909,12 @@ Rahmenantenne	Rahmenantennen	高频技术	环形天线（磁偶极子天线）		
 Poynting-Fluss	Poynting-Flüsse	电磁场	坡印廷电磁能流	Poynting-Flusses	der
 Skineffektwiderstand	Skineffektwiderstände	高频技术	趋肤效应高频交流电阻	Skineffektwiderstands	der
 Wellenlänge im Medium	-	电磁场	介质内波长 λ_m = λ₀ / √(ε_r·μ_r)		die
-Gruppenverzögerung	Gruppenverzögerungen	信号处理	群时延失真		die
+Gruppenverzögerung	Gruppenverzögerungen	信号处理	群时延		die
 Phasenverzerrung	Phasenverzerrungen	信号处理	相位失真		die
 Amplitudenverzerrung	Amplitudenverzerrungen	信号处理	幅度失真；线性失真指通带幅频不平坦		die
 harmonische Verzerrung	-	测量技术	谐波失真	harmonischen Verzerrung|harmonischer Verzerrung	die
 Rundungsrauschen	-	信号处理	舍入量化噪声	Rundungsrauschens	das
-Summationsstelle	Summationsstellen	控制工程	比较求和点	Vergleichsstelle	die
+Summationsstelle	Summationsstellen	控制工程	比较求和点		die
 Verzweigungsstelle	Verzweigungsstellen	控制工程	信号引出分支点		die
 Integrierbeiwert	Integrierbeiwerte	控制工程	积分增益系数 K_I = K_P / T_n	Integrierbeiwertes|Integrierbeiwerts	der
 Differenzierbeiwert	Differenzierbeiwerte	控制工程	微分增益系数 K_D = K_P · T_v	Differenzierbeiwertes|Differenzierbeiwerts	der
