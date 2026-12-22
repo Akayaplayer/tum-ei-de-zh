@@ -14081,3 +14081,376 @@ zentrieren	-	概率论	中心化，减去均值；对中	zentriere|zentrierst|ze
 zersetzen	-	物理	分解	zersetze|zersetzt|zersetzest|zersetzet|zersetzte|zersetztest|zersetzten|zersetztet|zersetz|zersetzend|zersetzende|zersetzenden|zersetzender|zersetzendes|zersetzendem|zersetzter|zersetztes|zersetztem	
 zerstören	-	课程与技术	破坏，损坏	zerstöre|zerstörst|zerstört|zerstörest|zerstöret|zerstörte|zerstörtest|zerstörten|zerstörtet|zerstör|zerstörend|zerstörende|zerstörenden|zerstörender|zerstörendes|zerstörendem|zerstörter|zerstörtes|zerstörtem	
 zerstrahlen	-	物理	湮灭，转化为辐射	zerstrahle|zerstrahlst|zerstrahlt|zerstrahlest|zerstrahlet|zerstrahlte|zerstrahltest|zerstrahlten|zerstrahltet|zerstrahl|zerstrahlend|zerstrahlende|zerstrahlenden|zerstrahlender|zerstrahlendes|zerstrahlendem|zerstrahlter|zerstrahltes|zerstrahltem	
+hauptsächlich	-	学术德语	主要的；主要地	hauptsächliche|hauptsächlichen|hauptsächlicher|hauptsächliches|hauptsächlichem	
+beträchtlich	-	学术德语	相当大的，可观的	beträchtliche|beträchtlichen|beträchtlicher|beträchtliches|beträchtlichem|beträchtlichere|beträchtlicheren|beträchtlicherer|beträchtlicheres|beträchtlicherem|beträchtlichste|beträchtlichsten|beträchtlichster|beträchtlichstes|beträchtlichstem	
+gängig	-	学术德语	常用的，通行的	gängige|gängigen|gängiger|gängiges|gängigem|gängigere|gängigeren|gängigerer|gängigeres|gängigerem|gängigste|gängigsten|gängigster|gängigstes|gängigstem	
+herkömmlich	-	学术德语	传统的，常规的	herkömmliche|herkömmlichen|herkömmlicher|herkömmliches|herkömmlichem	
+konventionell	-	学术德语	常规的，传统的	konventionelle|konventionellen|konventioneller|konventionelles|konventionellem	
+gebräuchlich	-	学术德语	常用的，通用的	gebräuchliche|gebräuchlichen|gebräuchlicher|gebräuchliches|gebräuchlichem|gebräuchlichere|gebräuchlicheren|gebräuchlicherer|gebräuchlicheres|gebräuchlicherem|gebräuchlichste|gebräuchlichsten|gebräuchlichster|gebräuchlichstes|gebräuchlichstem	
+ungeeignet	-	学术德语	不合适的，不适用的	ungeeignete|ungeeigneten|ungeeigneter|ungeeignetes|ungeeignetem	
+vielfach	-	学术德语	多倍的，多重的；屡次	vielfache|vielfachen|vielfacher|vielfaches|vielfachem	
+n-fach	-	数学	n 倍的，n 重的	n-fache|n-fachen|n-facher|n-faches|n-fachem	
+halb	-	数学	一半的，半	halbe|halben|halber|halbes|halbem	
+oberflächlich	-	学术德语	表面的；肤浅的	oberflächliche|oberflächlichen|oberflächlicher|oberflächliches|oberflächlichem|oberflächlichere|oberflächlicheren|oberflächlicherer|oberflächlicheres|oberflächlicherem|oberflächlichste|oberflächlichsten|oberflächlichster|oberflächlichstes|oberflächlichstem	
+anfänglich	-	学术德语	最初的，开始时的	anfängliche|anfänglichen|anfänglicher|anfängliches|anfänglichem	
+kurzzeitig	-	物理	短时的，暂时的	kurzzeitige|kurzzeitigen|kurzzeitiger|kurzzeitiges|kurzzeitigem	
+langfristig	-	学术德语	长期的	langfristige|langfristigen|langfristiger|langfristiges|langfristigem|langfristigere|langfristigeren|langfristigerer|langfristigeres|langfristigerem|langfristigste|langfristigsten|langfristigster|langfristigstes|langfristigstem	
+kurzfristig	-	学术德语	短期的；临时的	kurzfristige|kurzfristigen|kurzfristiger|kurzfristiges|kurzfristigem|kurzfristigere|kurzfristigeren|kurzfristigerer|kurzfristigeres|kurzfristigerem|kurzfristigste|kurzfristigsten|kurzfristigster|kurzfristigstes|kurzfristigstem	
+sofortig	-	学术德语	立即的	sofortige|sofortigen|sofortiger|sofortiges|sofortigem	
+plötzlich	-	学术德语	突然的	plötzliche|plötzlichen|plötzlicher|plötzliches|plötzlichem	
+sprunghaft	-	信号处理	跃变的，突变的	sprunghafte|sprunghaften|sprunghafter|sprunghaftes|sprunghaftem	
+allmählich	-	学术德语	逐渐的	allmähliche|allmählichen|allmählicher|allmähliches|allmählichem	
+rasch	-	学术德语	迅速的	rasche|raschen|rascher|rasches|raschem|raschere|rascheren|rascherer|rascheres|rascherem|rascheste|raschesten|raschester|raschestes|raschestem	
+zügig	-	学术德语	迅速顺畅的	zügige|zügigen|zügiger|zügiges|zügigem|zügigere|zügigeren|zügigerer|zügigeres|zügigerem|zügigste|zügigsten|zügigster|zügigstes|zügigstem	
+verlässlich	-	学术德语	可靠的	verlässliche|verlässlichen|verlässlicher|verlässliches|verlässlichem|verlässlichere|verlässlicheren|verlässlicherer|verlässlicheres|verlässlicherem|verlässlichste|verlässlichsten|verlässlichster|verlässlichstes|verlässlichstem	
+empfindlich	-	测量技术	灵敏的，敏感的；易损的	empfindliche|empfindlichen|empfindlicher|empfindliches|empfindlichem|empfindlichere|empfindlicheren|empfindlicherer|empfindlicheres|empfindlicherem|empfindlichste|empfindlichsten|empfindlichster|empfindlichstes|empfindlichstem	
+unempfindlich	-	测量技术	不敏感的，不易受影响的	unempfindliche|unempfindlichen|unempfindlicher|unempfindliches|unempfindlichem|unempfindlichere|unempfindlicheren|unempfindlicherer|unempfindlicheres|unempfindlicherem|unempfindlichste|unempfindlichsten|unempfindlichster|unempfindlichstes|unempfindlichstem	
+störanfällig	-	电磁兼容	易受干扰的，易出故障的	störanfällige|störanfälligen|störanfälliger|störanfälliges|störanfälligem|störanfälligere|störanfälligeren|störanfälligerer|störanfälligeres|störanfälligerem|störanfälligste|störanfälligsten|störanfälligster|störanfälligstes|störanfälligstem	
+anfällig	-	电磁兼容	易受影响的，易出问题的（für）	anfällige|anfälligen|anfälliger|anfälliges|anfälligem|anfälligere|anfälligeren|anfälligerer|anfälligeres|anfälligerem|anfälligste|anfälligsten|anfälligster|anfälligstes|anfälligstem	
+belastbar	-	电路与器件	可承受负载的；（结论、数据）可靠的	belastbare|belastbaren|belastbarer|belastbares|belastbarem|belastbarere|belastbareren|belastbarerer|belastbareres|belastbarerem|belastbarste|belastbarsten|belastbarster|belastbarstes|belastbarstem	
+haltbar	-	材料科学	耐用的；站得住脚的	haltbare|haltbaren|haltbarer|haltbares|haltbarem|haltbarere|haltbareren|haltbarerer|haltbareres|haltbarerem|haltbarste|haltbarsten|haltbarster|haltbarstes|haltbarstem	
+biegsam	-	材料科学	可弯曲的，柔韧的	biegsame|biegsamen|biegsamer|biegsames|biegsamem|biegsamere|biegsameren|biegsamerer|biegsameres|biegsamerem|biegsamste|biegsamsten|biegsamster|biegsamstes|biegsamstem	
+dehnbar	-	材料科学	可拉伸的	dehnbare|dehnbaren|dehnbarer|dehnbares|dehnbarem|dehnbarere|dehnbareren|dehnbarerer|dehnbareres|dehnbarerem|dehnbarste|dehnbarsten|dehnbarster|dehnbarstes|dehnbarstem	
+verformbar	-	材料科学	可变形的	verformbare|verformbaren|verformbarer|verformbares|verformbarem|verformbarere|verformbareren|verformbarerer|verformbareres|verformbarerem|verformbarste|verformbarsten|verformbarster|verformbarstes|verformbarstem	
+hart	-	材料科学	硬的；（开关）硬的	harte|harten|harter|hartes|hartem|härter|härtere|härteren|härterer|härteres|härterem|härteste|härtesten|härtester|härtestes|härtestem	
+weich	-	材料科学	软的；（开关）软的	weiche|weichen|weicher|weiches|weichem|weichere|weicheren|weicherer|weicheres|weicherem|weichste|weichsten|weichster|weichstes|weichstem	
+zäh	-	材料科学	韧性好的；黏稠的	zähe|zähen|zäher|zähes|zähem|zähere|zäheren|zäherer|zäheres|zäherem|zäheste|zähesten|zähester|zähestes|zähestem	
+lose	-	工程力学	松动的，松散的	losen|loser|loses|losem|losere|loseren|loserer|loseres|loserem|loseste|losesten|losester|losestes|losestem	
+locker	-	工程力学	松的，松动的	lockere|lockeren|lockerer|lockeres|lockerem|lockerere|lockereren|lockererer|lockereres|lockererem|lockerste|lockersten|lockerster|lockerstes|lockerstem	
+schlaff	-	工程力学	松弛的（绳索）	schlaffe|schlaffen|schlaffer|schlaffes|schlaffem|schlaffere|schlafferen|schlafferer|schlafferes|schlafferem|schlaffste|schlaffsten|schlaffster|schlaffstes|schlaffstem	
+straff	-	工程力学	绷紧的（绳索）	straffe|straffen|straffer|straffes|straffem|straffere|strafferen|strafferer|strafferes|strafferem|straffste|straffsten|straffster|straffstes|straffstem	
+dicht	-	数学	（集合）稠密的；密的；密封的	dichte|dichten|dichter|dichtes|dichtem|dichtere|dichteren|dichterer|dichteres|dichterem|dichteste|dichtesten|dichtester|dichtestes|dichtestem	
+undicht	-	材料科学	泄漏的，不密封的	undichte|undichten|undichter|undichtes|undichtem	
+dick	-	材料科学	厚的，粗的	dicke|dicken|dicker|dickes|dickem|dickere|dickeren|dickerer|dickeres|dickerem|dickste|dicksten|dickster|dickstes|dickstem	
+dünn	-	材料科学	薄的，细的；稀的	dünne|dünnen|dünner|dünnes|dünnem|dünnere|dünneren|dünnerer|dünneres|dünnerem|dünnste|dünnsten|dünnster|dünnstes|dünnstem	
+breit	-	数学	宽的	breite|breiten|breiter|breites|breitem|breitere|breiteren|breiterer|breiteres|breiterem|breiteste|breitesten|breitester|breitestes|breitestem	
+schmal	-	数学	窄的	schmale|schmalen|schmaler|schmales|schmalem|schmalere|schmaleren|schmalerer|schmaleres|schmalerem|schmalste|schmalsten|schmalster|schmalstes|schmalstem|schmäler|schmälere|schmäleren|schmälerer|schmäleres|schmälerem|schmälste|schmälsten|schmälster|schmälstes|schmälstem	
+eng	-	数学	窄的，紧密的	enge|engen|enger|enges|engem|engere|engeren|engerer|engeres|engerem|engste|engsten|engster|engstes|engstem	
+weit	-	数学	远的；宽的	weite|weiten|weiter|weites|weitem|weitere|weiteren|weiterer|weiteres|weiterem|weiteste|weitesten|weitester|weitestes|weitestem	
+tief	-	数学	深的；低的	tiefe|tiefen|tiefer|tiefes|tiefem|tiefere|tieferen|tieferer|tieferes|tieferem|tiefste|tiefsten|tiefster|tiefstes|tiefstem	
+spitz	-	数学	尖的；（角）锐的	spitze|spitzen|spitzer|spitzes|spitzem|spitzere|spitzeren|spitzerer|spitzeres|spitzerem|spitzeste|spitzesten|spitzester|spitzestes|spitzestem	
+stumpf	-	数学	钝的；（角）钝的	stumpfe|stumpfen|stumpfer|stumpfes|stumpfem|stumpfere|stumpferen|stumpferer|stumpferes|stumpferem|stumpfste|stumpfsten|stumpfster|stumpfstes|stumpfstem	
+hohl	-	工程力学	空心的	hohle|hohlen|hohler|hohles|hohlem|hohlere|hohleren|hohlerer|hohleres|hohlerem|hohlste|hohlsten|hohlster|hohlstes|hohlstem	
+massiv	-	工程力学	实心的；大量的，严重的	massive|massiven|massiver|massives|massivem|massivere|massiveren|massiverer|massiveres|massiverem|massivste|massivsten|massivster|massivstes|massivstem	
+leicht	-	学术德语	轻的；容易的；稍微	leichte|leichten|leichter|leichtes|leichtem|leichtere|leichteren|leichterer|leichteres|leichterem|leichteste|leichtesten|leichtester|leichtestes|leichtestem	
+schwer	-	学术德语	重的；困难的	schwere|schweren|schwerer|schweres|schwerem|schwerere|schwereren|schwererer|schwereres|schwererem|schwerste|schwersten|schwerster|schwerstes|schwerstem	
+nah	-	学术德语	近的	nahe|nahen|naher|nahes|nahem|näher|nähere|näheren|näherer|näheres|näherem|nächste|nächsten|nächster|nächstes|nächstem	
+fern	-	学术德语	远的	ferne|fernen|ferner|fernes|fernem|fernere|ferneren|fernerer|ferneres|fernerem|fernste|fernsten|fernster|fernstes|fernstem	
+heiß	-	物理	热的，高温的	heiße|heißen|heißer|heißes|heißem|heißere|heißeren|heißerer|heißeres|heißerem|heißeste|heißesten|heißester|heißestes|heißestem	
+feucht	-	物理	潮湿的	feuchte|feuchten|feuchter|feuchtes|feuchtem|feuchtere|feuchteren|feuchterer|feuchteres|feuchterem|feuchteste|feuchtesten|feuchtester|feuchtestes|feuchtestem	
+trocken	-	物理	干燥的	trockene|trockenen|trockener|trockenes|trockenem|trockenere|trockeneren|trockenerer|trockeneres|trockenerem|trockenste|trockensten|trockenster|trockenstes|trockenstem|trockner|trocknere|trockneren|trocknerer|trockneres|trocknerem	
+nass	-	物理	湿的	nasse|nassen|nasser|nasses|nassem|nassere|nasseren|nasserer|nasseres|nasserem|nasseste|nassesten|nassester|nassestes|nassestem|nässer|nässere|nässeren|nässerer|nässeres|nässerem|nässeste|nässesten|nässester|nässestes|nässestem	
+hell	-	光子学	亮的；浅色的	helle|hellen|heller|helles|hellem|hellere|helleren|hellerer|helleres|hellerem|hellste|hellsten|hellster|hellstes|hellstem	
+dunkel	-	光子学	暗的；深色的	dunkle|dunklen|dunkler|dunkles|dunklem|dunklere|dunkleren|dunklerer|dunkleres|dunklerem|dunkelste|dunkelsten|dunkelster|dunkelstes|dunkelstem	
+farbig	-	光子学	彩色的，有颜色的	farbige|farbigen|farbiger|farbiges|farbigem|farbigere|farbigeren|farbigerer|farbigeres|farbigerem|farbigste|farbigsten|farbigster|farbigstes|farbigstem	
+farblos	-	光子学	无色的	farblose|farblosen|farbloser|farbloses|farblosem	
+durchsichtig	-	光子学	透明的	durchsichtige|durchsichtigen|durchsichtiger|durchsichtiges|durchsichtigem|durchsichtigere|durchsichtigeren|durchsichtigerer|durchsichtigeres|durchsichtigerem|durchsichtigste|durchsichtigsten|durchsichtigster|durchsichtigstes|durchsichtigstem	
+undurchsichtig	-	光子学	不透明的	undurchsichtige|undurchsichtigen|undurchsichtiger|undurchsichtiges|undurchsichtigem|undurchsichtigere|undurchsichtigeren|undurchsichtigerer|undurchsichtigeres|undurchsichtigerem|undurchsichtigste|undurchsichtigsten|undurchsichtigster|undurchsichtigstes|undurchsichtigstem	
+hörbar	-	信号处理	听得见的，可闻的	hörbare|hörbaren|hörbarer|hörbares|hörbarem	
+spürbar	-	学术德语	明显的，能感觉到的	spürbare|spürbaren|spürbarer|spürbares|spürbarem|spürbarere|spürbareren|spürbarerer|spürbareres|spürbarerem|spürbarste|spürbarsten|spürbarster|spürbarstes|spürbarstem	
+nachweisbar	-	测量技术	可检测到的，可证实的	nachweisbare|nachweisbaren|nachweisbarer|nachweisbares|nachweisbarem	
+vorhersehbar	-	学术德语	可预见的	vorhersehbare|vorhersehbaren|vorhersehbarer|vorhersehbares|vorhersehbarem	
+unberechenbar	-	数学	无法计算的；难以预料的	unberechenbare|unberechenbaren|unberechenbarer|unberechenbares|unberechenbarem	
+beweisbar	-	数学	可证明的	beweisbare|beweisbaren|beweisbarer|beweisbares|beweisbarem	
+austauschbar	-	课程与技术	可互换的，可更换的	austauschbare|austauschbaren|austauschbarer|austauschbares|austauschbarem	
+auswechselbar	-	课程与技术	可更换的	auswechselbare|auswechselbaren|auswechselbarer|auswechselbares|auswechselbarem	
+wiederverwendbar	-	编程	可重复使用的，可复用的	wiederverwendbare|wiederverwendbaren|wiederverwendbarer|wiederverwendbares|wiederverwendbarem	
+übertragbar	-	学术德语	可传递的；可推广应用的（auf）	übertragbare|übertragbaren|übertragbarer|übertragbares|übertragbarem	
+unterscheidbar	-	学术德语	可区分的	unterscheidbare|unterscheidbaren|unterscheidbarer|unterscheidbares|unterscheidbarem	
+trennbar	-	数学	可分离的	trennbare|trennbaren|trennbarer|trennbares|trennbarem	
+löschbar	-	计算机技术	可擦除的，可删除的	löschbare|löschbaren|löschbarer|löschbares|löschbarem	
+wiederbeschreibbar	-	计算机技术	可重复写入的	wiederbeschreibbare|wiederbeschreibbaren|wiederbeschreibbarer|wiederbeschreibbares|wiederbeschreibbarem	
+überschüssig	-	半导体物理	过剩的，多余的	überschüssige|überschüssigen|überschüssiger|überschüssiges|überschüssigem	
+inkorrekt	-	学术德语	不正确的	inkorrekte|inkorrekten|inkorrekter|inkorrektes|inkorrektem	
+unlogisch	-	学术德语	不合逻辑的	unlogische|unlogischen|unlogischer|unlogisches|unlogischem	
+gleichartig	-	学术德语	同类的，同种的	gleichartige|gleichartigen|gleichartiger|gleichartiges|gleichartigem	
+verschiedenartig	-	学术德语	不同种类的	verschiedenartige|verschiedenartigen|verschiedenartiger|verschiedenartiges|verschiedenartigem	
+uneinheitlich	-	学术德语	不统一的	uneinheitliche|uneinheitlichen|uneinheitlicher|uneinheitliches|uneinheitlichem	
+ungeordnet	-	数学	无序的，未排序的	ungeordnete|ungeordneten|ungeordneter|ungeordnetes|ungeordnetem	
+unsortiert	-	编程	未排序的	unsortierte|unsortierten|unsortierter|unsortiertes|unsortiertem	
+zufallsbedingt	-	概率论	由随机因素造成的	zufallsbedingte|zufallsbedingten|zufallsbedingter|zufallsbedingtes|zufallsbedingtem	
+gezielt	-	学术德语	有针对性的，有目的的	gezielte|gezielten|gezielter|gezieltes|gezieltem	
+absichtlich	-	学术德语	故意的，有意的	absichtliche|absichtlichen|absichtlicher|absichtliches|absichtlichem	
+halbautomatisch	-	自动化	半自动的	halbautomatische|halbautomatischen|halbautomatischer|halbautomatisches|halbautomatischem	
+selbsttätig	-	自动化	自动的，自行动作的	selbsttätige|selbsttätigen|selbsttätiger|selbsttätiges|selbsttätigem	
+ferngesteuert	-	自动化	遥控的	ferngesteuerte|ferngesteuerten|ferngesteuerter|ferngesteuertes|ferngesteuertem	
+computergestützt	-	计算机技术	计算机辅助的	computergestützte|computergestützten|computergestützter|computergestütztes|computergestütztem	
+modellbasiert	-	控制工程	基于模型的	modellbasierte|modellbasierten|modellbasierter|modellbasiertes|modellbasiertem	
+wissensbasiert	-	人工智能	基于知识的	wissensbasierte|wissensbasierten|wissensbasierter|wissensbasiertes|wissensbasiertem	
+datengetrieben	-	机器学习	数据驱动的	datengetriebene|datengetriebenen|datengetriebener|datengetriebenes|datengetriebenem	
+ressourcenschonend	-	电能技术	节约资源的	ressourcenschonende|ressourcenschonenden|ressourcenschonender|ressourcenschonendes|ressourcenschonendem	
+umweltfreundlich	-	电能技术	环保的	umweltfreundliche|umweltfreundlichen|umweltfreundlicher|umweltfreundliches|umweltfreundlichem|umweltfreundlichere|umweltfreundlicheren|umweltfreundlicherer|umweltfreundlicheres|umweltfreundlicherem|umweltfreundlichste|umweltfreundlichsten|umweltfreundlichster|umweltfreundlichstes|umweltfreundlichstem	
+nachhaltig	-	电能技术	可持续的；持久的	nachhaltige|nachhaltigen|nachhaltiger|nachhaltiges|nachhaltigem|nachhaltigere|nachhaltigeren|nachhaltigerer|nachhaltigeres|nachhaltigerem|nachhaltigste|nachhaltigsten|nachhaltigster|nachhaltigstes|nachhaltigstem	
+erneuerbar	-	电能技术	可再生的	erneuerbare|erneuerbaren|erneuerbarer|erneuerbares|erneuerbarem	
+regenerativ	-	电能技术	可再生的；再生的	regenerative|regenerativen|regenerativer|regeneratives|regenerativem	
+fossil	-	电能技术	化石的（燃料、能源）	fossile|fossilen|fossiler|fossiles|fossilem	
+klimaneutral	-	电能技术	碳中和的，对气候无净影响的	klimaneutrale|klimaneutralen|klimaneutraler|klimaneutrales|klimaneutralem	
+emissionsfrei	-	电能技术	零排放的	emissionsfreie|emissionsfreien|emissionsfreier|emissionsfreies|emissionsfreiem	
+wirtschaftlich	-	学术德语	经济的；划算的	wirtschaftliche|wirtschaftlichen|wirtschaftlicher|wirtschaftliches|wirtschaftlichem|wirtschaftlichere|wirtschaftlicheren|wirtschaftlicherer|wirtschaftlicheres|wirtschaftlicherem|wirtschaftlichste|wirtschaftlichsten|wirtschaftlichster|wirtschaftlichstes|wirtschaftlichstem	
+kostengünstig	-	学术德语	成本低的，实惠的	kostengünstige|kostengünstigen|kostengünstiger|kostengünstiges|kostengünstigem|kostengünstigere|kostengünstigeren|kostengünstigerer|kostengünstigeres|kostengünstigerem|kostengünstigste|kostengünstigsten|kostengünstigster|kostengünstigstes|kostengünstigstem	
+kompliziert	-	学术德语	复杂的	komplizierte|komplizierten|komplizierter|kompliziertes|kompliziertem|kompliziertere|komplizierteren|komplizierterer|komplizierteres|komplizierterem|komplizierteste|kompliziertesten|kompliziertester|kompliziertestes|kompliziertestem	
+vielfältig	-	学术德语	多种多样的	vielfältige|vielfältigen|vielfältiger|vielfältiges|vielfältigem|vielfältigere|vielfältigeren|vielfältigerer|vielfältigeres|vielfältigerem|vielfältigste|vielfältigsten|vielfältigster|vielfältigstes|vielfältigstem	
+vielseitig	-	学术德语	用途广泛的，多方面的	vielseitige|vielseitigen|vielseitiger|vielseitiges|vielseitigem|vielseitigere|vielseitigeren|vielseitigerer|vielseitigeres|vielseitigerem|vielseitigste|vielseitigsten|vielseitigster|vielseitigstes|vielseitigstem	
+ausführlich	-	学术德语	详细的	ausführliche|ausführlichen|ausführlicher|ausführliches|ausführlichem|ausführlichere|ausführlicheren|ausführlicherer|ausführlicheres|ausführlicherem|ausführlichste|ausführlichsten|ausführlichster|ausführlichstes|ausführlichstem	
+knapp	-	学术德语	简短的；不足的；勉强，略少于	knappe|knappen|knapper|knappes|knappem|knappere|knapperen|knapperer|knapperes|knapperem|knappste|knappsten|knappster|knappstes|knappstem	
+stichwortartig	-	学术德语	用关键词的，要点式的	stichwortartige|stichwortartigen|stichwortartiger|stichwortartiges|stichwortartigem	
+handschriftlich	-	学术德语	手写的	handschriftliche|handschriftlichen|handschriftlicher|handschriftliches|handschriftlichem	
+leserlich	-	学术德语	（字迹）清晰可读的	leserliche|leserlichen|leserlicher|leserliches|leserlichem	
+unleserlich	-	学术德语	（字迹）无法辨认的	unleserliche|unleserlichen|unleserlicher|unleserliches|unleserlichem	
+unbegründet	-	学术德语	没有给出理由的，无根据的	unbegründete|unbegründeten|unbegründeter|unbegründetes|unbegründetem	
+Teilpunkte	-	学术德语	部分分，步骤分	Teilpunkten|Teilpunkt|Teilpunktes|Teilpunkts	
+Bewertungskriterium	Bewertungskriterien	学术德语	评分标准	Bewertungskriteriums	das
+Prüfungsangst	Prüfungsängste	学术德语	考试焦虑	Prüfungsängsten	die
+Sitzplatz	Sitzplätze	学术德语	座位	Sitzplatzes|Sitzplätzen	der
+Arbeitszeit	Arbeitszeiten	学术德语	（考试）答题时间；工作时间		die
+Spickzettel	Spickzettel	学术德语	小抄	Spickzettels|Spickzetteln	der
+Unterschleif	Unterschleife	学术德语	（考试）作弊，巴伐利亚考试规定中的用语	Unterschleifs|Unterschleifes|Unterschleifen	der
+Einsichtnahme	Einsichtnahmen	学术德语	查阅，（考试）查卷		die
+Abmeldung	Abmeldungen	学术德语	取消报名，注销		die
+Unterschrift	Unterschriften	学术德语	签名		die
+Karopapier	Karopapiere	学术德语	方格纸	Karopapieres|Karopapiers|Karopapieren	das
+Kugelschreiber	Kugelschreiber	学术德语	圆珠笔	Kugelschreibers|Kugelschreibern	der
+Bleistift	Bleistifte	学术德语	铅笔	Bleistifts|Bleistiftes|Bleistiften	der
+Radiergummi	Radiergummis	学术德语	橡皮		der
+Lineal	Lineale	学术德语	直尺	Lineals|Linealen	das
+Zirkel	Zirkel	学术德语	圆规	Zirkels|Zirkeln	der
+Stift	Stifte	学术德语	笔；（机械）销钉	Stifts|Stiftes|Stiften	der
+Textmarker	Textmarker	学术德语	荧光笔	Textmarkers|Textmarkern	der
+Rotstift	Rotstifte	学术德语	红笔（考试中通常禁用）	Rotstifts|Rotstiftes|Rotstiften	der
+Tafel	Tafeln	学术德语	黑板；表，图版		die
+Tafelbild	Tafelbilder	学术德语	板书	Tafelbilds|Tafelbildes|Tafelbildern	das
+Nachbereitung	Nachbereitungen	学术德语	课后整理，复习		die
+Vorbereitung	Vorbereitungen	学术德语	准备，预习		die
+Lernstoff	Lernstoffe	学术德语	学习内容	Lernstoffs|Lernstoffes|Lernstoffen	der
+Wahlfach	Wahlfächer	学术德语	选修课	Wahlfachs|Wahlfaches|Wahlfächern	das
+Pflichtfach	Pflichtfächer	学术德语	必修课	Pflichtfaches|Pflichtfachs|Pflichtfächern	das
+Fachsemester	Fachsemester	学术德语	专业学期（在本专业已读的学期数）	Fachsemesters|Fachsemestern	das
+Versuchsanordnung	Versuchsanordnungen	测量技术	实验装置，实验布置		die
+Zielsetzung	Zielsetzungen	学术德语	目标设定，目的		die
+Sicherheitshinweis	Sicherheitshinweise	课程与技术	安全提示	Sicherheitshinweises|Sicherheitshinweisen	der
+Sicherheitsabstand	Sicherheitsabstände	电能技术	安全距离	Sicherheitsabstands|Sicherheitsabstandes|Sicherheitsabständen	der
+Sicherheitsfaktor	Sicherheitsfaktoren	工程力学	安全系数	Sicherheitsfaktors	der
+Schutzmaßnahme	Schutzmaßnahmen	电能技术	保护措施		die
+Kleinspannung	Kleinspannungen	电能技术	特低电压（交流不超过 50 V、直流不超过 120 V）		die
+Schutzkleinspannung	Schutzkleinspannungen	电能技术	安全特低电压		die
+Körperschluss	Körperschlüsse	电能技术	碰壳故障，带电部分与设备外壳接触	Körperschlusses|Körperschlüssen	der
+Stromschlag	Stromschläge	电能技术	触电，电击	Stromschlages|Stromschlags|Stromschlägen	der
+Stromunfall	Stromunfälle	电能技术	触电事故	Stromunfalls|Stromunfalles|Stromunfällen	der
+Lebensgefahr	Lebensgefahren	电能技术	生命危险		die
+Spannungsfreiheit	-	电能技术	无电压状态；Spannungsfreiheit feststellen：验电		die
+Spannungsprüfer	Spannungsprüfer	电能技术	验电器，试电笔	Spannungsprüfers|Spannungsprüfern	der
+Phasenprüfer	Phasenprüfer	电能技术	试电笔	Phasenprüfers|Phasenprüfern	der
+Isolierband	Isolierbänder	电路与器件	绝缘胶带	Isolierbandes|Isolierbands|Isolierbändern	das
+Schraubendreher	Schraubendreher	课程与技术	螺丝刀	Schraubendrehers|Schraubendrehern	der
+Abisolierzange	Abisolierzangen	电路与器件	剥线钳		die
+Kombizange	Kombizangen	电路与器件	钢丝钳，老虎钳		die
+Lötstation	Lötstationen	电路与器件	焊台		die
+Lötspitze	Lötspitzen	电路与器件	烙铁头		die
+Entlötlitze	Entlötlitzen	电路与器件	吸锡带		die
+Lochrasterplatine	Lochrasterplatinen	电路与器件	洞洞板，万能板		die
+Testplatine	Testplatinen	电路与器件	测试板		die
+Buchse	Buchsen	电路与器件	插孔，插座；（机械）衬套		die
+Kabelbaum	Kabelbäume	电路与器件	线束	Kabelbaumes|Kabelbaums|Kabelbäumen	der
+Litze	Litzen	电路与器件	多股绞合线		die
+Ader	Adern	电能技术	（电缆）芯线		die
+Aderendhülse	Aderendhülsen	电路与器件	冷压端头，管形接线端子		die
+Klemmleiste	Klemmleisten	电路与器件	接线端子排		die
+Laborkabel	Laborkabel	测量技术	实验室连接线	Laborkabels|Laborkabeln	das
+Akku	Akkus	电能技术	蓄电池，充电电池		der
+Knopfzelle	Knopfzellen	电能技术	纽扣电池		die
+Nennkapazität	Nennkapazitäten	电能技术	额定容量		die
+Leerlaufdrehzahl	Leerlaufdrehzahlen	电能技术	空载转速		die
+Pinbelegung	Pinbelegungen	电路与器件	引脚分配		die
+Betriebstemperatur	Betriebstemperaturen	电路与器件	工作温度		die
+Lagertemperatur	Lagertemperaturen	电路与器件	存储温度；轴承温度		die
+Kurzschlussschutz	-	电能技术	短路保护	Kurzschlussschutzes	der
+Übertemperaturschutz	-	电路与器件	过温保护	Übertemperaturschutzes	der
+Unterspannung	Unterspannungen	电能技术	欠压		die
+Spannungseinbruch	Spannungseinbrüche	电能技术	电压骤降	Spannungseinbruchs|Spannungseinbruches|Spannungseinbrüchen	der
+Stromspitze	Stromspitzen	电路理论	电流尖峰		die
+Spannungsfall	Spannungsfälle	电路理论	电压降	Spannungsfalls|Spannungsfalles|Spannungsfällen	der
+Stromdichteverteilung	Stromdichteverteilungen	电磁场	电流密度分布		die
+Näherungseffekt	Näherungseffekte	电磁场	邻近效应	Näherungseffekts|Näherungseffektes|Näherungseffekten	der
+Hauptfluss	Hauptflüsse	电能技术	主磁通；干流	Hauptflusses|Hauptflüssen	der
+Schenkel	Schenkel	数学	（角的）边；（变压器）铁心柱	Schenkels|Schenkeln	der
+Joch	Joche	电能技术	磁轭	Jochs|Joches|Jochen	das
+Wicklungsverlust	Wicklungsverluste	电能技术	绕组损耗	Wicklungsverlustes|Wicklungsverlusts|Wicklungsverlusten	der
+Zusatzverlust	Zusatzverluste	电能技术	附加损耗，杂散损耗	Zusatzverlustes|Zusatzverlusts|Zusatzverlusten	der
+Reibungsverlust	Reibungsverluste	工程力学	摩擦损耗	Reibungsverlustes|Reibungsverlusts|Reibungsverlusten	der
+Lüfter	Lüfter	电路与器件	风扇	Lüfters|Lüftern	der
+Drehrichtungsumkehr	-	电能技术	转向反转		die
+Rechtslauf	-	电能技术	顺时针转动，正转	Rechtslaufs|Rechtslaufes	der
+Linkslauf	-	电能技术	逆时针转动，反转	Linkslaufs|Linkslaufes	der
+Bremsbetrieb	-	电能技术	制动运行	Bremsbetriebes|Bremsbetriebs	der
+Ankerstellbereich	Ankerstellbereiche	电能技术	（直流电机）电枢调压调速区，磁通保持额定	Ankerstellbereichs|Ankerstellbereichen	der
+Drehmomentregelung	Drehmomentregelungen	控制工程	转矩控制		die
+Feldorientierung	Feldorientierungen	电能技术	磁场定向		die
+Sanftanlauf	Sanftanläufe	电能技术	软启动	Sanftanlaufs|Sanftanlaufes|Sanftanläufen	der
+Direktanlauf	Direktanläufe	电能技术	直接启动	Direktanlaufs|Direktanlaufes|Direktanläufen	der
+Anlasser	Anlasser	电能技术	起动器，（汽车）起动机	Anlassers|Anlassern	der
+Netzfilter	Netzfilter	电磁兼容	电源滤波器	Netzfilters|Netzfiltern	das|der
+Netzdrossel	Netzdrosseln	电能技术	进线电抗器		die
+Oberschwingungsfilter	Oberschwingungsfilter	电能技术	谐波滤波器	Oberschwingungsfilters|Oberschwingungsfiltern	das|der
+Saugkreis	Saugkreise	电路理论	串联谐振支路，把某一频率旁路掉	Saugkreises|Saugkreisen	der
+Kompensationsanlage	Kompensationsanlagen	电能技术	无功补偿装置		die
+Mast	Maste	电能技术	（输电）杆塔，电杆	Masten|Masts|Mastes	der
+Hochspannungsmast	Hochspannungsmaste	电能技术	高压输电塔	Hochspannungsmasten|Hochspannungsmasts|Hochspannungsmastes	der
+Trafostation	Trafostationen	电能技术	变压器站，配电站		die
+Ortsnetz	Ortsnetze	电能技术	地区低压配电网；（电话）市话网	Ortsnetzes|Ortsnetzen	das
+Hausanschluss	Hausanschlüsse	电能技术	入户接线	Hausanschlusses|Hausanschlüssen	der
+Stromzähler	Stromzähler	电能技术	电表	Stromzählers|Stromzählern	der
+Sicherungskasten	Sicherungskästen	电能技术	保险丝盒，配电箱	Sicherungskastens	der
+Verteilerkasten	Verteilerkästen	电能技术	配电箱，分线盒	Verteilerkastens	der
+Hilfsschalter	Hilfsschalter	电能技术	辅助触点开关	Hilfsschalters|Hilfsschaltern	der
+Endschalter	Endschalter	自动化	限位开关	Endschalters|Endschaltern	der
+Drehschalter	Drehschalter	电路与器件	旋转开关	Drehschalters|Drehschaltern	der
+Schiebeschalter	Schiebeschalter	电路与器件	滑动开关	Schiebeschalters|Schiebeschaltern	der
+Dimmer	Dimmer	电能技术	调光器	Dimmers|Dimmern	der
+Motorschutzschalter	Motorschutzschalter	电能技术	电动机保护开关	Motorschutzschalters|Motorschutzschaltern	der
+Schließer	Schließer	电能技术	常开触点，动作时闭合	Schließers|Schließern	der
+Öffner	Öffner	电能技术	常闭触点，动作时断开	Öffners|Öffnern	der
+Wechsler	Wechsler	电能技术	转换触点	Wechslers|Wechslern	der
+Schaltlichtbogen	Schaltlichtbogen	电能技术	开关电弧	Schaltlichtbögen|Schaltlichtbogens	der
+Löschkammer	Löschkammern	电能技术	灭弧室		die
+Isolationsfehler	Isolationsfehler	电能技术	绝缘故障	Isolationsfehlers|Isolationsfehlern	der
+nachprüfen	-	学术德语	核对，检验	nachprüfe|nachprüfst|nachprüft|nachprüfest|nachprüfet|nachprüfte|nachprüftest|nachprüften|nachprüftet|prüfe nach|prüfst nach|prüft nach|prüfest nach|prüfet nach|prüfte nach|prüftest nach|prüften nach|prüftet nach|prüfen nach|prüf nach|nachzuprüfen|nachprüfend|nachprüfende|nachprüfenden|nachprüfender|nachprüfendes|nachprüfendem|nachgeprüft|nachgeprüfte|nachgeprüften|nachgeprüfter|nachgeprüftes|nachgeprüftem	
+aufzählen	-	学术德语	列举	aufzähle|aufzählst|aufzählt|aufzählest|aufzählet|aufzählte|aufzähltest|aufzählten|aufzähltet|zähle auf|zählst auf|zählt auf|zählest auf|zählet auf|zählte auf|zähltest auf|zählten auf|zähltet auf|zählen auf|zähl auf|aufzuzählen|aufzählend|aufzählende|aufzählenden|aufzählender|aufzählendes|aufzählendem|aufgezählt|aufgezählte|aufgezählten|aufgezählter|aufgezähltes|aufgezähltem	
+auflisten	-	学术德语	列出，列成清单	aufliste|auflistest|auflistet|auflistete|auflistetest|auflisteten|auflistetet|liste auf|listest auf|listet auf|listete auf|listetest auf|listeten auf|listetet auf|listen auf|aufzulisten|auflistend|auflistende|auflistenden|auflistender|auflistendes|auflistendem|aufgelistet|aufgelistete|aufgelisteten|aufgelisteter|aufgelistetes|aufgelistetem	
+abschreiben	-	学术德语	抄写；抄袭	abschreibe|abschreibst|abschreibt|abschreibest|abschreibet|abschrieb|abschriebst|abschrieben|abschriebt|abschriebe|abschriebest|abschriebet|schreibe ab|schreibst ab|schreibt ab|schreibest ab|schreibet ab|schrieb ab|schriebst ab|schrieben ab|schriebt ab|schriebe ab|schriebest ab|schriebet ab|schreiben ab|schreib ab|abzuschreiben|abschreibend|abschreibende|abschreibenden|abschreibender|abschreibendes|abschreibendem|abgeschrieben|abgeschriebene|abgeschriebenen|abgeschriebener|abgeschriebenes|abgeschriebenem	
+herauslesen	-	学术德语	从……中读出，得出	herauslese|herausliest|herauslest|herauslesest|herausleset|herauslas|herauslast|herauslasen|herausläse|herausläsest|herausläsen|herausläset|lese heraus|liest heraus|lest heraus|lesest heraus|leset heraus|las heraus|last heraus|lasen heraus|läse heraus|läsest heraus|läsen heraus|läset heraus|lesen heraus|lies heraus|herauszulesen|herauslesend|herauslesende|herauslesenden|herauslesender|herauslesendes|herauslesendem|herausgelesen|herausgelesene|herausgelesenen|herausgelesener|herausgelesenes|herausgelesenem	
+vorschlagen	-	学术德语	建议，提出	vorschlage|vorschlägst|vorschlägt|vorschlagt|vorschlagest|vorschlaget|vorschlug|vorschlugst|vorschlugen|vorschlugt|vorschlüge|vorschlügest|vorschlügen|vorschlüget|schlage vor|schlägst vor|schlägt vor|schlagt vor|schlagest vor|schlaget vor|schlug vor|schlugst vor|schlugen vor|schlugt vor|schlüge vor|schlügest vor|schlügen vor|schlüget vor|schlagen vor|schlag vor|vorzuschlagen|vorschlagend|vorschlagende|vorschlagenden|vorschlagender|vorschlagendes|vorschlagendem|vorgeschlagen|vorgeschlagene|vorgeschlagenen|vorgeschlagener|vorgeschlagenes|vorgeschlagenem	
+vorbeugen	-	学术德语	预防（+ 第三格）	vorbeuge|vorbeugst|vorbeugt|vorbeugest|vorbeuget|vorbeugte|vorbeugtest|vorbeugten|vorbeugtet|beuge vor|beugst vor|beugt vor|beugest vor|beuget vor|beugte vor|beugtest vor|beugten vor|beugtet vor|beugen vor|beug vor|vorzubeugen|vorbeugend|vorbeugende|vorbeugenden|vorbeugender|vorbeugendes|vorbeugendem|vorgebeugt|vorgebeugte|vorgebeugten|vorgebeugter|vorgebeugtes|vorgebeugtem	
+gestatten	-	学术德语	允许	gestatte|gestattest|gestattet|gestattete|gestattetest|gestatteten|gestattetet|gestattend|gestattende|gestattenden|gestattender|gestattendes|gestattendem|gestatteter|gestattetes|gestattetem	
+nachlassen	-	物理	减弱，减退	nachlasse|nachlässt|nachlasst|nachlassest|nachlasset|nachließ|nachließt|nachließen|nachließe|nachließest|nachließet|lasse nach|lässt nach|lasst nach|lassest nach|lasset nach|ließ nach|ließt nach|ließen nach|ließe nach|ließest nach|ließet nach|lassen nach|lass nach|nachzulassen|nachlassend|nachlassende|nachlassenden|nachlassender|nachlassendes|nachlassendem|nachgelassen|nachgelassene|nachgelassenen|nachgelassener|nachgelassenes|nachgelassenem	
+schrumpfen	-	物理	收缩，缩小	schrumpfe|schrumpfst|schrumpft|schrumpfest|schrumpfet|schrumpfte|schrumpftest|schrumpften|schrumpftet|schrumpf|schrumpfend|schrumpfende|schrumpfenden|schrumpfender|schrumpfendes|schrumpfendem|geschrumpft|geschrumpfte|geschrumpften|geschrumpfter|geschrumpftes|geschrumpftem	
+vermindern	-	物理	减小，降低	vermindere|vermindre|verminderst|vermindert|verminderte|vermindertest|verminderten|vermindertet|verminder|vermindernd|vermindernde|vermindernden|vermindernder|verminderndes|verminderndem|verminderter|vermindertes|vermindertem	
+erscheinen	-	学术德语	出现；显得	erscheine|erscheinst|erscheint|erscheinest|erscheinet|erschien|erschienst|erschienen|erschient|erschiene|erschienest|erschienet|erschein|erscheinend|erscheinende|erscheinenden|erscheinender|erscheinendes|erscheinendem|erschienene|erschienenen|erschienener|erschienenes|erschienenem	
+ruhen	-	物理	静止	ruhe|ruhst|ruht|ruhest|ruhet|ruhte|ruhtest|ruhten|ruhtet|ruh|ruhend|ruhende|ruhenden|ruhender|ruhendes|ruhendem|geruht|geruhte|geruhten|geruhter|geruhtes|geruhtem	
+anstoßen	-	物理	触发，启动（过程）；碰到	anstoße|anstößt|anstoßt|anstoßest|anstoßet|anstieß|anstießt|anstießen|anstieße|anstießest|anstießet|stoße an|stößt an|stoßt an|stoßest an|stoßet an|stieß an|stießt an|stießen an|stieße an|stießest an|stießet an|stoßen an|stoß an|anzustoßen|anstoßend|anstoßende|anstoßenden|anstoßender|anstoßendes|anstoßendem|angestoßen|angestoßene|angestoßenen|angestoßener|angestoßenes|angestoßenem	
+auslassen	-	学术德语	略去，跳过	auslasse|auslässt|auslasst|auslassest|auslasset|ausließ|ausließt|ausließen|ausließe|ausließest|ausließet|lasse aus|lässt aus|lasst aus|lassest aus|lasset aus|ließ aus|ließt aus|ließen aus|ließe aus|ließest aus|ließet aus|lassen aus|lass aus|auszulassen|auslassend|auslassende|auslassenden|auslassender|auslassendes|auslassendem|ausgelassen|ausgelassene|ausgelassenen|ausgelassener|ausgelassenes|ausgelassenem	
+überschlagen	-	学术德语	粗略估算	überschlage|überschlägst|überschlägt|überschlagt|überschlagest|überschlaget|überschlug|überschlugst|überschlugen|überschlugt|überschlüge|überschlügest|überschlügen|überschlüget|überschlag|überschlagend|überschlagende|überschlagenden|überschlagender|überschlagendes|überschlagendem|überschlagene|überschlagenen|überschlagener|überschlagenes|überschlagenem	
+einrahmen	-	学术德语	加框，框出（答案）	einrahme|einrahmst|einrahmt|einrahmest|einrahmet|einrahmte|einrahmtest|einrahmten|einrahmtet|rahme ein|rahmst ein|rahmt ein|rahmest ein|rahmet ein|rahmte ein|rahmtest ein|rahmten ein|rahmtet ein|rahmen ein|rahm ein|einzurahmen|einrahmend|einrahmende|einrahmenden|einrahmender|einrahmendes|einrahmendem|eingerahmt|eingerahmte|eingerahmten|eingerahmter|eingerahmtes|eingerahmtem	
+unterstreichen	-	学术德语	划下划线；强调	unterstreiche|unterstreichst|unterstreicht|unterstreichest|unterstreichet|unterstrich|unterstrichst|unterstrichen|unterstricht|unterstriche|unterstrichest|unterstrichet|unterstreich|unterstreichend|unterstreichende|unterstreichenden|unterstreichender|unterstreichendes|unterstreichendem|unterstrichene|unterstrichenen|unterstrichener|unterstrichenes|unterstrichenem	
+hervorheben	-	学术德语	突出，强调	hervorhebe|hervorhebst|hervorhebt|hervorhebest|hervorhebet|hervorhob|hervorhobst|hervorhoben|hervorhobt|hervorhöbe|hervorhöbest|hervorhöben|hervorhöbet|hebe hervor|hebst hervor|hebt hervor|hebest hervor|hebet hervor|hob hervor|hobst hervor|hoben hervor|hobt hervor|höbe hervor|höbest hervor|höben hervor|höbet hervor|heben hervor|heb hervor|hervorzuheben|hervorhebend|hervorhebende|hervorhebenden|hervorhebender|hervorhebendes|hervorhebendem|hervorgehoben|hervorgehobene|hervorgehobenen|hervorgehobener|hervorgehobenes|hervorgehobenem	
+kommentieren	-	编程	写注释；评论	kommentiere|kommentierst|kommentiert|kommentierest|kommentieret|kommentierte|kommentiertest|kommentierten|kommentiertet|kommentierend|kommentierende|kommentierenden|kommentierender|kommentierendes|kommentierendem|kommentierter|kommentiertes|kommentiertem	
+zusammenstellen	-	学术德语	汇总，编排	zusammenstelle|zusammenstellst|zusammenstellt|zusammenstellest|zusammenstellet|zusammenstellte|zusammenstelltest|zusammenstellten|zusammenstelltet|stelle zusammen|stellst zusammen|stellt zusammen|stellest zusammen|stellet zusammen|stellte zusammen|stelltest zusammen|stellten zusammen|stelltet zusammen|stellen zusammen|stell zusammen|zusammenzustellen|zusammenstellend|zusammenstellende|zusammenstellenden|zusammenstellender|zusammenstellendes|zusammenstellendem|zusammengestellt|zusammengestellte|zusammengestellten|zusammengestellter|zusammengestelltes|zusammengestelltem	
+zerteilen	-	数学	分割，分成几部分	zerteile|zerteilst|zerteilt|zerteilest|zerteilet|zerteilte|zerteiltest|zerteilten|zerteiltet|zerteil|zerteilend|zerteilende|zerteilenden|zerteilender|zerteilendes|zerteilendem|zerteilter|zerteiltes|zerteiltem	
+vernetzen	-	通信	联网，互连；（材料）交联	vernetze|vernetzt|vernetzest|vernetzet|vernetzte|vernetztest|vernetzten|vernetztet|vernetz|vernetzend|vernetzende|vernetzenden|vernetzender|vernetzendes|vernetzendem|vernetzter|vernetztes|vernetztem	
+anfragen	-	通信	请求，询问	anfrage|anfragst|anfragt|anfragest|anfraget|anfragte|anfragtest|anfragten|anfragtet|frage an|fragst an|fragt an|fragest an|fraget an|fragte an|fragtest an|fragten an|fragtet an|fragen an|frag an|anzufragen|anfragend|anfragende|anfragenden|anfragender|anfragendes|anfragendem|angefragt|angefragte|angefragten|angefragter|angefragtes|angefragtem	
+beantworten	-	学术德语	回答	beantworte|beantwortest|beantwortet|beantwortete|beantwortetest|beantworteten|beantwortetet|beantwortend|beantwortende|beantwortenden|beantwortender|beantwortendes|beantwortendem|beantworteter|beantwortetes|beantwortetem	
+zustellen	-	通信	递送，投递（数据包）	zustelle|zustellst|zustellt|zustellest|zustellet|zustellte|zustelltest|zustellten|zustelltet|stelle zu|stellst zu|stellt zu|stellest zu|stellet zu|stellte zu|stelltest zu|stellten zu|stelltet zu|stellen zu|stell zu|zuzustellen|zustellend|zustellende|zustellenden|zustellender|zustellendes|zustellendem|zugestellt|zugestellte|zugestellten|zugestellter|zugestelltes|zugestelltem	
+ablehnen	-	概率论	拒绝（假设、请求）	ablehne|ablehnst|ablehnt|ablehnest|ablehnet|ablehnte|ablehntest|ablehnten|ablehntet|lehne ab|lehnst ab|lehnt ab|lehnest ab|lehnet ab|lehnte ab|lehntest ab|lehnten ab|lehntet ab|lehnen ab|lehn ab|abzulehnen|ablehnend|ablehnende|ablehnenden|ablehnender|ablehnendes|ablehnendem|abgelehnt|abgelehnte|abgelehnten|abgelehnter|abgelehntes|abgelehntem	
+annullieren	-	计算机技术	撤销，使无效	annulliere|annullierst|annulliert|annullierest|annullieret|annullierte|annulliertest|annullierten|annulliertet|annullierend|annullierende|annullierenden|annullierender|annullierendes|annullierendem|annullierter|annulliertes|annulliertem	
+stornieren	-	课程与技术	取消（订单、报名）	storniere|stornierst|storniert|stornierest|stornieret|stornierte|storniertest|stornierten|storniertet|stornierend|stornierende|stornierenden|stornierender|stornierendes|stornierendem|stornierter|storniertes|storniertem	
+hochladen	-	计算机技术	上传	hochlade|hochlädst|hochlädt|hochladet|hochladest|hochlud|hochludst|hochluden|hochludet|hochlüde|hochlüdest|hochlüden|hochlüdet|lade hoch|lädst hoch|lädt hoch|ladet hoch|ladest hoch|lud hoch|ludst hoch|luden hoch|ludet hoch|lüde hoch|lüdest hoch|lüden hoch|lüdet hoch|laden hoch|lad hoch|hochzuladen|hochladend|hochladende|hochladenden|hochladender|hochladendes|hochladendem|hochgeladen|hochgeladene|hochgeladenen|hochgeladener|hochgeladenes|hochgeladenem	
+deinstallieren	-	计算机技术	卸载（软件）	deinstalliere|deinstallierst|deinstalliert|deinstallierest|deinstallieret|deinstallierte|deinstalliertest|deinstallierten|deinstalliertet|deinstallierend|deinstallierende|deinstallierenden|deinstallierender|deinstallierendes|deinstallierendem|deinstallierter|deinstalliertes|deinstalliertem	
+sichern	-	计算机技术	备份，保存；保护，固定	sichere|sichre|sicherst|sichert|sicherte|sichertest|sicherten|sichertet|sichernd|sichernde|sichernden|sichernder|sicherndes|sicherndem|gesichert|gesicherte|gesicherten|gesicherter|gesichertes|gesichertem	
+archivieren	-	计算机技术	归档	archiviere|archivierst|archiviert|archivierest|archivieret|archivierte|archiviertest|archivierten|archiviertet|archivierend|archivierende|archivierenden|archivierender|archivierendes|archivierendem|archivierter|archiviertes|archiviertem	
+ausschneiden	-	计算机技术	剪切；切出	ausschneide|ausschneidest|ausschneidet|ausschnitt|ausschnittst|ausschnitten|ausschnittet|ausschnitte|ausschnittest|schneide aus|schneidest aus|schneidet aus|schnitt aus|schnittst aus|schnitten aus|schnittet aus|schnitte aus|schnittest aus|schneiden aus|schneid aus|auszuschneiden|ausschneidend|ausschneidende|ausschneidenden|ausschneidender|ausschneidendes|ausschneidendem|ausgeschnitten|ausgeschnittene|ausgeschnittenen|ausgeschnittener|ausgeschnittenes|ausgeschnittenem	
+drucken	-	计算机技术	打印	drucke|druckst|druckt|druckest|drucket|druckte|drucktest|druckten|drucktet|druckend|druckende|druckenden|druckender|druckendes|druckendem|gedruckt|gedruckte|gedruckten|gedruckter|gedrucktes|gedrucktem	
+scannen	-	计算机技术	扫描	scanne|scannst|scannt|scannest|scannet|scannte|scanntest|scannten|scanntet|scann|scannend|scannende|scannenden|scannender|scannendes|scannendem|gescannt|gescannte|gescannten|gescannter|gescanntes|gescanntem	
+eintippen	-	计算机技术	键入	eintippe|eintippst|eintippt|eintippest|eintippet|eintippte|eintipptest|eintippten|eintipptet|tippe ein|tippst ein|tippt ein|tippest ein|tippet ein|tippte ein|tipptest ein|tippten ein|tipptet ein|tippen ein|tipp ein|einzutippen|eintippend|eintippende|eintippenden|eintippender|eintippendes|eintippendem|eingetippt|eingetippte|eingetippten|eingetippter|eingetipptes|eingetipptem	
+anklicken	-	计算机技术	点击	anklicke|anklickst|anklickt|anklickest|anklicket|anklickte|anklicktest|anklickten|anklicktet|klicke an|klickst an|klickt an|klickest an|klicket an|klickte an|klicktest an|klickten an|klicktet an|klicken an|klick an|anzuklicken|anklickend|anklickende|anklickenden|anklickender|anklickendes|anklickendem|angeklickt|angeklickte|angeklickten|angeklickter|angeklicktes|angeklicktem	
+abmelden	-	计算机技术	注销，退出登录；取消报名（考试）	abmelde|abmeldest|abmeldet|abmeldete|abmeldetest|abmeldeten|abmeldetet|melde ab|meldest ab|meldet ab|meldete ab|meldetest ab|meldeten ab|meldetet ab|melden ab|abzumelden|abmeldend|abmeldende|abmeldenden|abmeldender|abmeldendes|abmeldendem|abgemeldet|abgemeldete|abgemeldeten|abgemeldeter|abgemeldetes|abgemeldetem	
+authentifizieren	-	计算机技术	验证身份	authentifiziere|authentifizierst|authentifiziert|authentifizierest|authentifizieret|authentifizierte|authentifiziertest|authentifizierten|authentifiziertet|authentifizierend|authentifizierende|authentifizierenden|authentifizierender|authentifizierendes|authentifizierendem|authentifizierter|authentifiziertes|authentifiziertem	
+autorisieren	-	计算机技术	授权	autorisiere|autorisierst|autorisiert|autorisierest|autorisieret|autorisierte|autorisiertest|autorisierten|autorisiertet|autorisierend|autorisierende|autorisierenden|autorisierender|autorisierendes|autorisierendem|autorisierter|autorisiertes|autorisiertem	
+signieren	-	计算机技术	签名（数字签名）	signiere|signierst|signiert|signierest|signieret|signierte|signiertest|signierten|signiertet|signierend|signierende|signierenden|signierender|signierendes|signierendem|signierter|signiertes|signiertem	
+erben	-	编程	（子类）继承	erbe|erbst|erbt|erbest|erbet|erbte|erbtest|erbten|erbtet|erb|erbend|erbende|erbenden|erbender|erbendes|erbendem|geerbt|geerbte|geerbten|geerbter|geerbtes|geerbtem	
+casten	-	编程	强制类型转换	caste|castest|castet|castete|castetest|casteten|castetet|castend|castende|castenden|castender|castendes|castendem|gecastet|gecastete|gecasteten|gecasteter|gecastetes|gecastetem	
+konkatenieren	-	编程	拼接（字符串）	konkateniere|konkatenierst|konkateniert|konkatenierest|konkatenieret|konkatenierte|konkateniertest|konkatenierten|konkateniertet|konkatenierend|konkatenierende|konkatenierenden|konkatenierender|konkatenierendes|konkatenierendem|konkatenierter|konkateniertes|konkateniertem	
+aufwecken	-	计算机技术	唤醒（线程、处理器）	aufwecke|aufweckst|aufweckt|aufweckest|aufwecket|aufweckte|aufwecktest|aufweckten|aufwecktet|wecke auf|weckst auf|weckt auf|weckest auf|wecket auf|weckte auf|wecktest auf|weckten auf|wecktet auf|wecken auf|weck auf|aufzuwecken|aufweckend|aufweckende|aufweckenden|aufweckender|aufweckendes|aufweckendem|aufgeweckt|aufgeweckte|aufgeweckten|aufgeweckter|aufgewecktes|aufgewecktem	
+einreihen	-	计算机技术	排入（队列）	einreihe|einreihst|einreiht|einreihest|einreihet|einreihte|einreihtest|einreihten|einreihtet|reihe ein|reihst ein|reiht ein|reihest ein|reihet ein|reihte ein|reihtest ein|reihten ein|reihtet ein|reihen ein|reih ein|einzureihen|einreihend|einreihende|einreihenden|einreihender|einreihendes|einreihendem|eingereiht|eingereihte|eingereihten|eingereihter|eingereihtes|eingereihtem	
+verklemmen	-	计算机技术	卡住；（进程）死锁	verklemme|verklemmst|verklemmt|verklemmest|verklemmet|verklemmte|verklemmtest|verklemmten|verklemmtet|verklemm|verklemmend|verklemmende|verklemmenden|verklemmender|verklemmendes|verklemmendem|verklemmter|verklemmtes|verklemmtem	
+ausbalancieren	-	控制工程	使平衡；（树）调平衡	ausbalanciere|ausbalancierst|ausbalanciert|ausbalancierest|ausbalancieret|ausbalancierte|ausbalanciertest|ausbalancierten|ausbalanciertet|balanciere aus|balancierst aus|balanciert aus|balancierest aus|balancieret aus|balancierte aus|balanciertest aus|balancierten aus|balanciertet aus|balancieren aus|balancier aus|auszubalancieren|ausbalancierend|ausbalancierende|ausbalancierenden|ausbalancierender|ausbalancierendes|ausbalancierendem|ausbalancierter|ausbalanciertes|ausbalanciertem	
+durchsuchen	-	计算机技术	搜索，遍历查找	durchsuche|durchsuchst|durchsucht|durchsuchest|durchsuchet|durchsuchte|durchsuchtest|durchsuchten|durchsuchtet|durchsuch|durchsuchend|durchsuchende|durchsuchenden|durchsuchender|durchsuchendes|durchsuchendem|durchsuchter|durchsuchtes|durchsuchtem	
+einsortieren	-	编程	按顺序插入	einsortiere|einsortierst|einsortiert|einsortierest|einsortieret|einsortierte|einsortiertest|einsortierten|einsortiertet|sortiere ein|sortierst ein|sortiert ein|sortierest ein|sortieret ein|sortierte ein|sortiertest ein|sortierten ein|sortiertet ein|sortieren ein|sortier ein|einzusortieren|einsortierend|einsortierende|einsortierenden|einsortierender|einsortierendes|einsortierendem|einsortierter|einsortiertes|einsortiertem	
+beatmen	-	医学技术	给……做人工呼吸，机械通气	beatme|beatmest|beatmet|beatmete|beatmetest|beatmeten|beatmetet|beatmend|beatmende|beatmenden|beatmender|beatmendes|beatmendem|beatmeter|beatmetes|beatmetem	
+nachjustieren	-	测量技术	重新微调	nachjustiere|nachjustierst|nachjustiert|nachjustierest|nachjustieret|nachjustierte|nachjustiertest|nachjustierten|nachjustiertet|justiere nach|justierst nach|justiert nach|justierest nach|justieret nach|justierte nach|justiertest nach|justierten nach|justiertet nach|justieren nach|justier nach|nachzujustieren|nachjustierend|nachjustierende|nachjustierenden|nachjustierender|nachjustierendes|nachjustierendem|nachjustierter|nachjustiertes|nachjustiertem	
+einmessen	-	测量技术	测量校准，标定位置	einmesse|einmisst|einmesst|einmessest|einmesset|einmaß|einmaßt|einmaßen|einmäße|einmäßest|einmäßen|einmäßet|messe ein|misst ein|messt ein|messest ein|messet ein|maß ein|maßt ein|maßen ein|mäße ein|mäßest ein|mäßen ein|mäßet ein|messen ein|miss ein|einzumessen|einmessend|einmessende|einmessenden|einmessender|einmessendes|einmessendem|eingemessen|eingemessene|eingemessenen|eingemessener|eingemessenes|eingemessenem	
+inspizieren	-	测量技术	检查，检视	inspiziere|inspizierst|inspiziert|inspizierest|inspizieret|inspizierte|inspiziertest|inspizierten|inspiziertet|inspizierend|inspizierende|inspizierenden|inspizierender|inspizierendes|inspizierendem|inspizierter|inspiziertes|inspiziertem	
+instandsetzen	-	课程与技术	修复，修理	instandsetze|instandsetzt|instandsetzest|instandsetzet|instandsetzte|instandsetztest|instandsetzten|instandsetztet|setze instand|setzt instand|setzest instand|setzet instand|setzte instand|setztest instand|setzten instand|setztet instand|setzen instand|setz instand|instandzusetzen|instandsetzend|instandsetzende|instandsetzenden|instandsetzender|instandsetzendes|instandsetzendem|instandgesetzt|instandgesetzte|instandgesetzten|instandgesetzter|instandgesetztes|instandgesetztem	
+reparieren	-	课程与技术	修理	repariere|reparierst|repariert|reparierest|reparieret|reparierte|repariertest|reparierten|repariertet|reparierend|reparierende|reparierenden|reparierender|reparierendes|reparierendem|reparierter|repariertes|repariertem	
+beschädigen	-	课程与技术	损坏	beschädige|beschädigst|beschädigt|beschädigest|beschädiget|beschädigte|beschädigtest|beschädigten|beschädigtet|beschädig|beschädigend|beschädigende|beschädigenden|beschädigender|beschädigendes|beschädigendem|beschädigter|beschädigtes|beschädigtem	
+altern	-	材料科学	老化	altere|altre|alterst|altert|alterte|altertest|alterten|altertet|alternd|alternde|alternden|alternder|alterndes|alterndem|gealtert|gealterte|gealterten|gealterter|gealtertes|gealtertem	
+ermüden	-	材料科学	（材料）疲劳；使疲倦	ermüde|ermüdest|ermüdet|ermüdete|ermüdetest|ermüdeten|ermüdetet|ermüdend|ermüdende|ermüdenden|ermüdender|ermüdendes|ermüdendem|ermüdeter|ermüdetes|ermüdetem	
+korrodieren	-	材料科学	腐蚀，锈蚀	korrodiere|korrodierst|korrodiert|korrodierest|korrodieret|korrodierte|korrodiertest|korrodierten|korrodiertet|korrodierend|korrodierende|korrodierenden|korrodierender|korrodierendes|korrodierendem|korrodierter|korrodiertes|korrodiertem	
+rosten	-	材料科学	生锈	roste|rostest|rostet|rostete|rostetest|rosteten|rostetet|rostend|rostende|rostenden|rostender|rostendes|rostendem|gerostet|gerostete|gerosteten|gerosteter|gerostetes|gerostetem	
+schmieren	-	工程力学	润滑	schmiere|schmierst|schmiert|schmierest|schmieret|schmierte|schmiertest|schmierten|schmiertet|schmierend|schmierende|schmierenden|schmierender|schmierendes|schmierendem|geschmiert|geschmierte|geschmierten|geschmierter|geschmiertes|geschmiertem	
+schrauben	-	工程力学	拧（螺丝）	schraube|schraubst|schraubt|schraubest|schraubet|schraubte|schraubtest|schraubten|schraubtet|schraub|schraubend|schraubende|schraubenden|schraubender|schraubendes|schraubendem|geschraubt|geschraubte|geschraubten|geschraubter|geschraubtes|geschraubtem	
+verschrauben	-	工程力学	用螺丝固定	verschraube|verschraubst|verschraubt|verschraubest|verschraubet|verschraubte|verschraubtest|verschraubten|verschraubtet|verschraub|verschraubend|verschraubende|verschraubenden|verschraubender|verschraubendes|verschraubendem|verschraubter|verschraubtes|verschraubtem	
+nieten	-	工程力学	铆接	niete|nietest|nietet|nietete|nietetest|nieteten|nietetet|nietend|nietende|nietenden|nietender|nietendes|nietendem|genietet|genietete|genieteten|genieteter|genietetes|genietetem	
+bördeln	-	电路与器件	卷边，翻边	bördele|bördle|bördelst|bördelt|bördelte|bördeltest|bördelten|bördeltet|bördel|bördelnd|bördelnde|bördelnden|bördelnder|bördelndes|bördelndem|gebördelt|gebördelte|gebördelten|gebördelter|gebördeltes|gebördeltem	
+crimpen	-	电路与器件	压接（端子）	crimpe|crimpst|crimpt|crimpest|crimpet|crimpte|crimptest|crimpten|crimptet|crimp|crimpend|crimpende|crimpenden|crimpender|crimpendes|crimpendem|gecrimpt|gecrimpte|gecrimpten|gecrimpter|gecrimptes|gecrimptem	
+verpressen	-	电路与器件	压接；压紧	verpresse|verpresst|verpressest|verpresset|verpresste|verpresstest|verpressten|verpresstet|verpress|verpressend|verpressende|verpressenden|verpressender|verpressendes|verpressendem|verpresster|verpresstes|verpresstem	
+pressen	-	材料科学	压，压制	presse|presst|pressest|presset|presste|presstest|pressten|presstet|press|pressend|pressende|pressenden|pressender|pressendes|pressendem|gepresst|gepresste|gepressten|gepresster|gepresstes|gepresstem	
+feilen	-	工程力学	锉	feile|feilst|feilt|feilest|feilet|feilte|feiltest|feilten|feiltet|feil|feilend|feilende|feilenden|feilender|feilendes|feilendem|gefeilt|gefeilte|gefeilten|gefeilter|gefeiltes|gefeiltem	
+sägen	-	工程力学	锯	säge|sägst|sägt|sägest|säget|sägte|sägtest|sägten|sägtet|säg|sägend|sägende|sägenden|sägender|sägendes|sägendem|gesägt|gesägte|gesägten|gesägter|gesägtes|gesägtem	
+anlassen	-	材料科学	（钢）回火；启动（发动机）	anlasse|anlässt|anlasst|anlassest|anlasset|anließ|anließt|anließen|anließe|anließest|anließet|lasse an|lässt an|lasst an|lassest an|lasset an|ließ an|ließt an|ließen an|ließe an|ließest an|ließet an|lassen an|lass an|anzulassen|anlassend|anlassende|anlassenden|anlassender|anlassendes|anlassendem|angelassen|angelassene|angelassenen|angelassener|angelassenes|angelassenem	
+glühen	-	材料科学	退火；发光，灼热	glühe|glühst|glüht|glühest|glühet|glühte|glühtest|glühten|glühtet|glüh|glühend|glühende|glühenden|glühender|glühendes|glühendem|geglüht|geglühte|geglühten|geglühter|geglühtes|geglühtem	
+abschrecken	-	材料科学	淬火，急冷	abschrecke|abschreckst|abschreckt|abschreckest|abschrecket|abschreckte|abschrecktest|abschreckten|abschrecktet|schrecke ab|schreckst ab|schreckt ab|schreckest ab|schrecket ab|schreckte ab|schrecktest ab|schreckten ab|schrecktet ab|schrecken ab|schreck ab|abzuschrecken|abschreckend|abschreckende|abschreckenden|abschreckender|abschreckendes|abschreckendem|abgeschreckt|abgeschreckte|abgeschreckten|abgeschreckter|abgeschrecktes|abgeschrecktem	
+vergüten	-	材料科学	（钢）调质；（光学表面）镀增透膜	vergüte|vergütest|vergütet|vergütete|vergütetest|vergüteten|vergütetet|vergütend|vergütende|vergütenden|vergütender|vergütendes|vergütendem|vergüteter|vergütetes|vergütetem	
+aushärten	-	材料科学	固化，硬化	aushärte|aushärtest|aushärtet|aushärtete|aushärtetest|aushärteten|aushärtetet|härte aus|härtest aus|härtet aus|härtete aus|härtetest aus|härteten aus|härtetet aus|härten aus|auszuhärten|aushärtend|aushärtende|aushärtenden|aushärtender|aushärtendes|aushärtendem|ausgehärtet|ausgehärtete|ausgehärteten|ausgehärteter|ausgehärtetes|ausgehärtetem	
+trocknen	-	材料科学	干燥，使变干	trockne|trocknest|trocknet|trocknete|trocknetest|trockneten|trocknetet|trocknend|trocknende|trocknenden|trocknender|trocknendes|trocknendem|getrocknet|getrocknete|getrockneten|getrockneter|getrocknetes|getrocknetem	
+spülen	-	微电子	冲洗	spüle|spülst|spült|spülest|spület|spülte|spültest|spülten|spültet|spül|spülend|spülende|spülenden|spülender|spülendes|spülendem|gespült|gespülte|gespülten|gespülter|gespültes|gespültem	
+reinigen	-	微电子	清洗，清洁	reinige|reinigst|reinigt|reinigest|reiniget|reinigte|reinigtest|reinigten|reinigtet|reinig|reinigend|reinigende|reinigenden|reinigender|reinigendes|reinigendem|gereinigt|gereinigte|gereinigten|gereinigter|gereinigtes|gereinigtem	
+entfetten	-	微电子	去油，脱脂	entfette|entfettest|entfettet|entfettete|entfettetest|entfetteten|entfettetet|entfettend|entfettende|entfettenden|entfettender|entfettendes|entfettendem|entfetteter|entfettetes|entfettetem	
+beizen	-	材料科学	酸洗，浸蚀	beize|beizt|beizest|beizet|beizte|beiztest|beizten|beiztet|beiz|beizend|beizende|beizenden|beizender|beizendes|beizendem|gebeizt|gebeizte|gebeizten|gebeizter|gebeiztes|gebeiztem	
+belacken	-	微电子	涂胶（光刻胶）	belacke|belackst|belackt|belackest|belacket|belackte|belacktest|belackten|belacktet|belack|belackend|belackende|belackenden|belackender|belackendes|belackendem|belackter|belacktes|belacktem	
+verkapseln	-	微电子	封装，密封	verkapsele|verkapsle|verkapselst|verkapselt|verkapselte|verkapseltest|verkapselten|verkapseltet|verkapsel|verkapselnd|verkapselnde|verkapselnden|verkapselnder|verkapselndes|verkapselndem|verkapselter|verkapseltes|verkapseltem	
+vergießen	-	微电子	灌封，浇注	vergieße|vergießt|vergießest|vergießet|vergoss|vergosst|vergossen|vergösse|vergössest|vergössen|vergösset|vergieß|vergießend|vergießende|vergießenden|vergießender|vergießendes|vergießendem|vergossene|vergossenen|vergossener|vergossenes|vergossenem	
+verzinnen	-	微电子	镀锡，上锡	verzinne|verzinnst|verzinnt|verzinnest|verzinnet|verzinnte|verzinntest|verzinnten|verzinntet|verzinn|verzinnend|verzinnende|verzinnenden|verzinnender|verzinnendes|verzinnendem|verzinnter|verzinntes|verzinntem	
+abisolieren	-	电路与器件	剥线，去除绝缘层	abisoliere|abisolierst|abisoliert|abisolierest|abisolieret|abisolierte|abisoliertest|abisolierten|abisoliertet|isoliere ab|isolierst ab|isoliert ab|isolierest ab|isolieret ab|isolierte ab|isoliertest ab|isolierten ab|isoliertet ab|isolieren ab|isolier ab|abzuisolieren|abisolierend|abisolierende|abisolierenden|abisolierender|abisolierendes|abisolierendem|abisolierter|abisoliertes|abisoliertem	
+abwerfen	-	电能技术	切除（负荷）；抛下	abwerfe|abwirfst|abwirft|abwerft|abwerfest|abwerfet|abwarf|abwarfst|abwarfen|abwarft|abwürfe|abwürfest|abwürfen|abwürfet|werfe ab|wirfst ab|wirft ab|werft ab|werfest ab|werfet ab|warf ab|warfst ab|warfen ab|warft ab|würfe ab|würfest ab|würfen ab|würfet ab|werfen ab|wirf ab|abzuwerfen|abwerfend|abwerfende|abwerfenden|abwerfender|abwerfendes|abwerfendem|abgeworfen|abgeworfene|abgeworfenen|abgeworfener|abgeworfenes|abgeworfenem	
+hochregeln	-	控制工程	调高	hochregele|hochregle|hochregelst|hochregelt|hochregelte|hochregeltest|hochregelten|hochregeltet|regele hoch|regle hoch|regelst hoch|regelt hoch|regelte hoch|regeltest hoch|regelten hoch|regeltet hoch|regeln hoch|regel hoch|hochzuregeln|hochregelnd|hochregelnde|hochregelnden|hochregelnder|hochregelndes|hochregelndem|hochgeregelt|hochgeregelte|hochgeregelten|hochgeregelter|hochgeregeltes|hochgeregeltem	
+herunterregeln	-	控制工程	调低	herunterregele|herunterregle|herunterregelst|herunterregelt|herunterregelte|herunterregeltest|herunterregelten|herunterregeltet|regele herunter|regle herunter|regelst herunter|regelt herunter|regelte herunter|regeltest herunter|regelten herunter|regeltet herunter|regeln herunter|regel herunter|herunterzuregeln|herunterregelnd|herunterregelnde|herunterregelnden|herunterregelnder|herunterregelndes|herunterregelndem|heruntergeregelt|heruntergeregelte|heruntergeregelten|heruntergeregelter|heruntergeregeltes|heruntergeregeltem	
+ausspeisen	-	电能技术	（从电网）取出电能，输出	ausspeise|ausspeist|ausspeisest|ausspeiset|ausspeiste|ausspeistest|ausspeisten|ausspeistet|speise aus|speist aus|speisest aus|speiset aus|speiste aus|speistest aus|speisten aus|speistet aus|speisen aus|speis aus|auszuspeisen|ausspeisend|ausspeisende|ausspeisenden|ausspeisender|ausspeisendes|ausspeisendem|ausgespeist|ausgespeiste|ausgespeisten|ausgespeister|ausgespeistes|ausgespeistem	
+umspannen	-	电能技术	变压，变换电压等级	umspanne|umspannst|umspannt|umspannest|umspannet|umspannte|umspanntest|umspannten|umspanntet|spanne um|spannst um|spannt um|spannest um|spannet um|spannte um|spanntest um|spannten um|spanntet um|spannen um|spann um|umzuspannen|umspannend|umspannende|umspannenden|umspannender|umspannendes|umspannendem|umgespannt|umgespannte|umgespannten|umgespannter|umgespanntes|umgespanntem	
+flattern	-	工程力学	颤振，抖动	flattere|flattre|flatterst|flattert|flatterte|flattertest|flatterten|flattertet|flatter|flatternd|flatternde|flatternden|flatternder|flatterndes|flatterndem|geflattert|geflatterte|geflatterten|geflatterter|geflattertes|geflattertem	
+taumeln	-	工程力学	摇晃，（转动体）摆动	taumele|taumle|taumelst|taumelt|taumelte|taumeltest|taumelten|taumeltet|taumel|taumelnd|taumelnde|taumelnden|taumelnder|taumelndes|taumelndem|getaumelt|getaumelte|getaumelten|getaumelter|getaumeltes|getaumeltem	
+gleiten	-	工程力学	滑动	gleite|gleitest|gleitet|glitt|glittst|glitten|glittet|glitte|glittest|gleit|gleitend|gleitende|gleitenden|gleitender|gleitendes|gleitendem|geglitten|geglittene|geglittenen|geglittener|geglittenes|geglittenem	
+rutschen	-	工程力学	打滑，滑动	rutsche|rutschst|rutscht|rutschest|rutschet|rutschte|rutschtest|rutschten|rutschtet|rutsch|rutschend|rutschende|rutschenden|rutschender|rutschendes|rutschendem|gerutscht|gerutschte|gerutschten|gerutschter|gerutschtes|gerutschtem	
+reiben	-	工程力学	摩擦	reibe|reibst|reibt|reibest|reibet|rieb|riebst|rieben|riebt|riebe|riebest|riebet|reib|reibend|reibende|reibenden|reibender|reibendes|reibendem|gerieben|geriebene|geriebenen|geriebener|geriebenes|geriebenem	
+stürzen	-	工程力学	坠落，倾倒	stürze|stürzt|stürzest|stürzet|stürzte|stürztest|stürzten|stürztet|stürz|stürzend|stürzende|stürzenden|stürzender|stürzendes|stürzendem|gestürzt|gestürzte|gestürzten|gestürzter|gestürztes|gestürztem	
+schweben	-	物理	悬浮	schwebe|schwebst|schwebt|schwebest|schwebet|schwebte|schwebtest|schwebten|schwebtet|schweb|schwebend|schwebende|schwebenden|schwebender|schwebendes|schwebendem|geschwebt|geschwebte|geschwebten|geschwebter|geschwebtes|geschwebtem	
+schwimmen	-	物理	漂浮；游泳	schwimme|schwimmst|schwimmt|schwimmest|schwimmet|schwamm|schwammst|schwammen|schwammt|schwömme|schwömmest|schwömmen|schwömmet|schwimm|schwimmend|schwimmende|schwimmenden|schwimmender|schwimmendes|schwimmendem|geschwommen|geschwommene|geschwommenen|geschwommener|geschwommenes|geschwommenem|schwämme|schwämmest|schwämmen|schwämmet	
+tauchen	-	物理	浸入；潜水	tauche|tauchst|taucht|tauchest|tauchet|tauchte|tauchtest|tauchten|tauchtet|tauch|tauchend|tauchende|tauchenden|tauchender|tauchendes|tauchendem|getaucht|getauchte|getauchten|getauchter|getauchtes|getauchtem	
+wirbeln	-	物理	旋转，形成涡流	wirbele|wirble|wirbelst|wirbelt|wirbelte|wirbeltest|wirbelten|wirbeltet|wirbel|wirbelnd|wirbelnde|wirbelnden|wirbelnder|wirbelndes|wirbelndem|gewirbelt|gewirbelte|gewirbelten|gewirbelter|gewirbeltes|gewirbeltem	
+rühren	-	物理	搅拌	rühre|rührst|rührt|rührest|rühret|rührte|rührtest|rührten|rührtet|rühr|rührend|rührende|rührenden|rührender|rührendes|rührendem|gerührt|gerührte|gerührten|gerührter|gerührtes|gerührtem	
+sprühen	-	物理	喷，喷涂；（火花）飞溅	sprühe|sprühst|sprüht|sprühest|sprühet|sprühte|sprühtest|sprühten|sprühtet|sprüh|sprühend|sprühende|sprühenden|sprühender|sprühendes|sprühendem|gesprüht|gesprühte|gesprühten|gesprühter|gesprühtes|gesprühtem	
+tropfen	-	物理	滴落	tropfe|tropfst|tropft|tropfest|tropfet|tropfte|tropftest|tropften|tropftet|tropf|tropfend|tropfende|tropfenden|tropfender|tropfendes|tropfendem|getropft|getropfte|getropften|getropfter|getropftes|getropftem	
+verdunsten	-	物理	（低于沸点）蒸发	verdunste|verdunstest|verdunstet|verdunstete|verdunstetest|verdunsteten|verdunstetet|verdunstend|verdunstende|verdunstenden|verdunstender|verdunstendes|verdunstendem|verdunsteter|verdunstetes|verdunstetem	
+sieden	-	物理	沸腾	siede|siedest|siedet|siedete|siedetest|siedeten|siedetet|siedend|siedende|siedenden|siedender|siedendes|siedendem|gesiedet|gesiedete|gesiedeten|gesiedeter|gesiedetes|gesiedetem|sott|sottest|sotten|sottet|sötte|söttest|sötten|söttet|gesotten|gesottene|gesottenen|gesottener|gesottenes|gesottenem	
+kochen	-	物理	煮沸，沸腾	koche|kochst|kocht|kochest|kochet|kochte|kochtest|kochten|kochtet|koch|kochend|kochende|kochenden|kochender|kochendes|kochendem|gekocht|gekochte|gekochten|gekochter|gekochtes|gekochtem	
+gefrieren	-	物理	结冰，凝固	gefriere|gefrierst|gefriert|gefrierest|gefrieret|gefror|gefrorst|gefroren|gefrort|gefröre|gefrörest|gefrören|gefröret|gefrierend|gefrierende|gefrierenden|gefrierender|gefrierendes|gefrierendem|gefrorene|gefrorenen|gefrorener|gefrorenes|gefrorenem	
+erstarren	-	物理	凝固，变硬	erstarre|erstarrst|erstarrt|erstarrest|erstarret|erstarrte|erstarrtest|erstarrten|erstarrtet|erstarr|erstarrend|erstarrende|erstarrenden|erstarrender|erstarrendes|erstarrendem|erstarrter|erstarrtes|erstarrtem	
+auftauen	-	物理	解冻，融化	auftaue|auftaust|auftaut|auftauest|auftauet|auftaute|auftautest|auftauten|auftautet|taue auf|taust auf|taut auf|tauest auf|tauet auf|taute auf|tautest auf|tauten auf|tautet auf|tauen auf|tau auf|aufzutauen|auftauend|auftauende|auftauenden|auftauender|auftauendes|auftauendem|aufgetaut|aufgetaute|aufgetauten|aufgetauter|aufgetautes|aufgetautem	
+sublimieren	-	物理	升华	sublimiere|sublimierst|sublimiert|sublimierest|sublimieret|sublimierte|sublimiertest|sublimierten|sublimiertet|sublimierend|sublimierende|sublimierenden|sublimierender|sublimierendes|sublimierendem|sublimierter|sublimiertes|sublimiertem	
+beulen	-	工程力学	（薄板）屈曲，鼓起	beule|beulst|beult|beulest|beulet|beulte|beultest|beulten|beultet|beul|beulend|beulende|beulenden|beulender|beulendes|beulendem|gebeult|gebeulte|gebeulten|gebeulter|gebeultes|gebeultem	
+tordieren	-	工程力学	扭转	tordiere|tordierst|tordiert|tordierest|tordieret|tordierte|tordiertest|tordierten|tordiertet|tordierend|tordierende|tordierenden|tordierender|tordierendes|tordierendem|tordierter|tordiertes|tordiertem	
+splittern	-	材料科学	碎裂	splittere|splittre|splitterst|splittert|splitterte|splittertest|splitterten|splittertet|splitter|splitternd|splitternde|splitternden|splitternder|splitterndes|splitterndem|gesplittert|gesplitterte|gesplitterten|gesplitterter|gesplittertes|gesplittertem	
+scheren	-	工程力学	剪切	schere|scherst|schert|scherest|scheret|schor|schorst|schoren|schort|schöre|schörest|schören|schöret|scher|scherend|scherende|scherenden|scherender|scherendes|scherendem|geschoren|geschorene|geschorenen|geschorener|geschorenes|geschorenem	
+zerreißen	-	材料科学	撕裂，拉断	zerreiße|zerreißt|zerreißest|zerreißet|zerriss|zerrisst|zerrissen|zerrisse|zerrissest|zerrisset|zerreiß|zerreißend|zerreißende|zerreißenden|zerreißender|zerreißendes|zerreißendem|zerrissene|zerrissenen|zerrissener|zerrissenes|zerrissenem	
+ungeachtet	-	学术德语	不管，尽管（+ 第二格）		
+zugunsten	-	学术德语	有利于，为了……的好处（+ 第二格）		
+währenddessen	-	学术德语	在此期间，与此同时		
+seither	-	学术德语	从那以后		
+bislang	-	学术德语	到目前为止		
+niemals	-	学术德语	从不，决不		
+keinesfalls	-	学术德语	决不，无论如何都不		
+keineswegs	-	学术德语	绝不，一点也不		
+vorwiegend	-	学术德语	主要地，大多	vorwiegende|vorwiegenden|vorwiegender|vorwiegendes|vorwiegendem	
+größtenteils	-	学术德语	大部分，多半		
+innen	-	学术德语	在里面，内侧		
+außen	-	学术德语	在外面，外侧		
+links	-	学术德语	左边，在左侧		
+rechts	-	学术德语	右边，在右侧		
+oben	-	学术德语	上面，上方；（文中）前面		
+unten	-	学术德语	下面，下方；（文中）后面		
+vorne	-	学术德语	前面，在前端	vorn	
+hinten	-	学术德语	后面，在末端		
+quer	-	学术德语	横向地；quer zu：与……垂直		
+längs	-	学术德语	纵向地，沿着		
+werden	-	学术德语	成为，变成；（+ 不定式）将要；（+ 第二分词）被	werde|wirst|wird|werdet|werdest|wurde|wurdest|wurden|wurdet|würde|würdest|würden|würdet|geworden|gewordene|gewordenen|gewordener|gewordenes|gewordenem|worden|werdend|werdende|werdenden|werdender|werdendes|werdendem	
+bedürfen	-	学术德语	需要（+ 第二格）	bedarf|bedarfst|bedürft|bedürfe|bedürfest|bedürfet|bedurfte|bedurftest|bedurften|bedurftet|bedürfte|bedürftest|bedürften|bedürftet|bedurft|bedürfend	
+spritzgießen	-	材料科学	注塑成型	spritzgegossen|spritzgegossene|spritzgegossenen|spritzgegossener|spritzgegossenes|spritzgegossenem|spritzzugießen	
+neustarten	-	计算机技术	重新启动	neugestartet|neuzustarten|neustarte|neustartet|neustartest|neustartete|neustartetest|neustartend|neustarteten|startet neu|startest neu|starte neu|starten neu|startete neu|starteten neu	
