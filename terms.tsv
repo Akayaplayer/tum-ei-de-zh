@@ -15327,7 +15327,7 @@ ja	-	学术德语	是；（语气词）毕竟
 nein	-	学术德语	不，不是		
 bitte	-	学术德语	请		
 isomorph	-	数学	同构的（zu）	isomorphe|isomorphen|isomorpher|isomorphes|isomorphem	
-fähig	-	学术德语	有能力的（zu 能够……）	fähige|fähigen|fähiger|fähiges|fähigem|fähigere|fähigeren|fähigerer|fähigeres|fähigerem|fähigste|fähigsten|fähigster|fähigstes|fähigstem	
+fähig	-	学术德语	能够……的（zu），有能力的	fähige|fähigen|fähiger|fähiges|fähigem|fähigere|fähigeren|fähigerer|fähigeres|fähigerem|fähigste|fähigsten|fähigster|fähigstes|fähigstem	
 bereit	-	学术德语	准备好的；愿意的	bereite|bereiten|bereiter|bereites|bereitem	
 angewiesen	-	学术德语	依赖于，离不开（auf）	angewiesene|angewiesenen|angewiesener|angewiesenes|angewiesenem	
 maßgebend	-	学术德语	起决定作用的	maßgebende|maßgebenden|maßgebender|maßgebendes|maßgebendem	
@@ -15448,7 +15448,7 @@ Abschneidefehler	Abschneidefehler	数值数学	截断误差	Abschneidefehlers|Ab
 Rundungsfehleranalyse	Rundungsfehleranalysen	数值数学	舍入误差分析		die
 Maschinenzahl	Maschinenzahlen	数值数学	机器数，计算机可精确表示的数		die
 Stellenauslöschung	Stellenauslöschungen	数值数学	有效位相消，两个相近数相减时丢失有效数字		die
-Konditionierung	Konditionierungen	数值数学	条件，问题对输入误差的敏感程度		die
+Konditionierung	Konditionierungen	数值数学	问题的条件性，即结果对输入误差的敏感程度		die
 Vorkonditionierung	Vorkonditionierungen	数值数学	预处理		die
 Residuenvektor	Residuenvektoren	数值数学	残差向量	Residuenvektors	der
 Interpolationsfehler	Interpolationsfehler	数值数学	插值误差	Interpolationsfehlers|Interpolationsfehlern	der
