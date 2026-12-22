@@ -12745,9 +12745,9 @@ positive Sättigung	positive Sättigungen	电路理论	正饱和	positiven Sätt
 negative Sättigung	negative Sättigungen	电路理论	负饱和	negativen Sättigung|negativen Sättigungen|negativer Sättigung|negativer Sättigungen	die
 unabhängige Stromquelle	unabhängige Stromquellen	电路理论	独立电流源	unabhängigen Stromquelle|unabhängigen Stromquellen|unabhängiger Stromquelle|unabhängiger Stromquellen	die
 unabhängige Spannungsquelle	unabhängige Spannungsquellen	电路理论	独立电压源	unabhängigen Spannungsquelle|unabhängigen Spannungsquellen|unabhängiger Spannungsquelle|unabhängiger Spannungsquellen	die
-zusammenhängender Graph	zusammenhängende Graphen	电路理论	连通图	zusammenhängende Graph|zusammenhängendem Graph|zusammenhängenden Graph|zusammenhängenden Graphen|zusammenhängenden Graphes|zusammenhängenden Graphs|zusammenhängender Graphen	der
-gerichteter Graph	gerichtete Graphen	电路理论	有向图	gerichtete Graph|gerichtetem Graph|gerichteten Graph|gerichteten Graphen|gerichteten Graphes|gerichteten Graphs|gerichteter Graphen	der
-planarer Graph	planare Graphen	电路理论	平面图，可画成边互不相交	planare Graph|planarem Graph|planaren Graph|planaren Graphen|planaren Graphes|planaren Graphs|planarer Graphen	der
+zusammenhängender Graph	zusammenhängende Graphen	电路理论	连通图	zusammenhängende Graph|zusammenhängendem Graph|zusammenhängenden Graph|zusammenhängenden Graphen|zusammenhängender Graphen	der
+gerichteter Graph	gerichtete Graphen	电路理论	有向图	gerichtete Graph|gerichtetem Graph|gerichteten Graph|gerichteten Graphen|gerichteter Graphen	der
+planarer Graph	planare Graphen	电路理论	平面图，可画成边互不相交	planare Graph|planarem Graph|planaren Graph|planaren Graphen|planarer Graphen	der
 geschlossener Umlauf	geschlossene Umläufe	电路理论	闭合回路	geschlossene Umlauf|geschlossenem Umlauf|geschlossenen Umlauf|geschlossenen Umlaufes|geschlossenen Umlaufs|geschlossenen Umläufe|geschlossenen Umläufen|geschlossener Umläufe	der
 linearer Quellenzweipol	lineare Quellenzweipole	电路理论	线性含源二端网络	lineare Quellenzweipol|linearem Quellenzweipol|linearen Quellenzweipol|linearen Quellenzweipole|linearen Quellenzweipolen|linearen Quellenzweipoles|linearen Quellenzweipols|linearer Quellenzweipole	der
 sinusförmige Erregung	sinusförmige Erregungen	电路理论	正弦激励	sinusförmigen Erregung|sinusförmigen Erregungen|sinusförmiger Erregung|sinusförmiger Erregungen	die
@@ -12785,7 +12785,7 @@ exponentielles Wachstum	-	数学	指数增长	exponentielle Wachstum|exponentiel
 eindeutige Lösung	eindeutige Lösungen	线性代数	唯一解	eindeutigen Lösung|eindeutigen Lösungen|eindeutiger Lösung|eindeutiger Lösungen	die
 triviale Lösung	triviale Lösungen	线性代数	平凡解，零解	trivialen Lösung|trivialen Lösungen|trivialer Lösung|trivialer Lösungen	die
 voller Rang	-	线性代数	满秩	volle Rang|vollem Rang|vollen Rang|vollen Ranges|vollen Rangs	der
-lineares Erzeugnis	lineare Erzeugnisse	线性代数	线性生成空间，张成的子空间	lineare Erzeugnis|linearem Erzeugnis|linearen Erzeugnis|linearen Erzeugnisse|linearen Erzeugnissen|linearer Erzeugnisse	das
+lineares Erzeugnis	lineare Erzeugnisse	线性代数	线性生成空间，张成的子空间	lineare Erzeugnis|linearem Erzeugnis|linearen Erzeugnis|linearen Erzeugnisse|linearen Erzeugnissen|linearer Erzeugnisse|linearen Erzeugnisses	das
 elementare Zeilenoperation	elementare Zeilenoperationen	线性代数	初等行变换	elementaren Zeilenoperation|elementaren Zeilenoperationen|elementarer Zeilenoperation|elementarer Zeilenoperationen	die
 strenge Zeilenstufenform	strenge Zeilenstufenformen	线性代数	简化行阶梯形	strengen Zeilenstufenform|strengen Zeilenstufenformen|strenger Zeilenstufenform|strenger Zeilenstufenformen	die
 skalare Multiplikation	skalare Multiplikationen	线性代数	数乘	skalaren Multiplikation|skalaren Multiplikationen|skalarer Multiplikation|skalarer Multiplikationen	die
