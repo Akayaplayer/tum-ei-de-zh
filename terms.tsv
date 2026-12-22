@@ -2041,7 +2041,7 @@ Hauptachsentransformation	Hauptachsentransformationen	线性代数	主轴变换	
 Hauptachse	Hauptachsen	线性代数	主轴		die
 Vielfachheit	Vielfachheiten	线性代数	重数，如代数重数与几何重数		die
 Gauß-Elimination	Gauß-Eliminationen	线性代数	高斯消元		die
-Gauß-Verfahren	Gauß-Verfahren	线性代数	高斯消元法	Gauß-Verfahrens	das
+Gauß-Verfahren	Gauß-Verfahren	线性代数	高斯消元法	Gauß-Verfahrens|Gaußverfahren|Gaußverfahrens	das
 Eliminationsverfahren	Eliminationsverfahren	线性代数	消元法	Eliminationsverfahrens	das
 Zeilenoperation	Zeilenoperationen	线性代数	行运算		die
 Spaltenoperation	Spaltenoperationen	线性代数	列运算		die
@@ -12649,7 +12649,7 @@ Spaltenbild	Spaltenbilder	线性代数	列视图，把方程组看作列向量�
 Hauptdiagonalblock	Hauptdiagonalblöcke	线性代数	主对角块	Hauptdiagonalblocks|Hauptdiagonalblockes|Hauptdiagonal-Block|Hauptdiagonal-Blöcke|Hauptdiagonal-Blöcken	der
 Dreieckszerlegung	Dreieckszerlegungen	线性代数	三角分解		die
 PageRank	-	线性代数	网页排名算法，由链接矩阵的特征向量给出权重	PageRanks	der
-Markov-Prozess	Markov-Prozesse	概率论	马尔可夫过程，将来只取决于当前状态	Markov-Prozesses	der
+Markov-Prozess	Markov-Prozesse	概率论	马尔可夫过程，将来只取决于当前状态	Markov-Prozesses|Markoff-Prozess|Markoff-Prozesse|Markoff-Prozesses|Markoff-Prozessen	der
 Ausprägung	Ausprägungen	概率论	（变量的）具体取值；表现形式		die
 Metallelektrode	Metallelektroden	半导体物理	金属电极	Metall-Elektrode|Metall-Elektroden	die
 Isolationsmaterial	Isolationsmaterialien	半导体物理	绝缘材料	Isolationsmaterials	das
@@ -16426,3 +16426,403 @@ Studierende	Studierenden	学术德语	（男女）大学生	Studierender	der|die
 Montage	Montagen	课程与技术	安装，装配		die
 wechselseitiger Ausschluss	wechselseitige Ausschlüsse	计算机技术	互斥，同一时刻只允许一个线程进入临界区	wechselseitige Ausschluss|wechselseitigem Ausschluss|wechselseitigen Ausschluss|wechselseitigen Ausschlusses|wechselseitigen Ausschlüsse|wechselseitigen Ausschlüssen|wechselseitiger Ausschlüsse	der
 heißer Ladungsträger	heiße Ladungsträger	半导体物理	热载流子	heißem Ladungsträger|heißen Ladungsträger|heißen Ladungsträgern|heißen Ladungsträgers	der
+früh	-	课程基础词汇	早的；früher：以前，更早的	frühe|frühen|früher|frühes|frühem|frühere|früheren|früherer|früheres|früherem|frühste|frühsten|frühster|frühstes|frühstem|früheste|frühesten|frühester|frühestes|frühestem	
+spät	-	课程基础词汇	晚的；später：以后，更晚的	späte|späten|später|spätes|spätem|spätere|späteren|späterer|späteres|späterem|späteste|spätesten|spätester|spätestes|spätestem	
+jung	-	课程基础词汇	年轻的	junge|jungen|junger|junges|jungem|jünger|jüngere|jüngeren|jüngerer|jüngeres|jüngerem|jüngste|jüngsten|jüngster|jüngstes|jüngstem	
+modern	-	学术德语	现代的	moderne|modernen|moderner|modernes|modernem|modernere|moderneren|modernerer|moderneres|modernerem|modernste|modernsten|modernster|modernstes|modernstem	
+sauber	-	学术德语	干净的；（作图、书写）整洁的	saubere|sauberen|sauberer|sauberes|sauberem|sauberere|saubereren|saubererer|saubereres|saubererem|sauberste|saubersten|sauberster|sauberstes|sauberstem	
+schmutzig	-	课程基础词汇	脏的	schmutzige|schmutzigen|schmutziger|schmutziges|schmutzigem|schmutzigere|schmutzigeren|schmutzigerer|schmutzigeres|schmutzigerem|schmutzigste|schmutzigsten|schmutzigster|schmutzigstes|schmutzigstem	
+besetzt	-	量子力学	被占据的（能级、位置）；占线的	besetzte|besetzten|besetzter|besetztes|besetztem	
+krumm	-	数学	弯曲的；（数值）不整的	krumme|krummen|krummer|krummes|krummem|krummere|krummeren|krummerer|krummeres|krummerem|krummste|krummsten|krummster|krummstes|krummstem|krümmer|krümmere|krümmeren|krümmerer|krümmeres|krümmerem|krümmste|krümmsten|krümmster|krümmstes|krümmstem	
+schief	-	数学	斜的（schiefe Ebene：斜面）；偏斜的	schiefe|schiefen|schiefer|schiefes|schiefem|schiefere|schieferen|schieferer|schieferes|schieferem|schiefste|schiefsten|schiefster|schiefstes|schiefstem	
+scharf	-	数学	锐利的；清晰的；严格的	scharfe|scharfen|scharfer|scharfes|scharfem|schärfer|schärfere|schärferen|schärferer|schärferes|schärferem|schärfste|schärfsten|schärfster|schärfstes|schärfstem	
+rau	-	材料科学	粗糙的	raue|rauen|rauer|raues|rauem|rauere|raueren|rauerer|raueres|rauerem|raueste|rauesten|rauester|rauestes|rauestem	
+uneben	-	数学	不平的	unebene|unebenen|unebener|unebenes|unebenem	
+rot	-	课程基础词汇	红色的	rote|roten|roter|rotes|rotem|röter|rötere|röteren|röterer|röteres|röterem|röteste|rötesten|rötester|rötestes|rötestem	
+blau	-	课程基础词汇	蓝色的	blaue|blauen|blauer|blaues|blauem	
+grün	-	课程基础词汇	绿色的	grüne|grünen|grüner|grünes|grünem	
+gelb	-	课程基础词汇	黄色的	gelbe|gelben|gelber|gelbes|gelbem	
+schwarz	-	课程基础词汇	黑色的	schwarze|schwarzen|schwarzer|schwarzes|schwarzem|schwärzer|schwärzere|schwärzeren|schwärzerer|schwärzeres|schwärzerem|schwärzeste|schwärzesten|schwärzester|schwärzestes|schwärzestem	
+weiß	-	课程基础词汇	白色的	weiße|weißen|weißer|weißes|weißem	
+grau	-	课程基础词汇	灰色的	graue|grauen|grauer|graues|grauem	
+braun	-	课程基础词汇	棕色的	braune|braunen|brauner|braunes|braunem	
+violett	-	课程基础词汇	紫色的	violette|violetten|violetter|violettes|violettem	
+bunt	-	课程基础词汇	彩色的	bunte|bunten|bunter|buntes|buntem	
+klar	-	学术德语	清楚的；清澈的	klare|klaren|klarer|klares|klarem|klarere|klareren|klarerer|klareres|klarerem|klarste|klarsten|klarster|klarstes|klarstem	
+unklar	-	学术德语	不清楚的	unklare|unklaren|unklarer|unklares|unklarem	
+undeutlich	-	学术德语	不清楚的，模糊的	undeutliche|undeutlichen|undeutlicher|undeutliches|undeutlichem	
+unnötig	-	学术德语	不必要的	unnötige|unnötigen|unnötiger|unnötiges|unnötigem	
+unwichtig	-	学术德语	不重要的	unwichtige|unwichtigen|unwichtiger|unwichtiges|unwichtigem	
+nutzlos	-	学术德语	无用的	nutzlose|nutzlosen|nutzloser|nutzloses|nutzlosem	
+unüblich	-	学术德语	不常见的	unübliche|unüblichen|unüblicher|unübliches|unüblichem	
+gewöhnlich	-	数学	普通的，寻常的；常（微分方程）；通常	gewöhnliche|gewöhnlichen|gewöhnlicher|gewöhnliches|gewöhnlichem	
+ungewöhnlich	-	学术德语	不寻常的	ungewöhnliche|ungewöhnlichen|ungewöhnlicher|ungewöhnliches|ungewöhnlichem	
+anormal	-	学术德语	反常的，异常的	anormale|anormalen|anormaler|anormales|anormalem	
+künstlich	-	学术德语	人工的，人造的	künstliche|künstlichen|künstlicher|künstliches|künstlichem	
+tot	-	课程基础词汇	死的；不工作的	tote|toten|toter|totes|totem	
+gesund	-	医学技术	健康的	gesunde|gesunden|gesunder|gesundes|gesundem|gesünder|gesündere|gesünderen|gesünderer|gesünderes|gesünderem|gesündeste|gesündesten|gesündester|gesündestes|gesündestem	
+krank	-	医学技术	生病的	kranke|kranken|kranker|krankes|krankem|kränker|kränkere|kränkeren|kränkerer|kränkeres|kränkerem|kränkste|kränksten|kränkster|kränkstes|kränkstem	
+glücklich	-	课程基础词汇	幸福的；幸运的	glückliche|glücklichen|glücklicher|glückliches|glücklichem|glücklichere|glücklicheren|glücklicherer|glücklicheres|glücklicherem|glücklichste|glücklichsten|glücklichster|glücklichstes|glücklichstem	
+zufrieden	-	课程基础词汇	满意的	zufriedene|zufriedenen|zufriedener|zufriedenes|zufriedenem	
+unsicher	-	学术德语	不安全的；不确定的	unsichere|unsicheren|unsicherer|unsicheres|unsicherem	
+gefährlich	-	电能技术	危险的	gefährliche|gefährlichen|gefährlicher|gefährliches|gefährlichem|gefährlichere|gefährlicheren|gefährlicherer|gefährlicheres|gefährlicherem|gefährlichste|gefährlichsten|gefährlichster|gefährlichstes|gefährlichstem	
+ungefährlich	-	电能技术	不危险的	ungefährliche|ungefährlichen|ungefährlicher|ungefährliches|ungefährlichem	
+giftig	-	材料科学	有毒的	giftige|giftigen|giftiger|giftiges|giftigem|giftigere|giftigeren|giftigerer|giftigeres|giftigerem|giftigste|giftigsten|giftigster|giftigstes|giftigstem	
+explosiv	-	材料科学	易爆的；爆炸性的	explosive|explosiven|explosiver|explosives|explosivem	
+billig	-	课程基础词汇	便宜的	billige|billigen|billiger|billiges|billigem|billigere|billigeren|billigerer|billigeres|billigerem|billigste|billigsten|billigster|billigstes|billigstem	
+kostenlos	-	课程基础词汇	免费的	kostenlose|kostenlosen|kostenloser|kostenloses|kostenlosem	
+wertvoll	-	学术德语	有价值的，宝贵的	wertvolle|wertvollen|wertvoller|wertvolles|wertvollem|wertvollere|wertvolleren|wertvollerer|wertvolleres|wertvollerem|wertvollste|wertvollsten|wertvollster|wertvollstes|wertvollstem	
+arm	-	课程基础词汇	贫乏的，贫穷的	arme|armen|armer|armes|armem|ärmer|ärmere|ärmeren|ärmerer|ärmeres|ärmerem|ärmste|ärmsten|ärmster|ärmstes|ärmstem	
+fremd	-	学术德语	陌生的；外来的，他人的	fremde|fremden|fremder|fremdes|fremdem	
+privat	-	学术德语	私人的，私有的	private|privaten|privater|privates|privatem	
+öffentlich	-	学术德语	公共的，公开的	öffentliche|öffentlichen|öffentlicher|öffentliches|öffentlichem	
+international	-	学术德语	国际的	internationale|internationalen|internationaler|internationales|internationalem	
+national	-	学术德语	国家的	nationale|nationalen|nationaler|nationales|nationalem	
+deutsch	-	课程基础词汇	德国的，德语的	deutsche|deutschen|deutscher|deutsches|deutschem	
+englisch	-	课程基础词汇	英国的，英语的	englische|englischen|englischer|englisches|englischem	
+chinesisch	-	课程基础词汇	中国的，中文的	chinesische|chinesischen|chinesischer|chinesisches|chinesischem	
+französisch	-	课程基础词汇	法国的，法语的	französische|französischen|französischer|französisches|französischem	
+chemisch	-	材料科学	化学的	chemische|chemischen|chemischer|chemisches|chemischem	
+biologisch	-	医学技术	生物的	biologische|biologischen|biologischer|biologisches|biologischem	
+wissenschaftlich	-	学术德语	科学的，学术的	wissenschaftliche|wissenschaftlichen|wissenschaftlicher|wissenschaftliches|wissenschaftlichem	
+heutig	-	学术德语	今天的，现今的	heutige|heutigen|heutiger|heutiges|heutigem	
+damalig	-	学术德语	当时的	damalige|damaligen|damaliger|damaliges|damaligem	
+derzeitig	-	学术德语	目前的	derzeitige|derzeitigen|derzeitiger|derzeitiges|derzeitigem	
+täglich	-	学术德语	每天的	tägliche|täglichen|täglicher|tägliches|täglichem	
+wöchentlich	-	学术德语	每周的	wöchentliche|wöchentlichen|wöchentlicher|wöchentliches|wöchentlichem	
+monatlich	-	学术德语	每月的	monatliche|monatlichen|monatlicher|monatliches|monatlichem	
+jährlich	-	学术德语	每年的	jährliche|jährlichen|jährlicher|jährliches|jährlichem	
+stündlich	-	学术德语	每小时的	stündliche|stündlichen|stündlicher|stündliches|stündlichem	
+kühl	-	物理	凉的	kühle|kühlen|kühler|kühles|kühlem|kühlere|kühleren|kühlerer|kühleres|kühlerem|kühlste|kühlsten|kühlster|kühlstes|kühlstem	
+getrennt	-	学术德语	分开的，分离的	getrennte|getrennten|getrennter|getrenntes|getrenntem	
+bestimmt	-	分析	确定的；定（积分）；某个；肯定	bestimmte|bestimmten|bestimmter|bestimmtes|bestimmtem	
+reich	-	学术德语	丰富的（an）；富有的	reiche|reichen|reicher|reiches|reichem|reichere|reicheren|reicherer|reicheres|reicherem|reichste|reichsten|reichster|reichstes|reichstem	
+Ganzes	-	学术德语	整体；im Ganzen：总体上	Ganzen|Ganze|Ganzem	das
+Inneres	-	物理	内部；im Inneren：在……内部	Inneren|Innern|Innere|Innerem	das
+Äußeres	-	学术德语	外部，外表	Äußeren|Äußere|Äußerem	das
+Folgendes	-	学术德语	以下内容；im Folgenden：下文中	Folgenden|Folgende|Folgendem	das
+Obiges	-	学术德语	上述内容	Obigen|Obige|Obigem	das
+Weiteres	-	学术德语	更多内容；des Weiteren：此外；bis auf Weiteres：暂时	Weiteren|Weitere|Weiterem	das
+Wesentliches	-	学术德语	要点；im Wesentlichen：基本上	Wesentlichen|Wesentliche|Wesentlichem	das
+Gegebenes	-	学术德语	已知条件	Gegebenen|Gegebene|Gegebenem	das
+Gesuchtes	-	学术德语	待求量	Gesuchten|Gesuchte|Gesuchtem	das
+Senkrechte	Senkrechten	数学	垂线	Senkrechter	die
+Waagerechte	Waagerechten	数学	水平线	Waagerechter|Waagrechte|Waagrechten	die
+Horizontale	Horizontalen	数学	水平线	Horizontaler	die
+Vertikale	Vertikalen	数学	竖直线	Vertikaler	die
+Mittelsenkrechte	Mittelsenkrechten	数学	垂直平分线	Mittelsenkrechter	die
+Resultierende	Resultierenden	工程力学	合力	Resultierender	die
+Erwachsene	Erwachsenen	课程基础词汇	成年人	Erwachsener	der|die
+Angestellte	Angestellten	课程基础词汇	职员	Angestellter	der|die
+Vorsitzende	Vorsitzenden	学术德语	主席	Vorsitzender	der|die
+Deutsch	-	课程基础词汇	德语	Deutschs|Deutsche|Deutschen	das
+Englisch	-	课程基础词汇	英语	Englischs|Englische|Englischen	das
+Chinesisch	-	课程基础词汇	中文	Chinesischs|Chinesische|Chinesischen	das
+Deutschland	-	课程基础词汇	德国	Deutschlands	das
+Österreich	-	课程基础词汇	奥地利	Österreichs	das
+Schweiz	-	课程基础词汇	瑞士		die
+China	-	课程基础词汇	中国	Chinas	das
+Europa	-	课程基础词汇	欧洲	Europas	das
+Bayern	-	课程基础词汇	巴伐利亚州	Bayerns	das
+München	-	课程基础词汇	慕尼黑	Münchens	das
+Zehner	Zehner	数学	十位，十位数	Zehners|Zehnern	der
+Einer	Einer	数学	个位，个位数	Einers|Einern	der
+Hunderter	Hunderter	数学	百位，百位数	Hunderters|Hundertern	der
+Zehntel	Zehntel	数学	十分之一	Zehntels|Zehnteln	das
+Hundertstel	Hundertstel	数学	百分之一	Hundertstels|Hundertsteln	das
+Tausendstel	Tausendstel	数学	千分之一	Tausendstels|Tausendsteln	das
+Achtel	Achtel	数学	八分之一	Achtels|Achteln	das
+Fünftel	Fünftel	数学	五分之一	Fünftels|Fünfteln	das
+Sechstel	Sechstel	数学	六分之一	Sechstels|Sechsteln	das
+Promille	Promille	数学	千分之（‰）	Promilles	das
+Dutzend	Dutzende	数学	一打，十二个；几十	Dutzends|Dutzenden	das
+Hundert	Hunderte	数学	百，一百	Hunderts|Hunderten	das
+Tausend	Tausende	数学	千，一千	Tausends|Tausenden	das
+Million	Millionen	数学	百万		die
+Bonus	Boni	学术德语	加分，奖励	Bonusses|Bonusse|Bonussen	der
+Pseudonym	Pseudonyme	学术德语	化名，代号	Pseudonyms|Pseudonymen	das
+Konjunktiv	Konjunktive	学术德语	虚拟式（语法）	Konjunktivs|Konjunktiven	der
+Verb	Verben	学术德语	动词	Verbes|Verbs	das
+Substantiv	Substantive	学术德语	名词	Substantivs|Substantives|Substantiven	das
+Adjektiv	Adjektive	学术德语	形容词	Adjektivs|Adjektiven	das
+Pronomen	Pronomen	学术德语	代词	Pronomina|Pronomens	das
+Präposition	Präpositionen	学术德语	介词		die
+Satzzeichen	Satzzeichen	学术德语	标点符号	Satzzeichens	das
+Schrägstrich	Schrägstriche	学术德语	斜线（/）	Schrägstriches|Schrägstrichs|Schrägstrichen	der
+Silbe	Silben	学术德语	音节		die
+Überschrift	Überschriften	学术德语	标题		die
+Forum	Foren	学术德语	论坛	Fora|Forums	das
+Tasche	Taschen	课程基础词汇	包，口袋		die
+Zutat	Zutaten	课程基础词汇	配料		die
+Rezept	Rezepte	课程基础词汇	食谱；处方	Rezeptes|Rezepts|Rezepten	das
+Zucker	Zucker	课程基础词汇	糖	Zuckers|Zuckern	der
+Milch	-	课程基础词汇	牛奶		die
+Handy	Handys	通信	手机		das
+Tablet	Tablets	计算机技术	平板电脑		das
+Controller	Controller	计算机技术	控制器	Controllers|Controllern	der
+Desktop	Desktops	计算机技术	桌面；台式机		der
+Edition	Editionen	学术德语	版本，版次		die
+Wesen	Wesen	学术德语	本质；生物	Wesens	das
+Bewusstsein	Bewusstseine	学术德语	意识	Bewusstseins|Bewusstseinen	das
+Morgen	Morgen	课程基础词汇	早晨	Morgens	der
+Nacht	Nächte	课程基础词汇	夜	Nächten	die
+Mittag	Mittage	课程基础词汇	中午	Mittags|Mittages|Mittagen	der
+Geld	Gelder	课程基础词汇	钱	Gelds|Geldes|Geldern	das
+Geldautomat	Geldautomaten	数字技术	自动取款机		der
+Getränkeautomat	Getränkeautomaten	数字技术	饮料自动售货机		der
+Bahnhof	Bahnhöfe	课程基础词汇	火车站	Bahnhofes|Bahnhofs|Bahnhöfen	der
+Fahrkarte	Fahrkarten	课程基础词汇	车票		die
+Tür	Türen	课程基础词汇	门		die
+Tisch	Tische	课程基础词汇	桌子	Tischs|Tisches|Tischen	der
+Bett	Betten	课程基础词汇	床	Betts|Bettes	das
+Familie	Familien	课程基础词汇	家庭；族（如曲线族）		die
+Freund	Freunde	课程基础词汇	朋友	Freunds|Freundes|Freunden	der
+Frau	Frauen	课程基础词汇	女士，女人		die
+Mann	Männer	课程基础词汇	男人	Mannes|Manns|Männern	der
+Alter	Alter	课程基础词汇	年龄；使用年限	Alters|Altern	das
+Geburtstag	Geburtstage	课程基础词汇	生日	Geburtstags|Geburtstages|Geburtstagen	der
+Geschwindigkeitsbegrenzung	Geschwindigkeitsbegrenzungen	控制工程	限速		die
+Auge	Augen	医学技术	眼睛	Auges	das
+Ohr	Ohren	医学技术	耳朵	Ohrs|Ohres	das
+Arm	Arme	机器人学	臂，手臂	Arms|Armes|Armen	der
+Bein	Beine	课程基础词汇	腿	Beins|Beines|Beinen	das
+Fuß	Füße	课程基础词汇	脚；底部	Fußes|Füßen	der
+Finger	Finger	课程基础词汇	手指	Fingers|Fingern	der
+Herz	Herzen	医学技术	心脏	Herzens|Herzes	das
+Blut	Blute	医学技术	血液	Bluts|Blutes|Bluten	das
+Körpertemperatur	Körpertemperaturen	医学技术	体温		die
+Muskel	Muskeln	医学技术	肌肉	Muskels	der
+Nerv	Nerven	医学技术	神经	Nervs	der
+Knochen	Knochen	医学技术	骨	Knochens	der
+Haut	Häute	医学技术	皮肤	Häuten	die
+Synapse	Synapsen	医学技术	突触		die
+Herzkammer	Herzkammern	医学技术	心室		die
+Blutfluss	Blutflüsse	医学技术	血流	Blutflusses|Blutflüssen	der
+Blutgefäß	Blutgefäße	医学技术	血管	Blutgefäßes|Blutgefäßen	das
+Atemfrequenz	Atemfrequenzen	医学技术	呼吸频率		die
+Diagnose	Diagnosen	医学技术	诊断		die
+Therapie	Therapien	医学技术	治疗		die
+Patient	Patienten	医学技术	患者		der
+Arzt	Ärzte	医学技术	医生	Arztes|Ärzten	der
+Hautwiderstand	Hautwiderstände	医学技术	皮肤电阻	Hautwiderstands|Hautwiderstandes|Hautwiderständen	der
+Hautelektrode	Hautelektroden	医学技术	皮肤电极		die
+Elektromyogramm	Elektromyogramme	医学技术	肌电图（EMG）	Elektromyogramms|Elektromyogrammen	das
+Ultraschallwandler	Ultraschallwandler	医学技术	超声换能器	Ultraschallwandlers|Ultraschallwandlern	der
+Bildrekonstruktion	Bildrekonstruktionen	医学技术	图像重建		die
+Rückprojektion	Rückprojektionen	医学技术	反投影		die
+Schwächungskoeffizient	Schwächungskoeffizienten	医学技术	衰减系数		der
+Endoskop	Endoskope	医学技术	内窥镜	Endoskops|Endoskopen	das
+Bioimpedanz	Bioimpedanzen	医学技术	生物阻抗		die
+Dialyse	Dialysen	医学技术	透析		die
+Gelenkmoment	Gelenkmomente	机器人学	关节力矩	Gelenkmoments|Gelenkmomentes|Gelenkmomenten	das
+Koppelnavigation	-	机器人学	航位推算		die
+Radencoder	Radencoder	机器人学	车轮编码器	Radencoders|Radencodern	der
+Eulerwinkel	Eulerwinkel	机器人学	欧拉角	Eulerwinkels|Eulerwinkeln|Euler-Winkel|Euler-Winkeln	der
+Drehwinkel	Drehwinkel	工程力学	转角	Drehwinkels|Drehwinkeln	der
+Drehsinn	Drehsinne	工程力学	旋转方向	Drehsinns|Drehsinnes|Drehsinnen	der
+Hangabtriebskraft	Hangabtriebskräfte	工程力学	沿斜面向下的重力分力	Hangabtriebskräften	die
+Rückstellkraft	Rückstellkräfte	工程力学	回复力	Rückstellkräften	die
+Längskraft	Längskräfte	工程力学	轴向力，轴力	Längskräften	die
+Gelenkviereck	Gelenkvierecke	工程力学	四连杆机构	Gelenkviereckes|Gelenkvierecks|Gelenkvierecken	das
+Hebelgesetz	Hebelgesetze	工程力学	杠杆定律	Hebelgesetzes|Hebelgesetzen	das
+Kräftedreieck	Kräftedreiecke	工程力学	力三角形	Kräftedreieckes|Kräftedreiecks|Kräftedreiecken	das
+Lageplan	Lagepläne	工程力学	（受力分析）位置图；平面布置图	Lageplans|Lageplanes|Lageplänen	der
+Fließgrenze	Fließgrenzen	材料科学	屈服点，屈服极限		die
+Doppelpendel	Doppelpendel	工程力学	双摆	Doppelpendels|Doppelpendeln	das
+Stoßgesetz	Stoßgesetze	工程力学	碰撞定律	Stoßgesetzes|Stoßgesetzen	das
+Fallbeschleunigung	Fallbeschleunigungen	工程力学	重力加速度		die
+Wärmeübergangskoeffizient	Wärmeübergangskoeffizienten	物理	对流换热系数		der
+Wärmestromdichte	Wärmestromdichten	物理	热流密度		die
+Temperaturgradient	Temperaturgradienten	物理	温度梯度		der
+Temperaturskala	Temperaturskalen	物理	温标	Temperaturskalas	die
+Schmelzwärme	-	物理	熔化热		die
+Verdampfungswärme	-	物理	汽化热		die
+Aggregatzustand	Aggregatzustände	物理	物态，聚集态	Aggregatzustandes|Aggregatzustands|Aggregatzuständen	der
+Gasgleichung	Gasgleichungen	物理	气体状态方程		die
+Teilchenbewegung	Teilchenbewegungen	物理	粒子运动		die
+Gleichverteilungssatz	Gleichverteilungssätze	物理	能量均分定理	Gleichverteilungssatzes|Gleichverteilungssätzen	der
+Wärmebad	Wärmebäder	物理	热浴，恒温热源	Wärmebads|Wärmebades|Wärmebädern	das
+Kältemaschine	Kältemaschinen	物理	制冷机		die
+Dampfdruck	Dampfdrücke	物理	蒸气压	Dampfdrucke|Dampfdrucks|Dampfdruckes|Dampfdrücken|Dampfdrucken	der
+Strömungswiderstand	Strömungswiderstände	物理	流动阻力	Strömungswiderstands|Strömungswiderstandes|Strömungswiderständen	der
+Druckverlust	Druckverluste	物理	压力损失	Druckverlustes|Druckverlusts|Druckverlusten	der
+Bernoulli-Gleichung	Bernoulli-Gleichungen	物理	伯努利方程		die
+Kation	Kationen	材料科学	阳离子	Kations	das
+Anion	Anionen	材料科学	阴离子	Anions	das
+Halogen	Halogene	材料科学	卤素	Halogens|Halogenen	das
+Alkalimetall	Alkalimetalle	材料科学	碱金属	Alkalimetalles|Alkalimetalls|Alkalimetallen	das
+Korn	Körner	材料科学	晶粒；颗粒	Kornes|Korns|Körnern	das
+Wasserstoffbrücke	Wasserstoffbrücken	材料科学	氢键		die
+Elektronegativität	-	材料科学	电负性		die
+Oxidationszahl	Oxidationszahlen	材料科学	氧化数		die
+Base	Basen	材料科学	碱		die
+Lauge	Laugen	材料科学	碱液		die
+Salz	Salze	材料科学	盐	Salzes|Salzen	das
+Lösungsmittel	Lösungsmittel	材料科学	溶剂	Lösungsmittels|Lösungsmitteln	das
+Reaktionsgleichung	Reaktionsgleichungen	材料科学	化学反应方程式		die
+Reaktionsgeschwindigkeit	Reaktionsgeschwindigkeiten	材料科学	反应速率		die
+Katalysator	Katalysatoren	材料科学	催化剂	Katalysators	der
+Silber	-	材料科学	银	Silbers	das
+Gold	-	材料科学	金	Golds|Goldes	das
+Eisen	Eisen	材料科学	铁	Eisens	das
+Zinn	-	材料科学	锡	Zinnes|Zinns	das
+Blei	-	材料科学	铅	Bleies|Bleis	das
+Kurvendiskussion	Kurvendiskussionen	分析	函数曲线讨论（求零点、极值、拐点等）		die
+Abzählbarkeit	-	数学	可数性		die
+Achsensymmetrie	Achsensymmetrien	数学	轴对称		die
+Punktsymmetrie	Punktsymmetrien	数学	中心对称		die
+Kreisumfang	Kreisumfänge	数学	圆周长	Kreisumfanges|Kreisumfangs|Kreisumfängen	der
+Sehne	Sehnen	数学	弦；肌腱		die
+Sechseck	Sechsecke	数学	六边形	Sechseckes|Sechsecks|Sechsecken	das
+Vieleck	Vielecke	数学	多边形	Vieleckes|Vielecks|Vielecken	das
+Binom	Binome	数学	二项式	Binoms|Binomen	das
+Rechenzeichen	Rechenzeichen	数学	运算符号	Rechenzeichens	das
+Pluszeichen	Pluszeichen	数学	加号	Pluszeichens	das
+Minuszeichen	Minuszeichen	数学	减号，负号	Minuszeichens	das
+Betragsstrich	Betragsstriche	数学	绝对值符号	Betragsstrichs|Betragsstriches|Betragsstrichen	der
+Zehnerpotenz	Zehnerpotenzen	数学	10 的幂		die
+Urliste	Urlisten	概率论	原始数据表		die
+Kreuzungspunkt	Kreuzungspunkte	数学	交叉点	Kreuzungspunktes|Kreuzungspunkts|Kreuzungspunkten	der
+homogene Koordinate	homogene Koordinaten	机器人学	齐次坐标	homogenen Koordinate|homogenen Koordinaten|homogener Koordinate|homogener Koordinaten	die
+freier Fall	freie Fälle	工程力学	自由落体	freie Fall|freiem Fall|freien Fall|freien Falles|freien Falls|freien Fälle|freien Fällen|freier Fälle	der
+fliegen	-	工程力学	飞，飞行	fliege|fliegst|fliegt|fliegest|flieget|flog|flogst|flogen|flogt|flöge|flögest|flögen|flöget|flieg|fliegend|fliegende|fliegenden|fliegender|fliegendes|fliegendem|geflogen|geflogene|geflogenen|geflogener|geflogenes|geflogenem	
+senken	-	学术德语	降低，减小	senke|senkst|senkt|senkest|senket|senkte|senktest|senkten|senktet|senk|senkend|senkende|senkenden|senkender|senkendes|senkendem|gesenkt|gesenkte|gesenkten|gesenkter|gesenktes|gesenktem	
+schießen	-	工程力学	射击，发射	schieße|schießt|schießest|schießet|schoss|schosst|schossen|schösse|schössest|schössen|schösset|schieß|schießend|schießende|schießenden|schießender|schießendes|schießendem|geschossen|geschossene|geschossenen|geschossener|geschossenes|geschossenem	
+aufhören	-	学术德语	停止，结束（mit）	aufhöre|aufhörst|aufhört|aufhörest|aufhöret|aufhörte|aufhörtest|aufhörten|aufhörtet|höre auf|hörst auf|hört auf|hörest auf|höret auf|hörte auf|hörtest auf|hörten auf|hörtet auf|hören auf|hör auf|aufzuhören|aufhörend|aufhörende|aufhörenden|aufhörender|aufhörendes|aufhörendem|aufgehört|aufgehörte|aufgehörten|aufgehörter|aufgehörtes|aufgehörtem	
+enden	-	学术德语	结束	ende|endest|endet|endete|endetest|endeten|endetet|endend|endende|endenden|endender|endendes|endendem|geendet|geendete|geendeten|geendeter|geendetes|geendetem	
+dauern	-	学术德语	持续（多长时间）	dauere|daure|dauerst|dauert|dauerte|dauertest|dauerten|dauertet|dauer|dauernd|dauernde|dauernden|dauernder|dauerndes|dauerndem|gedauert|gedauerte|gedauerten|gedauerter|gedauertes|gedauertem	
+leben	-	课程基础词汇	生活，活着	lebe|lebst|lebt|lebest|lebet|lebte|lebtest|lebten|lebtet|leb|lebend|lebende|lebenden|lebender|lebendes|lebendem|gelebt|gelebte|gelebten|gelebter|gelebtes|gelebtem	
+sterben	-	课程基础词汇	死亡	sterbe|stirbst|stirbt|sterbt|sterbest|sterbet|starb|starbst|starben|starbt|stürbe|stürbest|stürben|stürbet|stirb|sterbend|sterbende|sterbenden|sterbender|sterbendes|sterbendem|gestorben|gestorbene|gestorbenen|gestorbener|gestorbenes|gestorbenem	
+geschehen	-	学术德语	发生	geschehe|geschiehst|geschieht|gescheht|geschehest|geschehet|geschah|geschahst|geschahen|geschaht|geschähe|geschähest|geschähen|geschähet|geschieh|geschehend|geschehende|geschehenden|geschehender|geschehendes|geschehendem|geschehene|geschehenen|geschehener|geschehenes|geschehenem	
+fühlen	-	课程基础词汇	感觉	fühle|fühlst|fühlt|fühlest|fühlet|fühlte|fühltest|fühlten|fühltet|fühl|fühlend|fühlende|fühlenden|fühlender|fühlendes|fühlendem|gefühlt|gefühlte|gefühlten|gefühlter|gefühltes|gefühltem	
+spüren	-	课程基础词汇	感觉到	spüre|spürst|spürt|spürest|spüret|spürte|spürtest|spürten|spürtet|spür|spürend|spürende|spürenden|spürender|spürendes|spürendem|gespürt|gespürte|gespürten|gespürter|gespürtes|gespürtem	
+riechen	-	课程基础词汇	闻；有气味	rieche|riechst|riecht|riechest|riechet|roch|rochst|rochen|rocht|röche|röchest|röchen|röchet|riech|riechend|riechende|riechenden|riechender|riechendes|riechendem|gerochen|gerochene|gerochenen|gerochener|gerochenes|gerochenem	
+erzählen	-	课程基础词汇	讲述	erzähle|erzählst|erzählt|erzählest|erzählet|erzählte|erzähltest|erzählten|erzähltet|erzähl|erzählend|erzählende|erzählenden|erzählender|erzählendes|erzählendem|erzählter|erzähltes|erzähltem	
+berichten	-	学术德语	报告，汇报	berichte|berichtest|berichtet|berichtete|berichtetest|berichteten|berichtetet|berichtend|berichtende|berichtenden|berichtender|berichtendes|berichtendem|berichteter|berichtetes|berichtetem	
+fragen	-	学术德语	问（nach：询问……）	frage|fragst|fragt|fragest|fraget|fragte|fragtest|fragten|fragtet|frag|fragend|fragende|fragenden|fragender|fragendes|fragendem|gefragt|gefragte|gefragten|gefragter|gefragtes|gefragtem	
+antworten	-	学术德语	回答（auf）	antworte|antwortest|antwortet|antwortete|antwortetest|antworteten|antwortetet|antwortend|antwortende|antwortenden|antwortender|antwortendes|antwortendem|geantwortet|geantwortete|geantworteten|geantworteter|geantwortetes|geantwortetem	
+bitten	-	学术德语	请求（um）	bitte|bittest|bittet|bat|batst|baten|batet|bäte|bätest|bäten|bätet|bitt|bittend|bittende|bittenden|bittender|bittendes|bittendem|gebeten|gebetene|gebetenen|gebetener|gebetenes|gebetenem	
+danken	-	学术德语	感谢（+ 第三格）	danke|dankst|dankt|dankest|danket|dankte|danktest|dankten|danktet|dankend|dankende|dankenden|dankender|dankendes|dankendem|gedankt|gedankte|gedankten|gedankter|gedanktes|gedanktem	
+rufen	-	课程基础词汇	叫，呼叫	rufe|rufst|ruft|rufest|rufet|rief|riefst|riefen|rieft|riefe|riefest|riefet|rufend|rufende|rufenden|rufender|rufendes|rufendem|gerufen|gerufene|gerufenen|gerufener|gerufenes|gerufenem	
+unterrichten	-	学术德语	教课；通知	unterrichte|unterrichtest|unterrichtet|unterrichtete|unterrichtetest|unterrichteten|unterrichtetet|unterrichtend|unterrichtende|unterrichtenden|unterrichtender|unterrichtendes|unterrichtendem|unterrichteter|unterrichtetes|unterrichtetem	
+begreifen	-	学术德语	理解	begreife|begreifst|begreift|begreifest|begreifet|begriff|begriffst|begriffen|begrifft|begriffe|begriffest|begriffet|begreif|begreifend|begreifende|begreifenden|begreifender|begreifendes|begreifendem|begriffene|begriffenen|begriffener|begriffenes|begriffenem	
+bezahlen	-	课程基础词汇	付款	bezahle|bezahlst|bezahlt|bezahlest|bezahlet|bezahlte|bezahltest|bezahlten|bezahltet|bezahl|bezahlend|bezahlende|bezahlenden|bezahlender|bezahlendes|bezahlendem|bezahlter|bezahltes|bezahltem	
+leihen	-	课程基础词汇	借出；借入	leihe|leihst|leiht|leihest|leihet|lieh|liehst|liehen|lieht|liehe|liehest|liehet|leih|leihend|leihende|leihenden|leihender|leihendes|leihendem|geliehen|geliehene|geliehenen|geliehener|geliehenes|geliehenem	
+schenken	-	课程基础词汇	赠送	schenke|schenkst|schenkt|schenkest|schenket|schenkte|schenktest|schenkten|schenktet|schenk|schenkend|schenkende|schenkenden|schenkender|schenkendes|schenkendem|geschenkt|geschenkte|geschenkten|geschenkter|geschenktes|geschenktem	
+schicken	-	课程基础词汇	寄，发送	schicke|schickst|schickt|schickest|schicket|schickte|schicktest|schickten|schicktet|schick|schickend|schickende|schickenden|schickender|schickendes|schickendem|geschickt|geschickte|geschickten|geschickter|geschicktes|geschicktem	
+gebrauchen	-	学术德语	使用	gebrauche|gebrauchst|gebraucht|gebrauchest|gebrauchet|gebrauchte|gebrauchtest|gebrauchten|gebrauchtet|gebrauch|gebrauchend|gebrauchende|gebrauchenden|gebrauchender|gebrauchendes|gebrauchendem|gebrauchter|gebrauchtes|gebrauchtem	
+spielen	-	课程基础词汇	玩；比赛；eine Rolle spielen：起作用	spiele|spielst|spielt|spielest|spielet|spielte|spieltest|spielten|spieltet|spielend|spielende|spielenden|spielender|spielendes|spielendem|gespielt|gespielte|gespielten|gespielter|gespieltes|gespieltem	
+versuchen	-	学术德语	尝试	versuche|versuchst|versucht|versuchest|versuchet|versuchte|versuchtest|versuchten|versuchtet|versuch|versuchend|versuchende|versuchenden|versuchender|versuchendes|versuchendem|versuchter|versuchtes|versuchtem	
+malen	-	课程基础词汇	画，涂色	male|malst|malt|malest|malet|malte|maltest|malten|maltet|malend|malende|malenden|malender|malendes|malendem|gemalt|gemalte|gemalten|gemalter|gemaltes|gemaltem	
+wiegen	-	测量技术	称重；重（多少）	wiege|wiegst|wiegt|wiegest|wieget|wog|wogst|wogen|wogt|wöge|wögest|wögen|wöget|wieg|wiegend|wiegende|wiegenden|wiegender|wiegendes|wiegendem|gewogen|gewogene|gewogenen|gewogener|gewogenes|gewogenem	
+gießen	-	课程与技术	浇，倒；铸造	gieße|gießt|gießest|gießet|goss|gosst|gossen|gösse|gössest|gössen|gösset|gieß|gießend|gießende|gießenden|gießender|gießendes|gießendem|gegossen|gegossene|gegossenen|gegossener|gegossenes|gegossenem	
+heizen	-	电能技术	加热，供暖	heize|heizt|heizest|heizet|heizte|heiztest|heizten|heiztet|heiz|heizend|heizende|heizenden|heizender|heizendes|heizendem|geheizt|geheizte|geheizten|geheizter|geheiztes|geheiztem	
+frieren	-	物理	结冰；感到冷	friere|frierst|friert|frierest|frieret|fror|frorst|froren|frort|fröre|frörest|frören|fröret|frierend|frierende|frierenden|frierender|frierendes|frierendem|gefroren|gefrorene|gefrorenen|gefrorener|gefrorenes|gefrorenem	
+schmelzen	-	材料科学	熔化	schmelze|schmilzt|schmelzt|schmelzest|schmelzet|schmolz|schmolzt|schmolzen|schmölze|schmölzest|schmölzen|schmölzet|schmilz|schmelzend|schmelzende|schmelzenden|schmelzender|schmelzendes|schmelzendem|geschmolzen|geschmolzene|geschmolzenen|geschmolzener|geschmolzenes|geschmolzenem	
+brennen	-	物理	燃烧；（灯）亮着；（光盘）刻录	brenne|brennst|brennt|brennest|brennet|brannte|branntest|brannten|branntet|brennte|brenntest|brennten|brenntet|brenn|brennend|brennende|brennenden|brennender|brennendes|brennendem|gebrannt|gebrannte|gebrannten|gebrannter|gebranntes|gebranntem	
+klingen	-	信号处理	发出声音，听起来	klinge|klingst|klingt|klingest|klinget|klang|klangst|klangen|klangt|klänge|klängest|klängen|klänget|kling|klingend|klingende|klingenden|klingender|klingendes|klingendem|geklungen|geklungene|geklungenen|geklungener|geklungenes|geklungenem	
+lügen	-	数学	说谎（逻辑题中）	lüge|lügst|lügt|lügest|lüget|log|logst|logen|logt|löge|lögest|lögen|löget|lüg|lügend|lügende|lügenden|lügender|lügendes|lügendem|gelogen|gelogene|gelogenen|gelogener|gelogenes|gelogenem	
+schlafen	-	计算机技术	睡觉；（线程）休眠	schlafe|schläfst|schläft|schlaft|schlafest|schlafet|schlief|schliefst|schliefen|schlieft|schliefe|schliefest|schliefet|schlaf|schlafend|schlafende|schlafenden|schlafender|schlafendes|schlafendem|geschlafen|geschlafene|geschlafenen|geschlafener|geschlafenes|geschlafenem	
+aufwachen	-	计算机技术	醒来；（线程）被唤醒	aufwache|aufwachst|aufwacht|aufwachest|aufwachet|aufwachte|aufwachtest|aufwachten|aufwachtet|wache auf|wachst auf|wacht auf|wachest auf|wachet auf|wachte auf|wachtest auf|wachten auf|wachtet auf|wachen auf|wach auf|aufzuwachen|aufwachend|aufwachende|aufwachenden|aufwachender|aufwachendes|aufwachendem|aufgewacht|aufgewachte|aufgewachten|aufgewachter|aufgewachtes|aufgewachtem	
+aufstehen	-	课程基础词汇	起床；站起来	aufstehe|aufstehst|aufsteht|aufstehest|aufstehet|aufstand|aufstandst|aufstanden|aufstandet|aufstände|aufständest|aufständen|aufständet|stehe auf|stehst auf|steht auf|stehest auf|stehet auf|stand auf|standst auf|standen auf|standet auf|stände auf|ständest auf|ständen auf|ständet auf|stehen auf|steh auf|aufzustehen|aufstehend|aufstehende|aufstehenden|aufstehender|aufstehendes|aufstehendem|aufgestanden|aufgestandene|aufgestandenen|aufgestandener|aufgestandenes|aufgestandenem|aufstünde|aufstünden	
+essen	-	课程基础词汇	吃	esse|isst|esst|essest|esset|aß|aßt|aßen|äße|äßest|äßen|äßet|iss|essend|essende|essenden|essender|essendes|essendem|gegessen|gegessene|gegessenen|gegessener|gegessenes|gegessenem	
+trinken	-	课程基础词汇	喝	trinke|trinkst|trinkt|trinkest|trinket|trank|trankst|tranken|trankt|tränke|tränkest|tränken|tränket|trink|trinkend|trinkende|trinkenden|trinkender|trinkendes|trinkendem|getrunken|getrunkene|getrunkenen|getrunkener|getrunkenes|getrunkenem	
+waschen	-	微电子	洗，清洗	wasche|wäschst|wäscht|wascht|waschest|waschet|wusch|wuschst|wuschen|wuscht|wüsche|wüschest|wüschen|wüschet|wasch|waschend|waschende|waschenden|waschender|waschendes|waschendem|gewaschen|gewaschene|gewaschenen|gewaschener|gewaschenes|gewaschenem	
+wohnen	-	课程基础词汇	居住	wohne|wohnst|wohnt|wohnest|wohnet|wohnte|wohntest|wohnten|wohntet|wohn|wohnend|wohnende|wohnenden|wohnender|wohnendes|wohnendem|gewohnt|gewohnte|gewohnten|gewohnter|gewohntes|gewohntem	
+reisen	-	课程基础词汇	旅行	reise|reist|reisest|reiset|reiste|reistest|reisten|reistet|reisend|reisende|reisenden|reisender|reisendes|reisendem|gereist|gereiste|gereisten|gereister|gereistes|gereistem	
+besuchen	-	学术德语	访问；参加（课程）	besuche|besuchst|besucht|besuchest|besuchet|besuchte|besuchtest|besuchten|besuchtet|besuchend|besuchende|besuchenden|besuchender|besuchendes|besuchendem|besuchter|besuchtes|besuchtem	
+zwingen	-	学术德语	迫使，强制（zu）	zwinge|zwingst|zwingt|zwingest|zwinget|zwang|zwangst|zwangen|zwangt|zwänge|zwängest|zwängen|zwänget|zwing|zwingend|zwingende|zwingenden|zwingender|zwingendes|zwingendem|gezwungen|gezwungene|gezwungenen|gezwungener|gezwungenes|gezwungenem	
+lenken	-	控制工程	引导，转向，操纵方向	lenke|lenkst|lenkt|lenkest|lenket|lenkte|lenktest|lenkten|lenktet|lenk|lenkend|lenkende|lenkenden|lenkender|lenkendes|lenkendem|gelenkt|gelenkte|gelenkten|gelenkter|gelenktes|gelenktem	
+bremsen	-	工程力学	制动，减速	bremse|bremst|bremsest|bremset|bremste|bremstest|bremsten|bremstet|brems|bremsend|bremsende|bremsenden|bremsender|bremsendes|bremsendem|gebremst|gebremste|gebremsten|gebremster|gebremstes|gebremstem	
+hoffen	-	学术德语	希望	hoffe|hoffst|hofft|hoffest|hoffet|hoffte|hofftest|hofften|hofftet|hoff|hoffend|hoffende|hoffenden|hoffender|hoffendes|hoffendem|gehofft|gehoffte|gehofften|gehoffter|gehofftes|gehofftem	
+wünschen	-	学术德语	希望，想要	wünsche|wünschst|wünscht|wünschest|wünschet|wünschte|wünschtest|wünschten|wünschtet|wünsch|wünschend|wünschende|wünschenden|wünschender|wünschendes|wünschendem|gewünscht|gewünschte|gewünschten|gewünschter|gewünschtes|gewünschtem	
+freuen	-	课程基础词汇	使高兴；sich freuen：高兴（über，auf）	freue|freust|freut|freuest|freuet|freute|freutest|freuten|freutet|freu|freuend|freuende|freuenden|freuender|freuendes|freuendem|gefreut|gefreute|gefreuten|gefreuter|gefreutes|gefreutem	
+wundern	-	学术德语	使惊讶；sich wundern：感到奇怪（über）	wundere|wundre|wunderst|wundert|wunderte|wundertest|wunderten|wundertet|wunder|wundernd|wundernde|wundernden|wundernder|wunderndes|wunderndem|gewundert|gewunderte|gewunderten|gewunderter|gewundertes|gewundertem	
+retten	-	学术德语	挽救	rette|rettest|rettet|rettete|rettetest|retteten|rettetet|rettend|rettende|rettenden|rettender|rettendes|rettendem|gerettet|gerettete|geretteten|geretteter|gerettetes|gerettetem	
+warnen	-	计算机技术	警告（vor）	warne|warnst|warnt|warnest|warnet|warnte|warntest|warnten|warntet|warn|warnend|warnende|warnenden|warnender|warnendes|warnendem|gewarnt|gewarnte|gewarnten|gewarnter|gewarntes|gewarntem	
+verschwenden	-	学术德语	浪费	verschwende|verschwendest|verschwendet|verschwendete|verschwendetest|verschwendeten|verschwendetet|verschwendend|verschwendende|verschwendenden|verschwendender|verschwendendes|verschwendendem|verschwendeter|verschwendetes|verschwendetem	
+steigern	-	学术德语	提高，增加	steigere|steigre|steigerst|steigert|steigerte|steigertest|steigerten|steigertet|steiger|steigernd|steigernde|steigernden|steigernder|steigerndes|steigerndem|gesteigert|gesteigerte|gesteigerten|gesteigerter|gesteigertes|gesteigertem	
+strecken	-	数学	拉伸，伸长	strecke|streckst|streckt|streckest|strecket|streckte|strecktest|streckten|strecktet|streck|streckend|streckende|streckenden|streckender|streckendes|streckendem|gestreckt|gestreckte|gestreckten|gestreckter|gestrecktes|gestrecktem	
+anhängen	-	编程	附加，追加（到末尾）	anhänge|anhängst|anhängt|anhängest|anhänget|anhängte|anhängtest|anhängten|anhängtet|hänge an|hängst an|hängt an|hängest an|hänget an|hängte an|hängtest an|hängten an|hängtet an|hängen an|häng an|anzuhängen|anhängend|anhängende|anhängenden|anhängender|anhängendes|anhängendem|angehängt|angehängte|angehängten|angehängter|angehängtes|angehängtem	
+löten	-	微电子	焊接（钎焊）	löte|lötest|lötet|lötete|lötetest|löteten|lötetet|lötend|lötende|lötenden|lötender|lötendes|lötendem|gelötet|gelötete|gelöteten|gelöteter|gelötetes|gelötetem	
+schweißen	-	课程与技术	焊接（熔焊）	schweiße|schweißt|schweißest|schweißet|schweißte|schweißtest|schweißten|schweißtet|schweiß|schweißend|schweißende|schweißenden|schweißender|schweißendes|schweißendem|geschweißt|geschweißte|geschweißten|geschweißter|geschweißtes|geschweißtem	
+kleben	-	课程与技术	粘，粘贴	klebe|klebst|klebt|klebest|klebet|klebte|klebtest|klebten|klebtet|kleb|klebend|klebende|klebenden|klebender|klebendes|klebendem|geklebt|geklebte|geklebten|geklebter|geklebtes|geklebtem	
+bohren	-	课程与技术	钻孔	bohre|bohrst|bohrt|bohrest|bohret|bohrte|bohrtest|bohrten|bohrtet|bohr|bohrend|bohrende|bohrenden|bohrender|bohrendes|bohrendem|gebohrt|gebohrte|gebohrten|gebohrter|gebohrtes|gebohrtem	
+fräsen	-	课程与技术	铣削	fräse|fräst|fräsest|fräset|fräste|frästest|frästen|frästet|fräs|fräsend|fräsende|fräsenden|fräsender|fräsendes|fräsendem|gefräst|gefräste|gefrästen|gefräster|gefrästes|gefrästem	
+schleifen	-	微电子	磨削，研磨	schleife|schleifst|schleift|schleifest|schleifet|schliff|schliffst|schliffen|schlifft|schliffe|schliffest|schliffet|schleif|schleifend|schleifende|schleifenden|schleifender|schleifendes|schleifendem|geschliffen|geschliffene|geschliffenen|geschliffener|geschliffenes|geschliffenem	
+polieren	-	微电子	抛光	poliere|polierst|poliert|polierest|polieret|polierte|poliertest|polierten|poliertet|polierend|polierende|polierenden|polierender|polierendes|polierendem|polierter|poliertes|poliertem	
+aufdampfen	-	微电子	蒸镀	aufdampfe|aufdampfst|aufdampft|aufdampfest|aufdampfet|aufdampfte|aufdampftest|aufdampften|aufdampftet|dampfe auf|dampfst auf|dampft auf|dampfest auf|dampfet auf|dampfte auf|dampftest auf|dampften auf|dampftet auf|dampfen auf|dampf auf|aufzudampfen|aufdampfend|aufdampfende|aufdampfenden|aufdampfender|aufdampfendes|aufdampfendem|aufgedampft|aufgedampfte|aufgedampften|aufgedampfter|aufgedampftes|aufgedampftem	
+verdampfen	-	物理	蒸发	verdampfe|verdampfst|verdampft|verdampfest|verdampfet|verdampfte|verdampftest|verdampften|verdampftet|verdampf|verdampfend|verdampfende|verdampfenden|verdampfender|verdampfendes|verdampfendem|verdampfter|verdampftes|verdampftem	
+bündeln	-	光子学	聚成一束，聚焦；汇集	bündele|bündle|bündelst|bündelt|bündelte|bündeltest|bündelten|bündeltet|bündel|bündelnd|bündelnde|bündelnden|bündelnder|bündelndes|bündelndem|gebündelt|gebündelte|gebündelten|gebündelter|gebündeltes|gebündeltem	
+gefallen	-	课程基础词汇	使喜欢（+ 第三格）	gefalle|gefällst|gefällt|gefallt|gefallest|gefallet|gefiel|gefielst|gefielen|gefielt|gefiele|gefielest|gefielet|gefall|gefallend|gefallende|gefallenden|gefallender|gefallendes|gefallendem|gefallene|gefallenen|gefallener|gefallenes|gefallenem	
+leeren	-	编程	清空，倒空	leere|leerst|leert|leerest|leeret|leerte|leertest|leerten|leertet|leer|leerend|leerende|leerenden|leerender|leerendes|leerendem|geleert|geleerte|geleerten|geleerter|geleertes|geleertem	
+leise	-	课程基础词汇	轻声的，低噪声的	leisen|leiser|leises|leisem|leisere|leiseren|leiserer|leiseres|leiserem|leiseste|leisesten|leisester|leisestes|leisestem	
+müde	-	课程基础词汇	疲倦的	müden|müder|müdes|müdem	
+teuer	-	课程基础词汇	贵的	teure|teuren|teurer|teures|teurem|teurere|teureren|teurerer|teureres|teurerem|teuerste|teuersten|teuerster|teuerstes|teuerstem	
+orange	-	课程基础词汇	橙色的	orangefarben|orangefarbene|orangefarbenen|orangefarbener|orangefarbenes|orangefarbenem	
+mittlere	-	数学	平均的；中间的	mittleren|mittlerer|mittleres|mittlerem	
+vierte	-	数学	第四	vierten|vierter|viertes|viertem	
+fünfte	-	数学	第五	fünften|fünfter|fünftes|fünftem	
+sechste	-	数学	第六	sechsten|sechster|sechstes|sechstem	
+siebte	-	数学	第七	siebten|siebter|siebtes|siebtem	
+achte	-	数学	第八	achten|achter|achtes|achtem	
+neunte	-	数学	第九	neunten|neunter|neuntes|neuntem	
+zehnte	-	数学	第十	zehnten|zehnter|zehntes|zehntem	
+dreizehn	-	数学	十三		
+vierzehn	-	数学	十四		
+fünfzehn	-	数学	十五		
+sechzehn	-	数学	十六		
+siebzehn	-	数学	十七		
+achtzehn	-	数学	十八		
+neunzehn	-	数学	十九		
+zwanzig	-	数学	二十		
+dreißig	-	数学	三十		
+vierzig	-	数学	四十		
+fünfzig	-	数学	五十		
+sechzig	-	数学	六十		
+siebzig	-	数学	七十		
+achtzig	-	数学	八十		
+neunzig	-	数学	九十		
+einmal	-	学术德语	一次；有一次；auf einmal：突然，同时		
+zweimal	-	数学	两次，两倍		
+dreimal	-	数学	三次，三倍		
+viermal	-	数学	四次，四倍		
+gestern	-	课程基础词汇	昨天		
+heute	-	课程基础词汇	今天；如今		
+morgen	-	课程基础词汇	明天		
+übermorgen	-	课程基础词汇	后天		
+vorgestern	-	课程基础词汇	前天		
+morgens	-	课程基础词汇	早上		
+mittags	-	课程基础词汇	中午		
+abends	-	课程基础词汇	晚上		
+nachts	-	课程基础词汇	夜里		
+mitten	-	学术德语	在……正中间（in）		
+irgendwo	-	学术德语	某处		
+irgendwie	-	学术德语	以某种方式		
+zuhause	-	课程基础词汇	在家		
+unterwegs	-	课程基础词汇	在途中		
+hin	-	学术德语	向那边去；hin und her：来回；hin und wieder：偶尔		
+her	-	学术德语	向这边来；距今		
+hierher	-	学术德语	到这里来		
+dorthin	-	学术德语	到那里去		
+voran	-	学术德语	在前，向前		
+anfangs	-	学术德语	起初		
+damals	-	学术德语	当时		
+hinterher	-	学术德语	事后；在后面		
+unterdessen	-	学术德语	在此期间		
+indes	-	学术德语	然而；在此期间		
+bloß	-	学术德语	仅仅，只是		
+gewiss	-	学术德语	某种，一定的；肯定	gewisse|gewissen|gewisser|gewisses|gewissem	
+sicherlich	-	学术德语	肯定，想必		
+wohl	-	学术德语	大概，想必；好，健康		
+halt	-	学术德语	（口语）就是，本来就		
+übrigens	-	学术德语	顺便说一下		
+freilich	-	学术德语	当然，不过		
+immerhin	-	学术德语	至少，毕竟		
+jedenfalls	-	学术德语	无论如何，反正		
+durchaus	-	学术德语	完全，确实		
+überhaupt	-	学术德语	根本；überhaupt nicht：根本不		
+sowieso	-	学术德语	反正，本来就		
+ohnehin	-	学术德语	反正，本来就		
+teils	-	学术德语	部分地		
+weiter	-	学术德语	继续；进一步的，另外的；更远的	weitere|weiteren|weiterer|weiteres|weiterem	
