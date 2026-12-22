@@ -161,7 +161,7 @@ Differenzierbarkeit	-	分析与线性代数	可微性，可导性		die
 Stetigkeit	-	分析与线性代数	连续性		die
 Mittelwertsatz	Mittelwertsätze	分析与线性代数	中值定理	Mittelwertsatzes	der
 Extremwertsatz	Extremwertsätze	分析与线性代数	最值定理	Extremwertsatzes	der
-Ableitung	Ableitungen	分析与线性代数	导数；求导；推导		die
+Ableitung	Ableitungen	分析与线性代数	导数（nach：对……）；求导；推导		die
 Nullstelle	Nullstellen	分析与线性代数	零点；（方程的）根		die
 Folge	Folgen	分析与线性代数	数列，序列；后果，结果		die
 Teilfolge	Teilfolgen	分析与线性代数	子列		die
@@ -169,7 +169,7 @@ Folgenglied	Folgenglieder	分析与线性代数	数列的项	Folgenglieds|Folgen
 Nullfolge	Nullfolgen	分析与线性代数	零数列，极限为零的数列		die
 Schranke	Schranken	分析与线性代数	界（上界或下界）		die
 Beschränktheit	-	分析与线性代数	有界性		die
-Konvergenz	-	分析与线性代数	收敛性		die
+Konvergenz	-	分析与线性代数	收敛性（gegen）		die
 Häufungspunkt	Häufungspunkte	分析与线性代数	聚点	Häufungspunktes|Häufungspunkts	der
 Induktionsvoraussetzung	Induktionsvoraussetzungen	分析与线性代数	归纳假设		die
 Induktionsanfang	Induktionsanfänge	分析与线性代数	归纳起始步骤	Induktionsanfanges|Induktionsanfangs	der
@@ -1619,7 +1619,7 @@ Blockkommentar	Blockkommentare	编程	块注释	Blockkommentars	der
 Zeilenkommentar	Zeilenkommentare	编程	行注释	Zeilenkommentars	der
 Kontrollstruktur	Kontrollstrukturen	编程	控制结构		die
 Fallunterscheidung	Fallunterscheidungen	编程	分情况讨论；条件分支		die
-Bedingung	Bedingungen	编程	条件		die
+Bedingung	Bedingungen	编程	条件（für）		die
 Schleifenbedingung	Schleifenbedingungen	编程	循环条件	Schleifen-Bedingung|Schleifen-Bedingungen	die
 Schleifenrumpf	Schleifenrümpfe	编程	循环体	Schleifenrumpfes|Schleifenrumpfs	der
 Schleifendurchlauf	Schleifendurchläufe	编程	一次循环，循环迭代	Schleifendurchlaufs	der
@@ -1657,7 +1657,7 @@ Eingabe	Eingaben	编程	输入		die
 Standardausgabe	Standardausgaben	编程	标准输出		die
 Standardeingabe	Standardeingaben	编程	标准输入	Standard-Eingabe|Standard-Eingaben	die
 Formatierung	Formatierungen	编程	格式化，排版		die
-Umwandlung	Umwandlungen	编程	转换		die
+Umwandlung	Umwandlungen	编程	转换（in）		die
 Vergleichsoperator	Vergleichsoperatoren	编程	比较运算符	Vergleichsoperators	der
 Schiebeoperator	Schiebeoperatoren	编程	移位运算符	Schiebeoperators|Schiebe-Operator|Schiebe-Operatoren|Schiebe-Operators	der
 Divisionsrest	Divisionsreste	编程	余数	Divisionsrests|Divisionsrestes|Divisions-Rest|Divisions-Resten|Divisions-Restes|Divisions-Rests|Divisions-Reste	der
@@ -1789,7 +1789,7 @@ Winkelfunktion	Winkelfunktionen	分析	三角函数		die
 Additionstheorem	Additionstheoreme	分析	（三角函数的）和角公式，加法定理	Additionstheorems	das
 Binomialkoeffizient	Binomialkoeffizienten	分析	二项式系数		der
 Fakultät	Fakultäten	分析	阶乘；学院（大学）		die
-Beschränkung	Beschränkungen	分析	限制，约束		die
+Beschränkung	Beschränkungen	分析	限制，约束（auf）		die
 Supremum	Suprema	分析	上确界，最小上界	Supremums	das
 Infimum	Infima	分析	下确界，最大下界	Infimums	das
 Maximum	Maxima	分析	最大值，极大值	Maximums	das
@@ -1871,7 +1871,7 @@ Widerspruch	Widersprüche	分析	矛盾	Widerspruches|Widerspruchs	der
 Widerspruchsbeweis	Widerspruchsbeweise	分析	反证法	Widerspruchsbeweises	der
 Gegenbeispiel	Gegenbeispiele	分析	反例	Gegenbeispieles|Gegenbeispiels	das
 Behauptung	Behauptungen	分析	命题，断言，待证结论		die
-Voraussetzung	Voraussetzungen	分析	前提，假设，先决条件		die
+Voraussetzung	Voraussetzungen	分析	前提，假设，先决条件（für）		die
 Annahme	Annahmen	分析	假设；接受		die
 Aussage	Aussagen	分析	命题；陈述		die
 Folgerung	Folgerungen	分析	推论，结论		die
@@ -1888,7 +1888,7 @@ Intervall	Intervalle	分析	区间；间隔	Intervalls	das
 Teilintervall	Teilintervalle	分析	子区间	Teilintervalls	das
 Randpunkt	Randpunkte	分析	边界点，端点	Randpunktes|Randpunkts	der
 Rand	Ränder	分析	边界；边缘	Rands|Randes	der
-Abstand	Abstände	分析	距离，间隔	Abstands|Abstandes	der
+Abstand	Abstände	分析	距离，间隔（zu，von）	Abstands|Abstandes	der
 Summenzeichen	Summenzeichen	分析	求和符号	Summenzeichens	das
 Produktzeichen	Produktzeichen	分析	连乘符号	Produktzeichens	das
 Teleskopsumme	Teleskopsummen	分析	裂项相消和		die
@@ -1931,7 +1931,7 @@ Kreis	Kreise	分析	圆；回路	Kreises	der
 Ellipse	Ellipsen	分析	椭圆		die
 Parabel	Parabeln	分析	抛物线		die
 Hyperbel	Hyperbeln	分析	双曲线		die
-Proportionalität	Proportionalitäten	分析	比例关系		die
+Proportionalität	Proportionalitäten	分析	比例关系（zu）		die
 Proportionalitätsfaktor	Proportionalitätsfaktoren	分析	比例系数	Proportionalitätsfaktors	der
 Gleichheitszeichen	Gleichheitszeichen	分析	等号	Gleichheitszeichens	das
 Term	Terme	分析	项，式子	Terms	der
@@ -2026,7 +2026,7 @@ Singulärwertzerlegung	Singulärwertzerlegungen	线性代数	奇异值分解（S
 Eigenwertzerlegung	Eigenwertzerlegungen	线性代数	特征值分解		die
 QR-Zerlegung	QR-Zerlegungen	线性代数	QR 分解		die
 LR-Zerlegung	LR-Zerlegungen	线性代数	LU 分解（德语文献记作 LR）		die
-Zerlegung	Zerlegungen	线性代数	分解；划分		die
+Zerlegung	Zerlegungen	线性代数	分解（in）；划分		die
 Diagonalisierung	Diagonalisierungen	线性代数	对角化		die
 Diagonalisierbarkeit	-	线性代数	可对角化性		die
 Diagonalgestalt	Diagonalgestalten	线性代数	对角形		die
@@ -3077,10 +3077,10 @@ Aufgabenstellung	Aufgabenstellungen	学术德语	题目要求，题目表述		di
 Übungsaufgabe	Übungsaufgaben	学术德语	练习题		die
 Prüfungsaufgabe	Prüfungsaufgaben	学术德语	考试题		die
 Angabe	Angaben	学术德语	题目，题面（奥地利和南德用法）；数据，说明		die
-Hinweis	Hinweise	学术德语	提示，说明	Hinweises	der
+Hinweis	Hinweise	学术德语	提示，说明（auf）	Hinweises	der
 Anmerkung	Anmerkungen	学术德语	注，备注		die
 Bemerkung	Bemerkungen	学术德语	注记，备注		die
-Beispiel	Beispiele	学术德语	例子，例题	Beispieles|Beispiels	das
+Beispiel	Beispiele	学术德语	例子，例题（für）	Beispieles|Beispiels	das
 Ergebnis	Ergebnisse	学术德语	结果	Ergebnisses	das
 Zwischenergebnis	Zwischenergebnisse	学术德语	中间结果	Zwischenergebnisses	das
 Endergebnis	Endergebnisse	学术德语	最终结果	Endergebnisses	das
@@ -3120,16 +3120,16 @@ Bedeutung	Bedeutungen	学术德语	意义，含义；重要性		die
 Eigenschaft	Eigenschaften	学术德语	性质，特性		die
 Verhalten	-	学术德语	行为，特性	Verhaltens	das
 Verlauf	Verläufe	学术德语	走势，变化过程；曲线形状	Verlaufs|Verlaufes	der
-Zusammenhang	Zusammenhänge	学术德语	关系，联系；上下文	Zusammenhanges|Zusammenhangs	der
-Abhängigkeit	Abhängigkeiten	学术德语	依赖关系，相关性		die
-Beziehung	Beziehungen	学术德语	关系，关系式		die
-Verhältnis	Verhältnisse	学术德语	比值；关系	Verhältnisses	das
-Unterschied	Unterschiede	学术德语	差别	Unterschiedes|Unterschieds	der
-Vergleich	Vergleiche	学术德语	比较	Vergleichs|Vergleiches	der
-Einfluss	Einflüsse	学术德语	影响	Einflusses	der
-Auswirkung	Auswirkungen	学术德语	影响，后果		die
-Ursache	Ursachen	学术德语	原因		die
-Wirkung	Wirkungen	学术德语	作用，效果		die
+Zusammenhang	Zusammenhänge	学术德语	关系，联系（zwischen，mit）；上下文	Zusammenhanges|Zusammenhangs	der
+Abhängigkeit	Abhängigkeiten	学术德语	依赖关系，相关性（von）；in Abhängigkeit von：作为……的函数		die
+Beziehung	Beziehungen	学术德语	关系，关系式（zu，zwischen）		die
+Verhältnis	Verhältnisse	学术德语	比值（von A zu B：A 与 B 之比）；关系	Verhältnisses	das
+Unterschied	Unterschiede	学术德语	差别（zwischen：……之间，zu：与……）	Unterschiedes|Unterschieds	der
+Vergleich	Vergleiche	学术德语	比较（mit）	Vergleichs|Vergleiches	der
+Einfluss	Einflüsse	学术德语	影响（auf）	Einflusses	der
+Auswirkung	Auswirkungen	学术德语	影响，后果（auf）		die
+Ursache	Ursachen	学术德语	原因（für）		die
+Wirkung	Wirkungen	学术德语	作用，效果（auf）		die
 Vorteil	Vorteile	学术德语	优点	Vorteils|Vorteiles	der
 Nachteil	Nachteile	学术德语	缺点	Nachteils|Nachteiles	der
 Verfahren	Verfahren	学术德语	方法，过程	Verfahrens	das
@@ -3163,14 +3163,14 @@ Wert	Werte	学术德语	值；价值	Wertes|Werts	der
 Zahlenwert	Zahlenwerte	学术德语	数值	Zahlenwertes|Zahlenwerts	der
 Maßeinheit	Maßeinheiten	学术德语	计量单位		die
 Anzahl	Anzahlen	学术德语	个数，数量		die
-Anteil	Anteile	学术德语	份额，成分，分量	Anteils|Anteiles	der
+Anteil	Anteile	学术德语	份额，成分，分量（an）	Anteils|Anteiles	der
 Bereich	Bereiche	学术德语	区域，范围	Bereichs	der
 Richtung	Richtungen	学术德语	方向		die
 Reihenfolge	Reihenfolgen	学术德语	顺序		die
 Zeitpunkt	Zeitpunkte	学术德语	时刻	Zeitpunktes|Zeitpunkts	der
 Zeitraum	Zeiträume	学术德语	时间段	Zeitraums|Zeitraumes	der
 Schritt	Schritte	学术德语	步骤；步长	Schritts|Schrittes	der
-Übergang	Übergänge	学术德语	过渡，跃迁；结	Übergangs|Überganges	der
+Übergang	Übergänge	学术德语	过渡，跃迁（von … zu …）；结	Übergangs|Überganges	der
 Rahmen	Rahmen	学术德语	框架，范围；帧	Rahmens	der
 Aufbau	Aufbauten	学术德语	结构，构造；装置，搭建	Aufbaus|Aufbaues	der
 Funktionsweise	Funktionsweisen	学术德语	工作原理		die
@@ -3655,7 +3655,7 @@ Temperatursensor	Temperatursensoren	测量技术	温度传感器	Temperatursenso
 Kalibrierung	Kalibrierungen	测量技术	校准		die
 Eichung	Eichungen	测量技术	检定，法定计量校验		die
 Auflösung	Auflösungen	测量技术	分辨率；解出；溶解		die
-Empfindlichkeit	Empfindlichkeiten	测量技术	灵敏度		die
+Empfindlichkeit	Empfindlichkeiten	测量技术	灵敏度（gegenüber：对……）		die
 Genauigkeit	Genauigkeiten	测量技术	准确度，精度		die
 Präzision	Präzisionen	测量技术	精密度		die
 Reproduzierbarkeit	-	测量技术	可重复性，再现性		die
@@ -3696,9 +3696,9 @@ Reflexionsfaktor	Reflexionsfaktoren	高频技术	反射系数	Reflexionsfaktors	
 Transmissionsfaktor	Transmissionsfaktoren	高频技术	透射系数	Transmissionsfaktors	der
 Stehwellenverhältnis	Stehwellenverhältnisse	高频技术	驻波比	Stehwellenverhältnisses	das
 Welligkeitsfaktor	Welligkeitsfaktoren	高频技术	驻波比；纹波系数	Welligkeitsfaktors	der
-Smith-Diagramm	Smith-Diagramme	高频技术	史密斯圆图	Smith-Diagramms	das
+Smith-Diagramm	Smith-Diagramme	高频技术	史密斯圆图	Smith-Diagramms|Smith-Chart|Smith-Charts	das
 Streuparameter	Streuparameter	高频技术	散射参数，S 参数	Streuparameters	der
-Anpassung	Anpassungen	高频技术	匹配；适应		die
+Anpassung	Anpassungen	高频技术	匹配（an）；适应		die
 Impedanzanpassung	Impedanzanpassungen	高频技术	阻抗匹配		die
 Anpassnetzwerk	Anpassnetzwerke	高频技术	匹配网络	Anpassnetzwerks|Anpassnetzwerkes	das
 Fehlanpassung	Fehlanpassungen	高频技术	失配		die
@@ -4159,7 +4159,7 @@ Marke	Marken	课程基础词汇	标记，标号；品牌		die
 Position	Positionen	课程基础词汇	位置		die
 Sicherung	Sicherungen	课程基础词汇	保险丝，熔断器；保护，备份		die
 Zeit	Zeiten	课程基础词汇	时间		die
-Antwort	Antworten	课程基础词汇	回答；响应（系统）		die
+Antwort	Antworten	课程基础词汇	回答（auf）；响应（系统）		die
 Grundlage	Grundlagen	课程基础词汇	基础		die
 Ausführung	Ausführungen	课程基础词汇	执行；实施；型号；阐述		die
 Information	Informationen	课程基础词汇	信息		die
@@ -4192,14 +4192,14 @@ Text	Texte	课程基础词汇	文本	Textes|Texts	der
 Verarbeitung	Verarbeitungen	课程基础词汇	处理；加工		die
 Hardware	-	课程基础词汇	硬件		die
 Software	-	课程基础词汇	软件		die
-Grund	Gründe	课程基础词汇	原因，理由；底部，基础（im Grunde 基本上）	Grunds|Grundes	der
+Grund	Gründe	课程基础词汇	原因，理由（für）；底部，基础（im Grunde 基本上）	Grunds|Grundes	der
 Block	Blöcke	课程基础词汇	块；分块；模块	Blockes|Blocks	der
 Segment	Segmente	课程基础词汇	段；数码管的段	Segmentes|Segments	das
 Objekt	Objekte	课程基础词汇	对象，物体	Objektes|Objekts	das
 Start	Starts	课程基础词汇	开始，启动	Startes	der
 Verknüpfung	Verknüpfungen	课程基础词汇	运算，逻辑连接；关联		die
 Priorität	Prioritäten	课程基础词汇	优先级		die
-Zuordnung	Zuordnungen	课程基础词汇	对应关系，映射；分配		die
+Zuordnung	Zuordnungen	课程基础词汇	对应关系，映射；分配（zu）		die
 Beginn	-	课程基础词汇	开始	Beginnes|Beginns	der
 Wort	Wörter	课程基础词汇	单词；字（计算机中的机器字）	Wortes|Worts|Worte|Worten	das
 Begriff	Begriffe	课程基础词汇	概念，术语	Begriffs|Begriffes	der
@@ -4219,7 +4219,7 @@ Pin	Pins	课程基础词汇	引脚		der
 Änderung	Änderungen	课程基础词汇	变化，改变		die
 Betrieb	Betriebe	课程基础词汇	运行，工作状态；企业	Betriebes|Betriebs	der
 Symbol	Symbole	课程基础词汇	符号	Symbols	das
-Frage	Fragen	课程基础词汇	问题，提问		die
+Frage	Fragen	课程基础词汇	问题，提问（nach）		die
 Ablauf	Abläufe	课程基础词汇	过程，流程	Ablaufs|Ablaufes	der
 Festlegung	Festlegungen	课程基础词汇	规定，约定		die
 Übergabe	Übergaben	课程基础词汇	传递，移交		die
@@ -4241,19 +4241,19 @@ Einsatz	Einsätze	课程基础词汇	使用，投入	Einsatzes	der
 Eingriff	Eingriffe	课程基础词汇	干预，介入	Eingriffs|Eingriffes	der
 Einstellung	Einstellungen	课程基础词汇	设置，调节		die
 Entscheidung	Entscheidungen	课程基础词汇	决定，判定		die
-Erhöhung	Erhöhungen	课程基础词汇	提高，增大		die
-Verringerung	Verringerungen	课程基础词汇	减小，降低		die
+Erhöhung	Erhöhungen	课程基础词汇	提高，增大（um 表示增加的量，auf 表示增加到）		die
+Verringerung	Verringerungen	课程基础词汇	减小，降低（um 表示减少的量，auf 表示减小到）		die
 Vergrößerung	Vergrößerungen	课程基础词汇	放大，增大		die
 Verkleinerung	Verkleinerungen	课程基础词汇	缩小		die
-Zunahme	Zunahmen	课程基础词汇	增加		die
+Zunahme	Zunahmen	课程基础词汇	增加（um 表示增加的量）		die
 Abnahme	Abnahmen	课程基础词汇	减小；验收		die
 Veränderung	Veränderungen	课程基础词汇	变化		die
 Verbesserung	Verbesserungen	课程基础词汇	改进		die
 Erweiterung	Erweiterungen	课程基础词汇	扩展；扩分		die
 Ergänzung	Ergänzungen	课程基础词汇	补充		die
 Unterteilung	Unterteilungen	课程基础词汇	细分，划分		die
-Aufteilung	Aufteilungen	课程基础词汇	划分，分配		die
-Einteilung	Einteilungen	课程基础词汇	分类，划分		die
+Aufteilung	Aufteilungen	课程基础词汇	划分（in），分配（auf）		die
+Einteilung	Einteilungen	课程基础词汇	分类，划分（in）		die
 Anordnung	Anordnungen	课程基础词汇	排列，布置，装置		die
 Zusammensetzung	Zusammensetzungen	课程基础词汇	组成，构成		die
 Zusammenstellung	Zusammenstellungen	课程基础词汇	汇编，一览		die
@@ -4323,7 +4323,7 @@ Vorrang	-	课程基础词汇	优先	Vorranges|Vorrangs	der
 Vorstellung	Vorstellungen	课程基础词汇	想象，概念；介绍		die
 Zerfall	Zerfälle	课程基础词汇	衰变；分解	Zerfalls|Zerfalles	der
 Ziffernfolge	Ziffernfolgen	课程基础词汇	数字序列		die
-Zugriff	Zugriffe	课程基础词汇	访问，存取	Zugriffs|Zugriffes	der
+Zugriff	Zugriffe	课程基础词汇	访问，存取（auf）	Zugriffs|Zugriffes	der
 Zusammenspiel	-	课程基础词汇	相互配合	Zusammenspiels|Zusammenspieles	das
 Zweck	Zwecke	课程基础词汇	目的	Zweckes|Zwecks	der
 Eins	Einsen	课程基础词汇	一，逻辑 1		die
@@ -4332,7 +4332,7 @@ Hälfte	Hälften	课程基础词汇	一半		die
 Drittel	Drittel	课程基础词汇	三分之一	Drittels	das
 Prozent	Prozente	课程基础词汇	百分比	Prozents|Prozentes	das
 Prozentsatz	Prozentsätze	课程基础词汇	百分率	Prozentsatzes	der
-Maß	Maße	课程基础词汇	度量，尺寸；程度	Maßes	das
+Maß	Maße	课程基础词汇	度量（für），尺寸；程度	Maßes	das
 Maßstab	Maßstäbe	课程基础词汇	比例尺；标准	Maßstabes|Maßstabs	der
 schreiben	-	课程基础词汇	写，写作	schreibe|schreibst|schreibt|schrieb|schriebst|schrieben|schriebt|schreibest|schreibet|schriebe|schriebest|schriebet|schreibend|schreibende|schreibenden|schreibender|schreibendes|schreibendem|geschrieben|geschriebene|geschriebenen|geschriebener|geschriebenes|geschriebenem	
 lesen	-	课程基础词汇	读；读取	lese|liest|lest|las|last|lasen|lesest|leset|läse|läsest|läsen|läset|lies|lesend|lesende|lesenden|lesender|lesendes|lesendem|gelesen|gelesene|gelesenen|gelesener|gelesenes|gelesenem	
@@ -6292,7 +6292,7 @@ Zeitvorgabe	Zeitvorgaben	学术德语	规定时间		die
 Übungsmaterial	Übungsmaterialien	学术德语	练习材料	Übungsmaterials	das
 Zentralübungsaufgabe	Zentralübungsaufgaben	学术德语	大班习题课题目		die
 Überlappung	Überlappungen	学术德语	重叠，交叠		die
-Umrechnung	Umrechnungen	学术德语	换算		die
+Umrechnung	Umrechnungen	学术德语	换算（in）		die
 Zugabe	Zugaben	学术德语	添加；附加		die
 darstellbar	-	学术德语	可表示的	darstellbare|darstellbaren|darstellbarer|darstellbares|darstellbarem	
 abgedeckt	-	学术德语	被覆盖的	abgedeckte|abgedeckten|abgedeckter|abgedecktes|abgedecktem	
@@ -6903,16 +6903,16 @@ Periode	Perioden	课程基础词汇	周期		die
 Träger	Träger	课程基础词汇	载波；载体；梁	Trägers	der
 Störung	Störungen	课程基础词汇	干扰，扰动；故障		die
 Schätzung	Schätzungen	课程基础词汇	估计，估算		die
-Abweichung	Abweichungen	课程基础词汇	偏差，偏离		die
+Abweichung	Abweichungen	课程基础词汇	偏差，偏离（von）		die
 Korrektur	Korrekturen	课程基础词汇	修正，校正		die
 Hilfe	Hilfen	课程基础词汇	帮助；mit Hilfe 借助		die
-Reaktion	Reaktionen	课程基础词汇	反应，响应；反作用		die
+Reaktion	Reaktionen	课程基础词汇	反应，响应（auf）；反作用		die
 Verzerrung	Verzerrungen	课程基础词汇	失真，畸变		die
 Anregung	Anregungen	课程基础词汇	激励，激发；建议		die
 Synthese	Synthesen	课程基础词汇	综合；合成		die
 Summation	Summationen	课程基础词汇	求和		die
 Halbierung	Halbierungen	课程基础词汇	减半		die
-Verdopplung	Verdopplungen	课程基础词汇	加倍，翻倍		die
+Verdopplung	Verdopplungen	课程基础词汇	加倍，翻倍	Verdoppelung|Verdoppelungen	die
 Reduktion	Reduktionen	课程基础词汇	减少，降低；化简；（化学）还原		die
 Variante	Varianten	课程基础词汇	变体，不同形式		die
 Wirkungsgrad	Wirkungsgrade	课程基础词汇	效率	Wirkungsgrads|Wirkungsgrades	der
@@ -6936,11 +6936,11 @@ Zeitverzögerung	Zeitverzögerungen	课程基础词汇	时间延迟		die
 Rechenaufwand	-	课程基础词汇	计算量，运算开销	Rechenaufwands|Rechenaufwandes	der
 Rechenzeit	Rechenzeiten	课程基础词汇	计算时间		die
 Aufwand	Aufwände	学术德语	开销，投入，工作量	Aufwands|Aufwandes	der
-Anforderung	Anforderungen	学术德语	要求，需求		die
+Anforderung	Anforderungen	学术德语	要求，需求（an：对……）		die
 Ermittlung	Ermittlungen	学术德语	求出，确定，测定		die
 Vorgabe	Vorgaben	学术德语	给定值，规定，要求		die
 Berücksichtigung	Berücksichtigungen	学术德语	考虑，顾及		die
-Kenntnis	Kenntnisse	学术德语	知识，了解		die
+Kenntnis	Kenntnisse	学术德语	知识，了解（von）		die
 Durchführung	Durchführungen	学术德语	实施，执行；（电气）套管		die
 Umsetzung	Umsetzungen	学术德语	实现，实施；转换		die
 Bewertung	Bewertungen	学术德语	评价，评估；加权		die
@@ -8027,7 +8027,7 @@ Zeitdilatation	Zeitdilatationen	物理	时间膨胀		die
 Längenkontraktion	Längenkontraktionen	物理	长度收缩		die
 Inertialsystem	Inertialsysteme	物理	惯性系	Inertialsystems	das
 Ruhemasse	Ruhemassen	物理	静止质量		die
-Wechselwirkung	Wechselwirkungen	物理	相互作用		die
+Wechselwirkung	Wechselwirkungen	物理	相互作用（mit）		die
 Massendichte	Massendichten	物理	质量密度		die
 Emitterfolger	Emitterfolger	电路理论	射极跟随器，共集电极电路	Emitterfolgers	der
 Sourcefolger	Sourcefolger	电路理论	源极跟随器，共漏极电路	Sourcefolgers	der
@@ -8641,7 +8641,7 @@ Idealisierung	Idealisierungen	学术德语	理想化		die
 Normalfall	Normalfälle	学术德语	正常情况	Normalfalls|Normalfalles	der
 Regelfall	Regelfälle	学术德语	一般情况	Regelfalls|Regelfalles	der
 Ausnahmefall	Ausnahmefälle	学术德语	例外情况	Ausnahmefalls|Ausnahmefalles	der
-Übereinstimmung	Übereinstimmungen	学术德语	一致，吻合		die
+Übereinstimmung	Übereinstimmungen	学术德语	一致，吻合（mit）		die
 Abfall	Abfälle	学术德语	下降，跌落；废料	Abfalls|Abfalles	der
 Schwankung	Schwankungen	学术德语	波动		die
 Änderungsrate	Änderungsraten	学术德语	变化率		die
@@ -11703,7 +11703,7 @@ Abbruch	Abbrüche	编程	提前终止，异常中断退出	Abbruchs	der
 Übernahme	Übernahmen	数字技术	数据采样锁存		die
 Aufnahme	Aufnahmen	电路理论	吸收消耗；数据采集记录		die
 Option	Optionen	编程	命令行编译选项参数或可选配置项		die
-Schluss	Schlüsse	数学	推论；结束；闭合连接	Schlusses	der
+Schluss	Schlüsse	数学	推论（auf）；结束；闭合连接	Schlusses	der
 Kopie	Kopien	编程	副本拷贝		die
 Vermerk	Vermerke	课程基础词汇	备注说明，标记批注	Vermerks	der
 Mitschrift	Mitschriften	课程基础词汇	听课笔记		die
@@ -11983,7 +11983,7 @@ Nanosekunde	Nanosekunden	物理	纳秒（1 ns = 10⁻⁹ s）		die
 Pikosekunde	Pikosekunden	物理	皮秒（1 ps = 10⁻¹² s）		die
 Hundertstelsekunde	Hundertstelsekunden	物理	百分之一秒（10 ms）		die
 Informatik	-	计算机技术	计算机科学		die
-Fähigkeit	Fähigkeiten	学术德语	能力，性能属性		die
+Fähigkeit	Fähigkeiten	学术德语	能力，性能属性（zu）		die
 Variablensymbol	Variablensymbole	数学	变量符号	Variablensymbols	das
 Protokoll	Protokolle	通信	协议；实验记录，报告	Protokolls	das
 Energiebedarf	-	电能技术	能量需求	Energiebedarfs	der
@@ -12638,7 +12638,7 @@ Halbkreis	Halbkreise	数学	半圆	Halbkreises	der
 Viereck	Vierecke	数学	四边形	Vierecks|Viereckes	das
 Sphäre	Sphären	数学	球面		die
 Endpunkt	Endpunkte	数学	端点，终点	Endpunkts|Endpunktes	der
-Normierung	Normierungen	数学	归一化，单位化		die
+Normierung	Normierungen	数学	归一化（auf），单位化		die
 Spezialform	Spezialformen	数学	特殊形式		die
 Positivität	-	数学	正性，恒为正的性质		die
 Leibniz-Restabschätzung	Leibniz-Restabschätzungen	分析	莱布尼茨余项估计，用于交错级数		die
@@ -14794,7 +14794,7 @@ Verwechslung	Verwechslungen	学术德语	混淆，搞混		die
 Gefahr	Gefahren	学术德语	危险		die
 Risiko	Risiken	学术德语	风险	Risikos	das
 Schaden	Schäden	课程与技术	损坏，损失	Schadens	der
-Mangel	Mängel	学术德语	缺陷；缺乏	Mangels|Mängeln	der
+Mangel	Mängel	学术德语	缺陷；缺乏（an）	Mangels|Mängeln	der
 Preis	Preise	课程与技术	价格；代价	Preises|Preisen	der
 Gewinn	Gewinne	高频技术	（天线、放大器）增益；收益	Gewinnes|Gewinns|Gewinnen	der
 Messspitze	Messspitzen	测量技术	测量探针		die
@@ -15695,3 +15695,734 @@ ohne Beweis	-	数学	不加证明
 mit Begründung	-	学术德语	并说明理由		
 wahr oder falsch	-	学术德语	判断对错		
 Zutreffendes ankreuzen	-	学术德语	在符合的选项上打叉		
+Netz	Netze	课程基础词汇	网络；电网	Netzes|Netzen	das
+Grenze	Grenzen	课程基础词汇	界限，边界；极限		die
+Schutz	Schutze	电能技术	保护，防护	Schutzes|Schutzen	der
+Stärke	Stärken	物理	强度；优点		die
+Schwäche	Schwächen	学术德语	弱点，缺点		die
+Karte	Karten	课程基础词汇	卡，卡片；图，地图		die
+Zug	Züge	工程力学	拉，拉力；火车	Zuges|Zugs|Zügen	der
+Ausgleich	Ausgleiche	数学	补偿，平衡；拟合	Ausgleichs|Ausgleiches|Ausgleichen	der
+Kolben	Kolben	工程力学	活塞	Kolbens	der
+Faden	Fäden	工程力学	细线，绳	Fadens	der
+Nutzen	Nutzen	学术德语	用处，效益	Nutzens	der
+Suche	Suchen	计算机技术	搜索，查找（nach）		die
+Bedarf	Bedarfe	电能技术	需求（an）	Bedarfs|Bedarfes|Bedarfen	der
+Anstieg	Anstiege	数学	上升，增长；斜率	Anstiegs|Anstieges|Anstiegen	der
+Abstieg	Abstiege	数学	下降	Abstieges|Abstiegs|Abstiegen	der
+Abbau	Abbaue	学术德语	减少；拆除；分解	Abbaus|Abbaues|Abbauen	der
+Ausbau	Ausbauten	电能技术	扩建；拆下	Ausbaue|Ausbaus|Ausbaues|Ausbauen	der
+Umbau	Umbaue	电能技术	改建	Umbauten|Umbaues|Umbaus|Umbauen	der
+Ausfall	Ausfälle	电能技术	故障，失效；停电	Ausfalles|Ausfalls|Ausfällen	der
+Absatz	Absätze	学术德语	段落；（楼梯等的）台阶	Absatzes|Absätzen	der
+Aufsatz	Aufsätze	学术德语	文章；附件	Aufsatzes|Aufsätzen	der
+Ersatz	Ersätze	学术德语	替代，替代品	Ersatzes|Ersätzen	der
+Anlauf	Anläufe	电能技术	启动，起动	Anlaufs|Anlaufes|Anläufen	der
+Vorlauf	Vorläufe	控制工程	超前；（供暖）供水	Vorlaufs|Vorlaufes|Vorläufen	der
+Nachlauf	Nachläufe	控制工程	跟踪；（停机后的）惯性运转	Nachlaufs|Nachlaufes|Nachläufen	der
+Rücklauf	Rückläufe	高频技术	返回，回程；（供暖）回水	Rücklaufs|Rücklaufes|Rückläufen	der
+Einschluss	Einschlüsse	材料科学	夹杂物；约束，包含	Einschlusses|Einschlüssen	der
+Zusammenschluss	Zusammenschlüsse	电能技术	互联，联合	Zusammenschlusses|Zusammenschlüssen	der
+Verschluss	Verschlüsse	光子学	快门；封口	Verschlusses|Verschlüssen	der
+Zufluss	Zuflüsse	物理	流入，流入量	Zuflusses|Zuflüssen	der
+Abfluss	Abflüsse	物理	流出，流出量	Abflusses|Abflüssen	der
+Rückfluss	Rückflüsse	物理	回流	Rückflusses|Rückflüssen	der
+Schuss	Schüsse	工程力学	射击	Schusses|Schüssen	der
+Anstoß	Anstöße	工程力学	推动，触发	Anstoßes|Anstößen	der
+Einschnitt	Einschnitte	半导体物理	切口，凹口	Einschnitts|Einschnittes|Einschnitten	der
+Fortschritt	Fortschritte	学术德语	进步，进展	Fortschritts|Fortschrittes|Fortschritten	der
+Eintritt	Eintritte	学术德语	进入；（事件）发生	Eintrittes|Eintritts|Eintritten	der
+Austritt	Austritte	物理	出射，逸出；出口	Austritts|Austrittes|Austritten	der
+Zutritt	-	学术德语	进入，准入	Zutritts|Zutrittes	der
+Griff	Griffe	课程与技术	把手；抓握	Griffes|Griffs|Griffen	der
+Angriff	Angriffe	计算机技术	攻击；（力的）作用	Angriffes|Angriffs|Angriffen	der
+Umriss	Umrisse	学术德语	轮廓	Umrisses|Umrissen	der
+Grundriss	Grundrisse	课程与技术	平面图	Grundrisses|Grundrissen	der
+Schub	Schübe	工程力学	推力；剪切	Schubes|Schubs|Schüben	der
+Vorschub	Vorschübe	课程与技术	进给	Vorschubs|Vorschubes|Vorschüben	der
+Schwung	Schwünge	工程力学	惯性冲劲，动量	Schwunges|Schwungs|Schwüngen	der
+Band	Bänder	半导体物理	能带；带，带子；der Band（复数 Bände）：卷，册	Bande|Bandes|Bands|Bändern|Banden|Bände|Bänden	das
+Stand	Stände	学术德语	状态，水平；截至……的情况（Stand: …）；站立	Standes|Stands|Ständen	der
+Bestand	Bestände	学术德语	库存；存在	Bestandes|Bestands|Beständen	der
+Verstand	-	学术德语	理智，理解力	Verstands|Verstandes	der
+Rückstand	Rückstände	控制工程	落后，滞后；残留物	Rückstandes|Rückstands|Rückständen	der
+Gegenstand	Gegenstände	学术德语	物体；（讨论的）对象	Gegenstands|Gegenstandes|Gegenständen	der
+Gang	Gänge	工程力学	运转，进行；挡位；走廊	Gangs|Ganges|Gängen	der
+Zugang	Zugänge	学术德语	入口；访问权限（zu）	Zugangs|Zuganges|Zugängen	der
+Durchgang	Durchgänge	学术德语	通过；一轮（如循环的一遍）	Durchgangs|Durchganges|Durchgängen	der
+Umgang	Umgänge	学术德语	使用，处理（mit）	Umgangs|Umganges|Umgängen	der
+Rückgang	Rückgänge	学术德语	下降，减少	Rückgangs|Rückganges|Rückgängen	der
+Lauf	Läufe	计算机技术	运行，一次执行；进程，过程（im Laufe：在……过程中）；跑	Laufs|Laufes|Läufen	der
+Kauf	Käufe	学术德语	购买；in Kauf nehmen：接受（缺点）	Kaufes|Kaufs|Käufen	der
+Verkauf	Verkäufe	学术德语	出售	Verkaufes|Verkaufs|Verkäufen	der
+Aufenthalt	Aufenthalte	学术德语	停留，逗留	Aufenthalts|Aufenthaltes|Aufenthalten	der
+Gehalt	Gehalte	材料科学	含量；das Gehalt（复数 Gehälter）：工资	Gehalts|Gehaltes|Gehalten	der
+Erhalt	-	学术德语	收到；保持	Erhaltes|Erhalts	der
+Schlag	Schläge	工程力学	撞击，击；触电	Schlags|Schlages|Schlägen	der
+Aufschlag	Aufschläge	工程力学	落地撞击；附加值	Aufschlags|Aufschlages|Aufschlägen	der
+Anschlag	Anschläge	课程与技术	限位，止挡；按键	Anschlags|Anschlages|Anschlägen	der
+Vorschlag	Vorschläge	学术德语	建议	Vorschlages|Vorschlags|Vorschlägen	der
+Zuschlag	Zuschläge	学术德语	附加量；附加费	Zuschlages|Zuschlags|Zuschlägen	der
+Auftrag	Aufträge	学术德语	任务，委托；涂敷	Auftrages|Auftrags|Aufträgen	der
+Beitrag	Beiträge	学术德语	贡献（zu）；帖子，文章	Beitrags|Beitrages|Beiträgen	der
+Vertrag	Verträge	学术德语	合同	Vertrages|Vertrags|Verträgen	der
+Vortrag	Vorträge	学术德语	报告，讲演	Vortrags|Vortrages|Vorträgen	der
+Ertrag	Erträge	电能技术	产量，发电量；收益	Ertrags|Ertrages|Erträgen	der
+Rat	Räte	学术德语	建议；委员会（复数 Räte）	Rats|Rates|Räten	der
+Vorrat	Vorräte	学术德语	储备，库存	Vorrats|Vorrates|Vorräten	der
+Anschein	-	学术德语	表面印象，似乎	Anscheines|Anscheins	der
+Lärm	-	物理	噪声	Lärms|Lärmes	der
+Klang	Klänge	信号处理	声音，音色	Klangs|Klanges|Klängen	der
+Ton	Töne	信号处理	音，纯音	Tons|Tones|Tönen	der
+Ruf	Rufe	通信	呼叫；名声	Rufes|Rufs|Rufen	der
+Anruf	Anrufe	通信	来电，打电话	Anrufes|Anrufs|Anrufen	der
+Abruf	Abrufe	计算机技术	调用，提取（数据）	Abrufs|Abrufes|Abrufen	der
+Rückruf	Rückrufe	计算机技术	回调；回电	Rückrufes|Rückrufs|Rückrufen	der
+Blick	Blicke	学术德语	目光；auf einen Blick：一目了然	Blicks|Blickes|Blicken	der
+Einblick	Einblicke	学术德语	（初步）了解（in）	Einblicks|Einblickes|Einblicken	der
+Rückblick	Rückblicke	学术德语	回顾	Rückblicks|Rückblickes|Rückblicken	der
+Augenblick	Augenblicke	学术德语	瞬间，时刻	Augenblicks|Augenblickes|Augenblicken	der
+Heizung	Heizungen	电能技术	加热，供暖		die
+Ausweis	Ausweise	学术德语	证件	Ausweises|Ausweisen	der
+Kälte	-	物理	低温，冷		die
+Nähe	-	学术德语	附近；接近		die
+Weite	Weiten	数学	宽度，距离		die
+Enge	Engen	学术德语	狭窄		die
+Kürze	-	学术德语	短；in Kürze：简短地；不久		die
+Schräge	Schrägen	数学	斜面，倾斜		die
+Leere	-	学术德语	空，空无		die
+Fülle	Füllen	学术德语	大量，丰富		die
+Schärfe	Schärfen	信号处理	清晰度，锐度		die
+Vorlage	Vorlagen	学术德语	模板；提交		die
+Auflage	Auflagen	工程力学	支撑面；（书的）版次；规定		die
+Ablage	Ablagen	学术德语	存放，存档		die
+Zusage	Zusagen	学术德语	同意，承诺		die
+Absage	Absagen	学术德语	拒绝，取消		die
+Vergabe	Vergaben	学术德语	分配，授予		die
+Entnahme	Entnahmen	电能技术	取出，抽取		die
+Teilnahme	Teilnahmen	学术德语	参加（an）		die
+Pause	Pausen	学术德语	休息；停顿		die
+Bremse	Bremsen	工程力学	制动器，刹车		die
+Decke	Decken	工程力学	天花板；覆盖层		die
+Schule	Schulen	学术德语	学校		die
+Lücke	Lücken	学术德语	空隙；空缺，缺漏		die
+Hitze	Hitzen	物理	高温，热		die
+Platte	Platten	电磁场	平板，极板；硬盘		die
+Reise	Reisen	学术德语	旅行		die
+Abzweig	Abzweige	电能技术	支路，分支	Abzweigs|Abzweiges|Abzweigen	der
+Abzweigung	Abzweigungen	电能技术	分支，分岔		die
+Urteil	Urteile	学术德语	判断，评判	Urteils|Urteilen	das
+Vorhaben	Vorhaben	学术德语	计划，项目	Vorhabens	das
+Erkenntnis	Erkenntnisse	学术德语	认识，结论	Erkenntnissen	die
+Erlaubnis	Erlaubnisse	学术德语	许可	Erlaubnissen	die
+Geheimnis	Geheimnisse	计算机技术	秘密	Geheimnisses|Geheimnissen	das
+Bedürfnis	Bedürfnisse	学术德语	需要	Bedürfnisses|Bedürfnissen	das
+Spiel	Spiele	学术德语	游戏；比赛；（机械）间隙	Spiels|Spieles|Spielen	das
+Vertrieb	Vertriebe	学术德语	销售，发行	Vertriebs|Vertriebes|Vertrieben	der
+Brand	Brände	电能技术	火灾	Brandes|Brands|Bränden	der
+Fühler	Fühler	测量技术	探头，传感器	Fühlers|Fühlern	der
+Pflicht	Pflichten	学术德语	义务，必做		die
+Sicht	Sichten	学术德语	视线；视角（aus Sicht：从……角度看）		die
+Aussicht	Aussichten	学术德语	前景；视野		die
+Absicht	Absichten	学术德语	意图		die
+Rücksicht	Rücksichten	学术德语	顾及，考虑（auf）		die
+Draufsicht	Draufsichten	课程与技术	俯视图		die
+Seitenansicht	Seitenansichten	课程与技术	侧视图		die
+Vorderansicht	Vorderansichten	课程与技术	主视图，正视图		die
+Bericht	Berichte	学术德语	报告	Berichtes|Berichts|Berichten	der
+Unterricht	Unterrichte	学术德语	课，教学	Unterrichts|Unterrichtes|Unterrichten	der
+Verzicht	Verzichte	学术德语	放弃（auf）	Verzichtes|Verzichts|Verzichten	der
+Nachricht	Nachrichten	通信	消息，报文		die
+Abhilfe	Abhilfen	学术德语	补救办法		die
+Naht	Nähte	电能技术	接缝；焊缝	Nähten	die
+Fahrer	Fahrer	课程基础词汇	司机	Fahrers|Fahrern	der
+Halter	Halter	课程与技术	支架，夹持器	Halters|Haltern	der
+Geber	Geber	测量技术	编码器，传感器	Gebers|Gebern	der
+Leser	Leser	学术德语	读者；读取器	Lesers|Lesern	der
+Hersteller	Hersteller	学术德语	制造商	Herstellers|Herstellern	der
+Anwender	Anwender	学术德语	用户，使用者	Anwenders|Anwendern	der
+Nutzer	Nutzer	学术德语	用户	Nutzers|Nutzern	der
+Betreiber	Betreiber	电能技术	运营商	Betreibers|Betreibern	der
+Kunde	Kunden	学术德语	客户		der
+Lieferant	Lieferanten	学术德语	供应商		der
+Lieferung	Lieferungen	学术德语	供货，交付		die
+Bestellung	Bestellungen	学术德语	订购，订单		die
+Gebrauch	Gebräuche	学术德语	使用	Gebrauchs|Gebrauches|Gebräuchen	der
+Missbrauch	Missbräuche	计算机技术	滥用	Missbrauchs|Missbrauches|Missbräuchen	der
+Schmutz	-	材料科学	污物	Schmutzes	der
+Schlitz	Schlitze	电磁场	缝，槽	Schlitzes|Schlitzen	der
+Blitz	Blitze	电能技术	闪电	Blitzes|Blitzen	der
+Hub	Hübe	工程力学	行程，冲程；（网络）集线器	Hubs|Hubes|Hüben	der
+Boden	Böden	物理	地面；底部	Bodens	der
+Ofen	Öfen	课程与技术	炉	Ofens	der
+Haken	Haken	学术德语	钩；对勾	Hakens	der
+Zapfen	Zapfen	工程力学	轴颈，销	Zapfens	der
+Bolzen	Bolzen	工程力学	螺栓，销	Bolzens	der
+Riemen	Riemen	工程力学	皮带	Riemens	der
+Graben	Gräben	半导体物理	沟槽	Grabens	der
+Wagen	Wagen	工程力学	小车；汽车	Wagens	der
+Regen	Regen	课程基础词汇	雨	Regens	der
+Streifen	Streifen	光子学	条纹；条带	Streifens	der
+Reifen	Reifen	工程力学	轮胎	Reifens	der
+Tropfen	Tropfen	物理	液滴	Tropfens	der
+Haufen	Haufen	学术德语	堆；大量	Haufens	der
+Posten	Posten	学术德语	（清单的）项目	Postens	der
+Eindruck	Eindrücke	学术德语	印象	Eindrucks|Eindruckes|Eindrücken	der
+Reiz	Reize	医学技术	刺激	Reizes|Reizen	der
+Bitte	Bitten	学术德语	请求		die
+Sperre	Sperren	计算机技术	锁；封锁，阻断		die
+Säge	Sägen	课程与技术	锯		die
+Falle	Fallen	半导体物理	陷阱（能级）；圈套		die
+Stütze	Stützen	工程力学	支撑		die
+Spitze	Spitzen	电磁场	尖端；峰值；最前面		die
+Weise	Weisen	学术德语	方式，方法		die
+Vermögen	Vermögen	学术德语	能力；财产	Vermögens	das
+Wissen	-	学术德语	知识	Wissens	das
+Sieb	Siebe	电路理论	滤波器；筛	Siebs|Siebes|Sieben	das
+Fahrt	Fahrten	工程力学	行驶，行程		die
+Tat	Taten	学术德语	行动；in der Tat：确实		die
+Sitz	Sitze	学术德语	座位；所在地；（配合）定位	Sitzes|Sitzen	der
+Besitz	Besitze	学术德语	拥有，财产	Besitzes|Besitzen	der
+Verstoß	Verstöße	学术德语	违反（gegen）	Verstoßes|Verstößen	der
+Universität	Universitäten	学术德语	大学		die
+Professur	Professuren	学术德语	教授职位，教席		die
+Datum	Daten	学术德语	日期；（单个）数据	Datums	das
+Minute	Minuten	物理	分钟		die
+Farbe	Farben	课程基础词汇	颜色；颜料		die
+Vorname	Vornamen	课程基础词汇	名	Vornamens	der
+Nachname	Nachnamen	课程基础词汇	姓	Nachnamens	der
+Uhrzeit	Uhrzeiten	课程基础词汇	（钟点）时间		die
+Nummer	Nummern	课程基础词汇	号码，编号		die
+Jahr	Jahre	课程基础词汇	年	Jahres|Jahrs|Jahren	das
+Jahrzehnt	Jahrzehnte	课程基础词汇	十年	Jahrzehnts|Jahrzehntes|Jahrzehnten	das
+Jahreszahl	Jahreszahlen	课程基础词汇	年份		die
+Monat	Monate	课程基础词汇	月，月份	Monates|Monats|Monaten	der
+Woche	Wochen	课程基础词汇	周，星期		die
+Wochentag	Wochentage	课程基础词汇	星期几；工作日	Wochentags|Wochentages|Wochentagen	der
+Tag	Tage	课程基础词汇	天，日；白天	Tages|Tags|Tagen	der
+Abend	Abende	课程基础词汇	晚上	Abends|Abenden	der
+Stunde	Stunden	物理	小时；课时		die
+Mitternacht	Mitternächte	课程基础词汇	午夜	Mitternächten	die
+Serie	Serien	数学	系列；一组		die
+Wandel	Wandel	学术德语	变化，转变	Wandels|Wandeln	der
+Ideal	Ideale	线性代数	理想（环论）；理想，典范	Ideals|Ideales|Idealen	das
+Thema	Themen	学术德语	主题，题目	Themata|Themas	das
+Themenbereich	Themenbereiche	学术德语	主题范围	Themenbereichs|Themenbereiches|Themenbereichen	der
+Kreuz	Kreuze	学术德语	叉，十字；打叉标记	Kreuzes|Kreuzen	das
+Wechsel	Wechsel	学术德语	变换，更换，交替	Wechsels|Wechseln	der
+Termin	Termine	学术德语	日期，约定时间	Termines|Termins|Terminen	der
+Erfolg	Erfolge	学术德语	成功	Erfolges|Erfolgs|Erfolgen	der
+Misserfolg	Misserfolge	学术德语	失败	Misserfolges|Misserfolgs|Misserfolgen	der
+Note	Noten	学术德语	成绩，分数；音符		die
+Alternative	Alternativen	学术德语	另一种选择，替代方案		die
+Nomenklatur	Nomenklaturen	学术德语	命名法，符号表		die
+Art	Arten	学术德语	种类；方式		die
+Person	Personen	课程基础词汇	人		die
+Mensch	Menschen	课程基础词汇	人，人类		der
+Erinnerung	Erinnerungen	学术德语	提醒，回顾；记忆（an）		die
+Wörterbuch	Wörterbücher	学术德语	词典；字典（数据结构）	Wörterbuches|Wörterbuchs|Wörterbüchern	das
+Muttersprache	Muttersprachen	学术德语	母语		die
+Buch	Bücher	学术德语	书	Buchs|Buches|Büchern	das
+Lehrbuch	Lehrbücher	学术德语	教科书	Lehrbuchs|Lehrbuches|Lehrbüchern	das
+Recht	Rechte	学术德语	权利；法律	Rechtes|Rechts|Rechten	das
+Verknüpfungspunkt	Verknüpfungspunkte	计算机技术	连接点，汇合点	Verknüpfungspunktes|Verknüpfungspunkts|Verknüpfungspunkten	der
+Alphabet	Alphabete	计算机技术	字母表	Alphabets|Alphabetes|Alphabeten	das
+Welt	Welten	课程基础词汇	世界		die
+Fahrzeug	Fahrzeuge	工程力学	车辆	Fahrzeugs|Fahrzeuges|Fahrzeugen	das
+Auto	Autos	课程基础词汇	汽车		das
+Automobil	Automobile	课程基础词汇	汽车	Automobils|Automobilen	das
+Organisation	Organisationen	学术德语	组织		die
+Tier	Tiere	课程基础词汇	动物	Tiers|Tieres|Tieren	das
+Schema	Schemas	学术德语	示意图，图式；模式	Schemata|Schemen	das
+Behandlung	Behandlungen	学术德语	处理；（医学）治疗		die
+Situation	Situationen	学术德语	情况		die
+Idee	Ideen	学术德语	想法，思路		die
+Feiertag	Feiertage	学术德语	节假日	Feiertages|Feiertags|Feiertagen	der
+Veranstaltung	Veranstaltungen	学术德语	课程，活动		die
+Vorwort	Vorworte	学术德语	前言	Vorwörter|Vorwortes|Vorworts|Vorworten|Vorwörtern	das
+Notiz	Notizen	学术德语	笔记		die
+Transfer	Transfers	学术德语	转移；知识迁移		der
+Parallele	Parallelen	数学	平行线；相似之处		die
+Phänomen	Phänomene	物理	现象	Phänomens|Phänomenen	das
+Motivation	Motivationen	学术德语	动机，引入说明		die
+Ding	Dinge	学术德语	东西，事物	Dinger|Dings|Dinges|Dingen|Dingern	das
+Knopf	Knöpfe	课程与技术	按钮，旋钮	Knopfes|Knopfs|Knöpfen	der
+Personal	-	学术德语	员工，人员	Personals	das
+Leben	Leben	课程基础词汇	生命；生活	Lebens	das
+Population	Populationen	概率论	总体；种群		die
+Ball	Bälle	课程基础词汇	球	Balles|Balls|Bällen	der
+Papier	Papiere	学术德语	纸；文件	Papieres|Papiers|Papieren	das
+Archiv	Archive	计算机技术	归档文件，档案	Archivs|Archiven	das
+Student	Studenten	学术德语	大学生		der
+Studentin	Studentinnen	学术德语	女大学生		die
+Arbeitsplatz	Arbeitsplätze	学术德语	工作位；工作岗位	Arbeitsplatzes|Arbeitsplätzen	der
+Herausforderung	Herausforderungen	学术德语	挑战		die
+Harmonische	Harmonischen	信号处理	谐波，谐波分量		die
+Kästchen	Kästchen	学术德语	小方框，方格	Kästchens	das
+Video	Videos	课程基础词汇	视频		das
+Gebäude	Gebäude	课程基础词汇	建筑物	Gebäudes|Gebäuden	das
+Webseite	Webseiten	计算机技术	网页		die
+Partition	Partitionen	数学	划分；（硬盘）分区		die
+Teilnehmer	Teilnehmer	通信	用户，终端；参加者	Teilnehmers|Teilnehmern	der
+Teilnehmerin	Teilnehmerinnen	学术德语	（女）参加者		die
+Teilnehmerzahl	Teilnehmerzahlen	学术德语	参加人数		die
+Kurs	Kurse	学术德语	课程；航向；行情	Kurses|Kursen	der
+Unterstützung	Unterstützungen	学术德语	支持，帮助		die
+Qualität	Qualitäten	学术德语	质量，品质		die
+Chance	Chancen	概率论	机会，可能性		die
+Milliarde	Milliarden	数学	十亿		die
+Billion	Billionen	数学	万亿（英语 trillion）		die
+Billiarde	Billiarden	数学	千万亿		die
+Trillion	Trillionen	数学	10 的 18 次方（英语 quintillion）		die
+Euro	Euros	课程基础词汇	欧元		der
+Kopf	Köpfe	课程基础词汇	头；（表格、函数的）头部	Kopfs|Kopfes|Köpfen	der
+Neustart	Neustarts	计算机技术	重新启动		der
+Status	Status	计算机技术	状态		der
+Weiche	Weichen	通信	分频器；道岔		die
+Absicherung	Absicherungen	电能技术	保护，加装保险		die
+Markt	Märkte	学术德语	市场	Marktes|Markts|Märkten	der
+Artikel	Artikel	学术德语	文章；商品；（语法）冠词	Artikels|Artikeln	der
+Mathematiker	Mathematiker	数学	数学家	Mathematikers|Mathematikern	der
+Physiker	Physiker	物理	物理学家	Physikers|Physikern	der
+Chemiker	Chemiker	材料科学	化学家	Chemikers|Chemikern	der
+Ingenieur	Ingenieure	学术德语	工程师	Ingenieurs|Ingenieuren	der
+Ingenieurin	Ingenieurinnen	学术德语	女工程师		die
+Ingenieurwissenschaft	Ingenieurwissenschaften	学术德语	工程科学		die
+Naturwissenschaftler	Naturwissenschaftler	学术德语	自然科学家	Naturwissenschaftlers|Naturwissenschaftlern	der
+Erfinder	Erfinder	学术德语	发明者	Erfinders|Erfindern	der
+Konstrukteur	Konstrukteure	课程与技术	设计师，机械设计工程师	Konstrukteurs|Konstrukteuren	der
+Entwickler	Entwickler	微电子	显影剂；开发人员	Entwicklers|Entwicklern	der
+Kollege	Kollegen	学术德语	同事		der
+Anwesenheit	-	学术德语	出席；存在		die
+Schlagwort	Schlagwörter	学术德语	关键词，标签	Schlagworte|Schlagworts|Schlagwortes|Schlagwörtern|Schlagworten	das
+Ampel	Ampeln	数字技术	红绿灯，交通信号灯		die
+Mobiltelefon	Mobiltelefone	通信	手机	Mobiltelefons|Mobiltelefonen	das
+Telefon	Telefone	通信	电话	Telefons|Telefonen	das
+Anfrage	Anfragen	计算机技术	请求，查询		die
+Abfrage	Abfragen	计算机技术	查询；条件判断		die
+Scheibe	Scheiben	工程力学	圆盘；薄片；玻璃板		die
+Luft	Lüfte	物理	空气	Lüften	die
+Wasser	Wasser	物理	水	Wässer|Wassers|Wassern|Wässern	das
+Projekt	Projekte	学术德语	项目	Projektes|Projekts|Projekten	das
+Liter	Liter	物理	升	Liters|Litern	der
+Umsatz	Umsätze	材料科学	转化；营业额	Umsatzes|Umsätzen	der
+Beschäftigung	Beschäftigungen	学术德语	从事，研究（mit）；就业		die
+Stimme	Stimmen	信号处理	声音，嗓音；票		die
+Stück	Stücke	学术德语	块，段；件，个	Stücks|Stückes|Stücken	das
+Teilstück	Teilstücke	学术德语	一段，部分	Teilstücks|Teilstückes|Teilstücken	das
+Drucker	Drucker	计算机技术	打印机	Druckers|Druckern	der
+Textfeld	Textfelder	计算机技术	文本框	Textfeldes|Textfelds|Textfeldern	das
+Rolltreppe	Rolltreppen	数字技术	自动扶梯		die
+Treppe	Treppen	课程基础词汇	楼梯		die
+Fahrstuhl	Fahrstühle	数字技术	电梯	Fahrstuhls|Fahrstuhles|Fahrstühlen	der
+Aufzug	Aufzüge	数字技术	电梯	Aufzugs|Aufzuges|Aufzügen	der
+Firma	Firmen	学术德语	公司		die
+Unternehmen	Unternehmen	学术德语	企业	Unternehmens	das
+Reduzierung	Reduzierungen	学术德语	减少，降低		die
+Abwandlung	Abwandlungen	学术德语	变形，改动后的版本		die
+Maus	Mäuse	计算机技术	鼠标；老鼠	Mäusen	die
+Herausgeber	Herausgeber	学术德语	编者，出版者	Herausgebers|Herausgebern	der
+Verlag	Verlage	学术德语	出版社	Verläge|Verlages|Verlags|Verlagen|Verlägen	der
+Treffen	Treffen	学术德语	会面	Treffens	das
+Wetter	Wetter	课程基础词汇	天气	Wetters|Wettern	das
+Wetterlage	Wetterlagen	课程基础词汇	天气状况		die
+Medium	Medien	物理	介质；媒体	Media|Mediums	das
+Nutzung	Nutzungen	学术德语	使用，利用		die
+Benutzung	Benutzungen	学术德语	使用		die
+Belehrung	Belehrungen	学术德语	告知，须知		die
+Strich	Striche	学术德语	线，横线；撇号（f Strich：f 撇，导数）	Strichs|Striches|Strichen	der
+Ankündigung	Ankündigungen	学术德语	通知，预告		die
+Hand	Hände	课程基础词汇	手；von Hand：手工	Händen	die
+Aussehen	-	学术德语	外观	Aussehens	das
+Nachbarschaft	Nachbarschaften	数学	邻域；邻近		die
+Nachbar	Nachbarn	数学	邻居，相邻元素	Nachbars	der
+Geschichte	Geschichten	学术德语	历史；故事		die
+Original	Originale	学术德语	原件，原始信号	Originals|Originalen	das
+Alarm	Alarme	数字技术	警报	Alarmes|Alarms|Alarmen	der
+Institut	Institute	学术德语	研究所	Institutes|Instituts|Instituten	das
+Natur	Naturen	课程基础词汇	自然；性质		die
+Anstrengung	Anstrengungen	学术德语	努力		die
+Realität	Realitäten	学术德语	现实		die
+Alltag	Alltage	学术德语	日常生活	Alltags|Alltages|Alltagen	der
+Erfüllung	Erfüllungen	学术德语	满足；完成		die
+Spirale	Spiralen	数学	螺线；螺旋		die
+Exkurs	Exkurse	学术德语	补充内容，题外说明	Exkurses|Exkursen	der
+Besitzer	Besitzer	学术德语	所有者	Besitzers|Besitzern	der
+Schriftart	Schriftarten	学术德语	字体		die
+Schrift	Schriften	学术德语	字体；文字		die
+Spaß	Späße	课程基础词汇	乐趣	Spaßes|Späßen	der
+Gruppenmitglied	Gruppenmitglieder	学术德语	组员	Gruppenmitgliedes|Gruppenmitglieds|Gruppenmitgliedern	das
+Mitglied	Mitglieder	学术德语	成员	Mitgliedes|Mitglieds|Mitgliedern	das
+Echo	Echos	信号处理	回波，回声		das
+Schnee	-	课程基础词汇	雪	Schnees	der
+Geometrie	Geometrien	数学	几何；几何形状		die
+Hinsicht	Hinsichten	学术德语	方面（in dieser Hinsicht：在这方面）		die
+Fokus	Fokusse	光子学	焦点；重点	Fokussen	der
+Vorfeld	Vorfelder	学术德语	im Vorfeld：事先	Vorfelds|Vorfeldes|Vorfeldern	das
+Meldung	Meldungen	计算机技术	消息，提示；报告		die
+Region	Regionen	学术德语	区域		die
+Austausch	Austausche	学术德语	交换；更换	Austausches|Austauschs|Austauschen	der
+Disziplin	Disziplinen	学术德语	学科；纪律		die
+Weiterentwicklung	Weiterentwicklungen	学术德语	进一步发展		die
+Gedanke	Gedanken	学术德语	想法，思想	Gedankens	der
+Auseinandersetzung	Auseinandersetzungen	学术德语	深入探讨（mit）；争论		die
+Zentrale	Zentralen	通信	中心，总站		die
+Interesse	Interessen	学术德语	兴趣（an）；利益	Interesses	das
+Ausmaß	Ausmaße	学术德语	程度，规模	Ausmaßes|Ausmaßen	das
+Entstehung	Entstehungen	学术德语	产生，形成		die
+Innenseite	Innenseiten	课程基础词汇	内侧		die
+Außenseite	Außenseiten	课程基础词汇	外侧		die
+Oberseite	Oberseiten	微电子	上表面，正面		die
+Unterseite	Unterseiten	微电子	下表面，背面		die
+Zahlenangabe	Zahlenangaben	学术德语	数值说明		die
+Verrechnung	Verrechnungen	数学	（用运算）合并，结合计算		die
+Verbreitung	Verbreitungen	学术德语	传播，普及		die
+Erscheinung	Erscheinungen	物理	现象；出版		die
+Berechtigung	Berechtigungen	计算机技术	权限；合理性		die
+Vertreter	Vertreter	线性代数	代表元；代表	Vertreters|Vertretern	der
+Gebilde	Gebilde	学术德语	结构，形成物	Gebildes|Gebilden	das
+Vergangenheit	Vergangenheiten	学术德语	过去		die
+Zukunft	Zukünfte	学术德语	将来	Zukünften	die
+Gegenwart	-	学术德语	现在；存在（in Gegenwart：在……存在时）		die
+Überwindung	Überwindungen	物理	克服		die
+Arbeitsschritt	Arbeitsschritte	学术德语	工作步骤	Arbeitsschritts|Arbeitsschrittes|Arbeitsschritten	der
+Abbild	Abbilder	数学	像；映像	Abbilds|Abbildes|Abbildern	das
+Stern	Sterne	物理	恒星；星形；星号	Sterns|Sternes|Sternen	der
+Betonung	Betonungen	学术德语	强调		die
+Gehirn	Gehirne	医学技术	大脑	Gehirns|Gehirnes|Gehirnen	das
+Glocke	Glocken	课程基础词汇	钟，铃；（分布的）钟形		die
+Präsentation	Präsentationen	学术德语	展示，演示		die
+Trend	Trends	概率论	趋势		der
+Maschine	Maschinen	电能技术	机器；电机		die
+Stellung	Stellungen	学术德语	位置；立场		die
+Mechanismus	Mechanismen	学术德语	机制，机构		der
+Rate	Raten	物理	速率，比率		die
+Unempfindlichkeit	Unempfindlichkeiten	测量技术	不敏感性，抗扰性		die
+Ähnlichkeit	Ähnlichkeiten	数学	相似，相似性		die
+Klick	Klicks	计算机技术	点击		der
+Besuch	Besuche	学术德语	访问，参加	Besuchs|Besuches|Besuchen	der
+Anspruch	Ansprüche	学术德语	要求；权利（auf）；in Anspruch nehmen：占用	Anspruches|Anspruchs|Ansprüchen	der
+Stundenplan	Stundenpläne	学术德语	课程表	Stundenplans|Stundenplanes|Stundenplänen	der
+Wunsch	Wünsche	学术德语	愿望，要求	Wunsches|Wunschs|Wünschen	der
+Verdacht	Verdachte	学术德语	怀疑	Verdächte|Verdachtes|Verdachts|Verdachten|Verdächten	der
+Menü	Menüs	计算机技术	菜单		das
+Auflistung	Auflistungen	学术德语	列表，列举		die
+Gleis	Gleise	工程力学	轨道	Gleises|Gleisen	das
+Transport	Transporte	学术德语	运输，输运	Transports|Transportes|Transporten	der
+Anbindung	Anbindungen	通信	接入，连接		die
+Bau	-	课程与技术	建造；结构	Baues|Baus	der
+Anschauung	Anschauungen	学术德语	直观，观念		die
+Wohnung	Wohnungen	课程基础词汇	住房		die
+Haus	Häuser	课程基础词汇	房屋；nach Hause：回家	Hauses|Häusern	das
+Straße	Straßen	课程基础词汇	街道，道路		die
+Stadt	Städte	课程基础词汇	城市	Städten	die
+Land	Länder	课程基础词汇	国家；陆地	Lande|Lands|Landes|Ländern|Landen	das
+Sprechweise	Sprechweisen	学术德语	说法，术语用法		die
+Zählung	Zählungen	数学	计数		die
+Aufforderung	Aufforderungen	学术德语	要求，提示		die
+Vereinheitlichung	Vereinheitlichungen	学术德语	统一		die
+Dokumentation	Dokumentationen	计算机技术	文档		die
+Dokument	Dokumente	计算机技术	文档，文件	Dokumentes|Dokuments|Dokumenten	das
+Standardisierung	Standardisierungen	通信	标准化		die
+Kürzel	Kürzel	学术德语	缩写，代号	Kürzels|Kürzeln	das
+Wartezeit	Wartezeiten	计算机技术	等待时间		die
+Handel	-	学术德语	贸易	Handels	der
+Knick	Knicke	数学	折点，拐角（不可导处）	Knicks|Knickes|Knicken	der
+Kategorie	Kategorien	学术德语	类别；范畴		die
+Detail	Details	学术德语	细节		das
+Großteil	Großteile	学术德语	大部分	Großteiles|Großteils|Großteilen	der
+Mehrheit	Mehrheiten	学术德语	多数		die
+Aufstellung	Aufstellungen	学术德语	列出，建立（方程）；安装，摆放		die
+Überwachung	Überwachungen	控制工程	监控，监视		die
+Umwelt	Umwelten	学术德语	环境		die
+Kamera	Kameras	光子学	相机，摄像头		die
+Flexibilität	-	学术德语	灵活性		die
+Fixierung	Fixierungen	微电子	固定		die
+Speicherkarte	Speicherkarten	计算机技术	存储卡		die
+Monitor	Monitore	计算机技术	显示器	Monitoren|Monitors	der
+Überführung	Überführungen	数学	转化，变换（in）		die
+Angebot	Angebote	学术德语	供给；报价	Angebots|Angebotes|Angeboten	das
+Tausch	Tausche	学术德语	交换	Täusche|Tauschs|Tausches|Tauschen|Täuschen	der
+Glück	-	概率论	运气	Glückes|Glücks	das
+Viertel	Viertel	数学	四分之一	Viertels|Vierteln	das
+Zimmer	Zimmer	课程基础词汇	房间	Zimmers|Zimmern	das
+Raumnummer	Raumnummern	学术德语	教室号，房间号		die
+Seminarraum	Seminarräume	学术德语	研讨室	Seminarraums|Seminarraumes|Seminarräumen	der
+Sonne	Sonnen	物理	太阳		die
+Bedienung	Bedienungen	课程与技术	操作		die
+Arithmetik	Arithmetiken	数学	算术		die
+Gestaltung	Gestaltungen	学术德语	设计，布置		die
+Bereitschaft	Bereitschaften	电能技术	待机；准备就绪		die
+Veröffentlichung	Veröffentlichungen	学术德语	发表；出版物		die
+Schwierigkeit	Schwierigkeiten	学术德语	困难		die
+Schwierigkeitsgrad	Schwierigkeitsgrade	学术德语	难度	Schwierigkeitsgrads|Schwierigkeitsgrades|Schwierigkeitsgraden	der
+Systematik	Systematiken	学术德语	系统性，体系		die
+Sache	Sachen	学术德语	事情		die
+Kreuzung	Kreuzungen	电能技术	交叉；十字路口		die
+Schneide	Schneiden	课程与技术	刃		die
+Beruf	Berufe	学术德语	职业	Berufs|Berufes|Berufen	der
+Einstieg	Einstiege	学术德语	入门	Einstiegs|Einstieges|Einstiegen	der
+Kennung	Kennungen	计算机技术	标识，账号		die
+Kennzeichen	Kennzeichen	学术德语	标志，特征；车牌	Kennzeichens	das
+Kontrollleuchte	Kontrollleuchten	数字技术	指示灯		die
+Leuchte	Leuchten	光子学	灯具		die
+Betreuung	Betreuungen	学术德语	指导，照管		die
+Unterlage	Unterlagen	学术德语	资料，文件；衬底		die
+Ausarbeitung	Ausarbeitungen	学术德语	书面报告，整理稿		die
+Kunst	Künste	学术德语	艺术；技艺	Künsten	die
+Radio	Radios	高频技术	收音机		das
+Fernseher	Fernseher	高频技术	电视机	Fernsehers|Fernsehern	der
+Spielfeld	Spielfelder	计算机技术	棋盘，游戏区域	Spielfeldes|Spielfelds|Spielfeldern	das
+Spieler	Spieler	概率论	玩家	Spielers|Spielern	der
+Münze	Münzen	概率论	硬币		die
+Wurf	Würfe	工程力学	抛，掷	Wurfs|Wurfes|Würfen	der
+Urne	Urnen	概率论	罐子（摸球模型）		die
+Los	Lose	概率论	彩票，签；（生产）批次	Loses|Losen	das
+Gewinnung	Gewinnungen	学术德语	获取，提取		die
+Januar	-	课程基础词汇	一月	Januars|Jänner	der
+Februar	-	课程基础词汇	二月	Februars	der
+März	-	课程基础词汇	三月		der
+April	-	课程基础词汇	四月	Aprils	der
+Mai	-	课程基础词汇	五月	Mais	der
+Juni	-	课程基础词汇	六月	Junis	der
+Juli	-	课程基础词汇	七月	Julis	der
+August	-	课程基础词汇	八月	Augusts	der
+September	-	课程基础词汇	九月	Septembers	der
+Oktober	-	课程基础词汇	十月	Oktobers	der
+November	-	课程基础词汇	十一月	Novembers	der
+Dezember	-	课程基础词汇	十二月	Dezembers	der
+Montag	Montage	课程基础词汇	星期一	Montags|Montages|Montagen	der
+Dienstag	Dienstage	课程基础词汇	星期二	Dienstags|Dienstages|Dienstagen	der
+Mittwoch	Mittwoche	课程基础词汇	星期三	Mittwochs|Mittwoches|Mittwochen	der
+Donnerstag	Donnerstage	课程基础词汇	星期四	Donnerstags|Donnerstages|Donnerstagen	der
+Freitag	Freitage	课程基础词汇	星期五	Freitags|Freitages|Freitagen	der
+Samstag	Samstage	课程基础词汇	星期六	Samstags|Samstages|Samstagen	der
+Sonntag	Sonntage	课程基础词汇	星期日	Sonntags|Sonntages|Sonntagen	der
+Frühling	Frühlinge	课程基础词汇	春季	Frühlings|Frühlingen	der
+Sommer	Sommer	课程基础词汇	夏季	Sommers|Sommern	der
+Herbst	Herbste	课程基础词汇	秋季	Herbsts|Herbstes|Herbsten	der
+Winter	Winter	课程基础词汇	冬季	Winters|Wintern	der
+Drehstromnetz	Drehstromnetze	电能技术	三相电网	Drehstromnetzes|Drehstromnetzen	das
+Reluktanzmotor	Reluktanzmotoren	电能技术	磁阻电动机	Reluktanzmotore|Reluktanzmotors	der
+Turbogenerator	Turbogeneratoren	电能技术	汽轮发电机	Turbogenerators	der
+Rotorwicklung	Rotorwicklungen	电能技术	转子绕组		die
+Statorwicklung	Statorwicklungen	电能技术	定子绕组		die
+Hauptpol	Hauptpole	电能技术	主磁极	Hauptpols|Hauptpolen	der
+Lastwinkel	Lastwinkel	电能技术	负载角，功角	Lastwinkels|Lastwinkeln	der
+Luftspaltfeld	Luftspaltfelder	电能技术	气隙磁场	Luftspaltfeldes|Luftspaltfelds|Luftspaltfeldern	das
+Nutung	Nutungen	电能技术	开槽，齿槽结构		die
+Nutzahl	Nutzahlen	电能技术	槽数	Nutenzahl|Nutenzahlen	die
+Kohlebürste	Kohlebürsten	电能技术	碳刷		die
+Ankerwiderstand	Ankerwiderstände	电能技术	电枢电阻	Ankerwiderstands|Ankerwiderstandes|Ankerwiderständen	der
+Bemessungsdrehzahl	Bemessungsdrehzahlen	电能技术	额定转速		die
+Schlupffrequenz	Schlupffrequenzen	电能技术	转差频率		die
+Anzugsmoment	Anzugsmomente	电能技术	堵转转矩，起动转矩；（螺钉）拧紧力矩	Anzugsmoments|Anzugsmomentes|Anzugsmomenten	das
+Reibmoment	Reibmomente	工程力学	摩擦力矩	Reibmoments|Reibmomentes|Reibmomenten	das
+Beschleunigungsmoment	Beschleunigungsmomente	工程力学	加速转矩	Beschleunigungsmoments|Beschleunigungsmomentes|Beschleunigungsmomenten	das
+Reluktanzmoment	Reluktanzmomente	电能技术	磁阻转矩	Reluktanzmoments|Reluktanzmomentes|Reluktanzmomenten	das
+Drehmomentkennlinie	Drehmomentkennlinien	电能技术	转矩特性曲线		die
+Stromortskurve	Stromortskurven	电能技术	电流轨迹图		die
+Grunddrehzahlbereich	Grunddrehzahlbereiche	电能技术	基速区，恒转矩区	Grunddrehzahlbereichs|Grunddrehzahlbereichen	der
+Raumzeigerdarstellung	Raumzeigerdarstellungen	电能技术	空间矢量表示		die
+Hoch-Tiefsetzsteller	Hoch-Tiefsetzsteller	电力电子	升降压变换器	Hoch-Tiefsetzstellers|Hoch-Tiefsetzstellern	der
+Gegentaktwandler	Gegentaktwandler	电力电子	推挽变换器	Gegentaktwandlers|Gegentaktwandlern	der
+Freilaufpfad	Freilaufpfade	电力电子	续流路径	Freilaufpfads|Freilaufpfades|Freilaufpfaden	der
+Kommutierungsdrossel	Kommutierungsdrosseln	电力电子	换流电抗器		die
+Leitverlust	Leitverluste	电力电子	导通损耗	Leitverlustes|Leitverlusts|Leitverlusten	der
+Stromwelligkeit	Stromwelligkeiten	电力电子	电流纹波		die
+Spannungswelligkeit	Spannungswelligkeiten	电力电子	电压纹波		die
+Lastschalter	Lastschalter	电能技术	负荷开关	Lastschalters|Lastschaltern	der
+Schutzrelais	Schutzrelais	电能技术	保护继电器		das
+Freileitungsmast	Freileitungsmaste	电能技术	架空线杆塔	Freileitungsmasten|Freileitungsmasts|Freileitungsmastes	der
+Bündelleiter	Bündelleiter	电能技术	分裂导线	Bündelleiters|Bündelleitern	der
+Teilleiter	Teilleiter	电能技术	子导线	Teilleiters|Teilleitern	der
+Verdrillung	Verdrillungen	电能技术	换位，绞合		die
+Betriebskapazität	Betriebskapazitäten	电能技术	（线路）工作电容		die
+Betriebsinduktivität	Betriebsinduktivitäten	电能技术	（线路）工作电感		die
+Erdkapazität	Erdkapazitäten	电能技术	对地电容		die
+Nullimpedanz	Nullimpedanzen	电能技术	零序阻抗		die
+Mitimpedanz	Mitimpedanzen	电能技术	正序阻抗		die
+Gegenimpedanz	Gegenimpedanzen	电能技术	负序阻抗		die
+Sternpunktbehandlung	Sternpunktbehandlungen	电能技术	中性点接地方式		die
+Erdschlusslöschspule	Erdschlusslöschspulen	电能技术	消弧线圈		die
+Erdschlusskompensation	Erdschlusskompensationen	电能技术	接地故障电流补偿		die
+Netzknoten	Netzknoten	电能技术	电网节点；网络节点	Netzknotens	der
+Slackknoten	Slackknoten	电能技术	平衡节点	Slackknotens	der
+Bilanzknoten	Bilanzknoten	电能技术	平衡节点	Bilanzknotens	der
+Übertragungsnetzbetreiber	Übertragungsnetzbetreiber	电能技术	输电网运营商（ÜNB）	Übertragungsnetzbetreibers|Übertragungsnetzbetreibern	der
+Verteilnetzbetreiber	Verteilnetzbetreiber	电能技术	配电网运营商（VNB）	Verteilnetzbetreibers|Verteilnetzbetreibern	der
+Tertiärregelung	Tertiärregelungen	电能技术	三次调频		die
+Trägheitskonstante	Trägheitskonstanten	电能技术	惯性常数		die
+Winkelstabilität	-	电能技术	功角稳定性		die
+Spannungsstabilität	-	电能技术	电压稳定性		die
+Blackout	Blackouts	电能技术	大停电		der
+Residuallast	Residuallasten	电能技术	剩余负荷，负荷减去风光发电		die
+Kapazitätsfaktor	Kapazitätsfaktoren	电能技术	容量系数	Kapazitätsfaktors	der
+Kraftwerkseinsatz	Kraftwerkseinsätze	电能技术	机组调度	Kraftwerkseinsatzes|Kraftwerkseinsätzen	der
+Redispatch	-	电能技术	再调度，为消除线路过载调整发电出力	Redispatchs	der
+Engpass	Engpässe	电能技术	瓶颈，阻塞	Engpasses|Engpässen	der
+Engpassmanagement	Engpassmanagements	电能技术	阻塞管理		das
+Blitzschlag	Blitzschläge	电能技术	雷击	Blitzschlags|Blitzschlages|Blitzschlägen	der
+Stoßspannung	Stoßspannungen	电能技术	冲击电压		die
+Isolationskoordination	Isolationskoordinationen	电能技术	绝缘配合		die
+Erdungsanlage	Erdungsanlagen	电能技术	接地装置		die
+Erder	Erder	电能技术	接地体	Erders|Erdern	der
+Reflexionsdämpfung	Reflexionsdämpfungen	高频技术	回波损耗		die
+Einfügungsdämpfung	Einfügungsdämpfungen	高频技术	插入损耗		die
+Anpassungsfaktor	Anpassungsfaktoren	高频技术	匹配系数，驻波比的倒数	Anpassungsfaktors	der
+Leitungstransformation	Leitungstransformationen	高频技术	传输线阻抗变换		die
+Blindleitung	Blindleitungen	高频技术	电抗性短截线		die
+Kurzschlussleitung	Kurzschlussleitungen	高频技术	终端短路的传输线		die
+Leerlaufleitung	Leerlaufleitungen	高频技术	终端开路的传输线		die
+S-Parameter	S-Parameter	高频技术	S 参数，散射参数	S-Parameters|S-Parametern	der
+Transmissionsmatrix	Transmissionsmatrizen	高频技术	传输矩阵	Transmissionsmatrizes|Transmissionsmatrices	die
+Wellentyp	Wellentypen	高频技术	波型，模式	Wellentyps	der
+Leistungsteiler	Leistungsteiler	高频技术	功分器	Leistungsteilers|Leistungsteilern	der
+Hybridkoppler	Hybridkoppler	高频技术	混合耦合器	Hybridkopplers|Hybridkopplern	der
+Einwegleitung	Einwegleitungen	高频技术	隔离器，单向器件		die
+Symmetrierglied	Symmetrierglieder	高频技术	巴伦，平衡-不平衡转换器	Symmetrierglieds|Symmetriergliedes|Symmetriergliedern	das
+Antennenfläche	Antennenflächen	高频技术	天线（有效）面积		die
+Antennenarray	Antennenarrays	高频技术	天线阵列		das
+Einzelstrahler	Einzelstrahler	高频技术	单个辐射单元	Einzelstrahlers|Einzelstrahlern	der
+Reflektorantenne	Reflektorantennen	高频技术	反射面天线		die
+Richtdiagramm	Richtdiagramme	高频技术	方向图	Richtdiagramms|Richtdiagrammen	das
+Nebenkeulendämpfung	Nebenkeulendämpfungen	高频技术	旁瓣抑制		die
+Nebenzipfel	Nebenzipfel	高频技术	旁瓣	Nebenzipfels|Nebenzipfeln	der
+Öffnungswinkel	Öffnungswinkel	光子学	张角，孔径角	Öffnungswinkels|Öffnungswinkeln	der
+Strahlungsdichte	Strahlungsdichten	电磁场	辐射（功率）密度		die
+Fußpunktimpedanz	Fußpunktimpedanzen	高频技术	（天线）馈电点阻抗		die
+Fernfeldbedingung	Fernfeldbedingungen	高频技术	远场条件		die
+Freiraumausbreitung	Freiraumausbreitungen	高频技术	自由空间传播		die
+Funkfeld	Funkfelder	高频技术	无线电链路	Funkfeldes|Funkfelds|Funkfeldern	das
+Funkfelddämpfung	Funkfelddämpfungen	高频技术	链路损耗		die
+Ionosphäre	Ionosphären	高频技术	电离层		die
+Polarisationsverlust	Polarisationsverluste	高频技术	极化损耗	Polarisationsverlustes|Polarisationsverlusts|Polarisationsverlusten	der
+Mischverstärkung	Mischverstärkungen	高频技术	混频增益		die
+Mischverlust	Mischverluste	高频技术	混频损耗	Mischverlustes|Mischverlusts|Mischverlusten	der
+Konversionsverlust	Konversionsverluste	高频技术	变频损耗	Konversionsverlustes|Konversionsverlusts|Konversionsverlusten	der
+Rauschmaß	Rauschmaße	高频技术	噪声系数（dB）	Rauschmaßes|Rauschmaßen	das
+Frequenzsynthese	Frequenzsynthesen	高频技术	频率合成		die
+Kleinsignalverstärker	Kleinsignalverstärker	电路与器件	小信号放大器	Kleinsignalverstärkers|Kleinsignalverstärkern	der
+Stabilitätskreis	Stabilitätskreise	高频技术	稳定性圆	Stabilitätskreises|Stabilitätskreisen	der
+Stabilitätsfaktor	Stabilitätsfaktoren	高频技术	稳定系数	Stabilitätsfaktors	der
+Kalibrierebene	Kalibrierebenen	高频技术	校准面		die
+Bezugsebene	Bezugsebenen	高频技术	参考面		die
+Rückstreuquerschnitt	Rückstreuquerschnitte	高频技术	后向散射截面	Rückstreuquerschnittes|Rückstreuquerschnitts|Rückstreuquerschnitten	der
+Entfernungsauflösung	Entfernungsauflösungen	高频技术	距离分辨率		die
+Eindeutigkeitsbereich	Eindeutigkeitsbereiche	高频技术	不模糊范围	Eindeutigkeitsbereichs|Eindeutigkeitsbereichen	der
+Pulsradar	Pulsradare	高频技术	脉冲雷达	Pulsradars|Pulsradaren	das
+Dauerstrichradar	Dauerstrichradare	高频技术	连续波雷达	Dauerstrichradars|Dauerstrichradaren	das
+Skintiefe	Skintiefen	高频技术	趋肤深度		die
+Oberflächenwiderstand	Oberflächenwiderstände	高频技术	表面电阻	Oberflächenwiderstands|Oberflächenwiderstandes|Oberflächenwiderständen	der
+Oberflächenstrom	Oberflächenströme	电磁场	表面电流	Oberflächenstroms|Oberflächenstromes|Oberflächenströmen	der
+Einkristallzucht	Einkristallzuchten	微电子	单晶生长		die
+Zonenziehverfahren	Zonenziehverfahren	微电子	区熔法	Zonenziehverfahrens	das
+Lackschicht	Lackschichten	微电子	光刻胶层		die
+Lackschleuder	Lackschleudern	微电子	匀胶机		die
+Belackung	Belackungen	微电子	涂胶		die
+Belichtungsdosis	Belichtungsdosen	微电子	曝光剂量		die
+Belichtungswellenlänge	Belichtungswellenlängen	微电子	曝光波长		die
+Maskenjustierung	Maskenjustierungen	微电子	掩模对准		die
+Justiermarke	Justiermarken	微电子	对准标记		die
+Justiergenauigkeit	Justiergenauigkeiten	微电子	对准精度		die
+Überlagerungsgenauigkeit	Überlagerungsgenauigkeiten	微电子	套刻精度		die
+Strukturübertragung	Strukturübertragungen	微电子	图形转移		die
+Ätzprofil	Ätzprofile	微电子	刻蚀剖面	Ätzprofils|Ätzprofilen	das
+Ätzmaske	Ätzmasken	微电子	刻蚀掩模		die
+Ätzlösung	Ätzlösungen	微电子	刻蚀液		die
+Ätzstopp	Ätzstopps	微电子	刻蚀停止		der
+Anisotropiegrad	Anisotropiegrade	微电子	各向异性度	Anisotropiegrads|Anisotropiegrades|Anisotropiegraden	der
+Flankenwinkel	Flankenwinkel	微电子	侧壁倾角	Flankenwinkels|Flankenwinkeln	der
+Schichtabscheidung	Schichtabscheidungen	微电子	薄膜沉积		die
+Abscheiderate	Abscheideraten	微电子	沉积速率		die
+Zerstäubung	Zerstäubungen	微电子	溅射；雾化		die
+Epitaxieschicht	Epitaxieschichten	微电子	外延层		die
+Keim	Keime	微电子	晶核	Keims|Keimes|Keimen	der
+Schichtwachstum	-	微电子	薄膜生长	Schichtwachstums	das
+Schichtspannung	Schichtspannungen	微电子	薄膜应力		die
+Kantenbedeckung	Kantenbedeckungen	微电子	台阶覆盖		die
+Oxidationsrate	Oxidationsraten	微电子	氧化速率		die
+Dotierprofil	Dotierprofile	微电子	掺杂分布	Dotierprofils|Dotierprofilen	das
+Dotierstoffkonzentration	Dotierstoffkonzentrationen	半导体物理	掺杂浓度		die
+Diffusionsofen	Diffusionsöfen	微电子	扩散炉	Diffusionsofens	der
+Temperung	Temperungen	微电子	退火		die
+Silizidierung	Silizidierungen	微电子	硅化物形成		die
+Leiterbahnebene	Leiterbahnebenen	微电子	布线层		die
+Zwischenisolator	Zwischenisolatoren	微电子	层间介质	Zwischenisolators	der
+Defektdichte	Defektdichten	微电子	缺陷密度		die
+Partikel	Partikel	微电子	颗粒，粒子	Partikels|Partikeln	das
+Kontamination	Kontaminationen	微电子	沾污，污染		die
+Waferbonden	-	微电子	晶圆键合	Waferbondens	das
+Chipgehäuse	Chipgehäuse	微电子	芯片封装外壳	Chipgehäuses|Chipgehäusen	das
+Gehäusetechnik	Gehäusetechniken	微电子	封装技术		die
+Vereinzelung	Vereinzelungen	微电子	划片，切割成单个芯片		die
+Verbindungstechnik	Verbindungstechniken	微电子	互连技术		die
+Lötkugel	Lötkugeln	微电子	焊球		die
+Technologieknoten	Technologieknoten	微电子	工艺节点	Technologieknotens	der
+Gatelänge	Gatelängen	半导体物理	栅长		die
+Unterschwellsteigung	Unterschwellsteigungen	半导体物理	亚阈值斜率，也指亚阈值摆幅（mV/dec）		die
+Zellbibliothek	Zellbibliotheken	数字技术	标准单元库		die
+Ellipsometrie	-	微电子	椭偏测量		die
+Vierspitzenmessung	Vierspitzenmessungen	微电子	四探针测量		die
+Anforderungsspezifikation	Anforderungsspezifikationen	编程	需求规格说明		die
+Anwendungsfalldiagramm	Anwendungsfalldiagramme	编程	用例图	Anwendungsfalldiagramms|Anwendungsfalldiagrammen	das
+Aktivitätsdiagramm	Aktivitätsdiagramme	编程	活动图	Aktivitätsdiagramms|Aktivitätsdiagrammen	das
+Objektdiagramm	Objektdiagramme	编程	对象图	Objektdiagramms|Objektdiagrammen	das
+Komponentendiagramm	Komponentendiagramme	编程	组件图	Komponentendiagramms|Komponentendiagrammen	das
+Vererbungshierarchie	Vererbungshierarchien	编程	继承层次		die
+Schnittstellenbeschreibung	Schnittstellenbeschreibungen	编程	接口说明		die
+Geheimnisprinzip	Geheimnisprinzipien	编程	信息隐藏原则	Geheimnisprinzipe|Geheimnisprinzips|Geheimnisprinzipen	das
+Methodenaufruf	Methodenaufrufe	编程	方法调用	Methodenaufrufs|Methodenaufrufes|Methodenaufrufen	der
+Methodensignatur	Methodensignaturen	编程	方法签名		die
+Zugriffsmodifikator	Zugriffsmodifikatoren	编程	访问修饰符	Zugriffsmodifikators	der
+Aggregation	Aggregationen	编程	聚合，部分可以独立于整体存在		die
+Assoziation	Assoziationen	编程	关联		die
+Multiplizität	Multiplizitäten	编程	（类图）多重性		die
+Softwareentwurf	Softwareentwürfe	编程	软件设计	Softwareentwurfs|Softwareentwurfes|Softwareentwürfen	der
+Softwarearchitektur	Softwarearchitekturen	编程	软件架构		die
+Schichtenarchitektur	Schichtenarchitekturen	编程	分层架构		die
+Kohäsion	-	编程	内聚		die
+Zweigüberdeckung	Zweigüberdeckungen	编程	分支覆盖		die
+Anweisungsüberdeckung	Anweisungsüberdeckungen	编程	语句覆盖		die
+Pfadüberdeckung	Pfadüberdeckungen	编程	路径覆盖		die
+Grenzwertanalyse	Grenzwertanalysen	编程	边界值分析		die
+Versionskontrolle	Versionskontrollen	编程	版本控制		die
+Aktualparameter	Aktualparameter	编程	实际参数，实参	Aktualparameters|Aktualparametern	der
+Verbundtyp	Verbundtypen	编程	复合类型，结构体类型	Verbundtyps	der
+Speicherschutzverletzung	Speicherschutzverletzungen	计算机技术	段错误，非法内存访问		die
+Haldenspeicher	Haldenspeicher	计算机技术	堆内存	Haldenspeichers|Haldenspeichern	der
+Zählvariable	Zählvariablen	编程	计数变量		die
+Kollisionsbehandlung	Kollisionsbehandlungen	编程	冲突处理		die
+Platzbedarf	Platzbedarfe	编程	空间需求	Platzbedarfs|Platzbedarfes|Platzbedarfen	der
+Datenbankabfrage	Datenbankabfragen	计算机技术	数据库查询		die
+Wasserfallmodell	Wasserfallmodelle	编程	瀑布模型	Wasserfallmodells|Wasserfallmodellen	das
+V-Modell	V-Modelle	编程	V 模型	V-Modells|V-Modellen	das
+Vorgehensmodell	Vorgehensmodelle	编程	开发过程模型	Vorgehensmodells|Vorgehensmodellen	das
+Wiederverwendbarkeit	-	编程	可重用性		die
+Erweiterbarkeit	-	编程	可扩展性		die
+Portierbarkeit	-	编程	可移植性		die
+Benutzbarkeit	-	编程	易用性		die
+Benutzereingabe	Benutzereingaben	编程	用户输入		die
+Vorrangregel	Vorrangregeln	编程	优先级规则		die
+Rückschluss	Rückschlüsse	学术德语	推断，反推（auf）	Rückschlusses|Rückschlüssen	der
+Nachfrage	Nachfragen	电能技术	需求（nach）；追问		die
+Beteiligung	Beteiligungen	学术德语	参与（an）		die
+Verantwortung	Verantwortungen	学术德语	责任（für）		die
+Zuständigkeit	Zuständigkeiten	学术德语	职责，管辖		die
+Anzeige	Anzeigen	测量技术	显示，指示值；显示屏		die
+Internet	-	通信	互联网	Internets	das
+Laptop	Laptops	计算机技术	笔记本电脑		der
+Browser	Browser	计算机技术	浏览器	Browsers|Browsern	der
+Link	Links	计算机技术	链接；（网络）链路		der
+E-Mail	E-Mails	计算机技术	电子邮件		die
+Smartphone	Smartphones	计算机技术	智能手机		das
+Krankheit	Krankheiten	医学技术	疾病		die
+Flasche	Flaschen	课程基础词汇	瓶子		die
+Kind	Kinder	课程基础词汇	孩子；（树的）子节点	Kindes|Kinds|Kindern	das
+Flugzeug	Flugzeuge	工程力学	飞机	Flugzeuges|Flugzeugs|Flugzeugen	das
+Schachbrett	Schachbretter	概率论	国际象棋棋盘	Schachbrettes|Schachbretts|Schachbrettern	das
+Stil	Stile	学术德语	风格	Stils|Stiles|Stilen	der
+Studierende	Studierenden	学术德语	（男女）大学生	Studierender	der|die
+Montage	Montagen	课程与技术	安装，装配		die
+wechselseitiger Ausschluss	wechselseitige Ausschlüsse	计算机技术	互斥，同一时刻只允许一个线程进入临界区	wechselseitige Ausschluss|wechselseitigem Ausschluss|wechselseitigen Ausschluss|wechselseitigen Ausschlusses|wechselseitigen Ausschlüsse|wechselseitigen Ausschlüssen|wechselseitiger Ausschlüsse	der
+heißer Ladungsträger	heiße Ladungsträger	半导体物理	热载流子	heißem Ladungsträger|heißen Ladungsträger|heißen Ladungsträgern|heißen Ladungsträgers	der
