@@ -3056,8 +3056,8 @@ nirgends	-	学术德语	无处，处处不
 einerseits	-	学术德语	一方面		
 andererseits	-	学术德语	另一方面		
 im Folgenden	-	学术德语	在下文中，以下		
-im Allgemeinen	-	学术德语	一般来说	i. Allg.|i.Allg.	
-zum Beispiel	-	学术德语	例如	z. B.|z.B.|z B|zB	
+im Allgemeinen	-	学术德语	一般来说	i. Allg.|i.Allg.|i. Allg|i.Allg	
+zum Beispiel	-	学术德语	例如	z. B.|z.B.|z B|zB|z. B|z.B	
 unter Vernachlässigung	-	学术德语	在忽略……的情况下		
 unter der Annahme	-	学术德语	在……的假设下		
 in Abhängigkeit von	-	学术德语	作为……的函数，随……而变		
@@ -9494,12 +9494,12 @@ insofern	-	学术德语	就此而言，在这一点上
 identifizieren	-	学术德语	识别；mit etwas identifizieren 把……与……视为等同	identifiziere|identifizierst|identifiziert|identifizierest|identifizieret|identifizierte|identifiziertest|identifizierten|identifiziertet|identifizierend|identifizierende|identifizierenden|identifizierender|identifizierendes|identifizierendem|identifizierter|identifiziertes|identifiziertem|identifizier	
 nachrechnen	-	数学	验算，核算	nachrechne|nachrechnest|nachrechnet|nachrechnete|nachrechnetest|nachrechneten|nachrechnetet|rechne nach|rechnest nach|rechnet nach|rechnete nach|rechnetest nach|rechneten nach|rechnetet nach|rechnen nach|nachzurechnen|nachrechnend|nachrechnende|nachrechnenden|nachrechnender|nachrechnendes|nachrechnendem|nachgerechnet|nachgerechnete|nachgerechneten|nachgerechneter|nachgerechnetes|nachgerechnetem	
 verwechseln	-	学术德语	混淆，弄混	verwechsle|verwechsele|verwechselst|verwechselt|verwechselte|verwechseltest|verwechselten|verwechseltet|verwechsel|verwechselnd|verwechselnde|verwechselnden|verwechselnder|verwechselndes|verwechselndem|verwechselter|verwechseltes|verwechseltem	
-das heißt	-	学术德语	也就是说，即；缩写为 d. h.	d. h.|d.h.|d h|dh	
-unter anderem	-	学术德语	其中包括，除其他外；缩写为 u. a.	u. a.|u.a.	
-siehe oben	-	学术德语	见上文；缩写为 s. o.	s. o.|s.o.	
-siehe unten	-	学术德语	见下文；缩写为 s. u.	s. u.|s.u.	
-ohne Beschränkung der Allgemeinheit	-	数学	不失一般性；缩写为 o. B. d. A.	o. B. d. A.|o.B.d.A.|oBdA|OBdA|o. E.	
-was zu beweisen war	-	数学	证毕；缩写为 w. z. b. w.	w. z. b. w.|w.z.b.w.|wzbw	
+das heißt	-	学术德语	也就是说，即；缩写为 d. h.	d. h.|d.h.|d h|dh|d. h|d.h	
+unter anderem	-	学术德语	其中包括，除其他外；缩写为 u. a.	u. a.|u.a.|u. a|u.a	
+siehe oben	-	学术德语	见上文；缩写为 s. o.	s. o.|s.o.|s. o|s.o	
+siehe unten	-	学术德语	见下文；缩写为 s. u.	s. u.|s.u.|s. u|s.u	
+ohne Beschränkung der Allgemeinheit	-	数学	不失一般性；缩写为 o. B. d. A.	o. B. d. A.|o.B.d.A.|oBdA|OBdA|o. E.|o. B. d. A|o.B.d.A|o. E	
+was zu beweisen war	-	数学	证毕；缩写为 w. z. b. w.	w. z. b. w.|w.z.b.w.|wzbw|w. z. b. w|w.z.b.w	
 Quellenzählpfeilsystem	Quellenzählpfeilsysteme	电路理论	电源参考方向系统（即发电机参考方向）	Quellenzählpfeilsystems	das
 Umpolung	Umpolungen	电路理论	极性反转，两端对调反接		die
 Polarität	Polaritäten	电路理论	极性		die
@@ -11939,22 +11939,22 @@ assert.h	-	编程	C 调试断言头文件
 stddef.h	-	编程	C 基础定义头文件，定义 size_t、ptrdiff_t、NULL、offsetof		
 errno.h	-	编程	C 系统错误码头文件		
 time.h	-	编程	C 时间与日期处理头文件		
-i. d. R.	-	学术德语	通常情况下	in der Regel	
-m. H. v.	-	学术德语	借助		
+i. d. R.	-	学术德语	通常情况下	in der Regel|i. d. R	
+m. H. v.	-	学术德语	借助	m. H. v	
 s. o.	-	学术德语	见上文（siehe oben 的标准缩写）	siehe oben	
 s. u.	-	学术德语	见下文（siehe unten 的标准缩写）	siehe unten	
-ca.	-	学术德语	大约，约（circa 的缩写）	circa	
+ca.	-	学术德语	大约，约（circa 的缩写）	circa|ca	
 usw.	-	学术德语	等等	und so weiter	
-etc.	-	学术德语	等等（et cetera 的缩写）	et cetera	
-engl.	-	课程基础词汇	英语的		
-techn.	-	课程基础词汇	工程技术上的（technisch 的缩写）		
-Abb.	-	课程基础词汇	图		
-Gl.	-	数学	方程		
-Def.	-	数学	定义		
-Kap.	-	课程基础词汇	章，章节（Kapitel 的缩写）		
-Abschn.	-	课程基础词汇	节，小节（Abschnitt 的缩写）		
-Tab.	-	课程基础词汇	表，表格（Tabelle 的题注标准缩写）		
-Bsp.	-	课程基础词汇	例		
+etc.	-	学术德语	等等（et cetera 的缩写）	et cetera|etc	
+engl.	-	课程基础词汇	英语的	engl	
+techn.	-	课程基础词汇	工程技术上的（technisch 的缩写）	techn	
+Abb.	-	课程基础词汇	图	Abb	
+Gl.	-	数学	方程	Gl	
+Def.	-	数学	定义	Def	
+Kap.	-	课程基础词汇	章，章节（Kapitel 的缩写）	Kap	
+Abschn.	-	课程基础词汇	节，小节（Abschnitt 的缩写）	Abschn	
+Tab.	-	课程基础词汇	表，表格（Tabelle 的题注标准缩写）	Tab	
+Bsp.	-	课程基础词汇	例	Bsp	
 Don't-Care-Bedingung	Don't-Care-Bedingungen	数字技术	无关项条件		die
 Zahlenschema	Zahlenschemata	线性代数	矩形数表	Zahlenschemas	das
 Kurvenform	Kurvenformen	电路理论	波形形状		die
