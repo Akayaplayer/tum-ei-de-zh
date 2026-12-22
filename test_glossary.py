@@ -24,6 +24,23 @@ class TestGlossary(unittest.TestCase):
             self.assertNotIn(plural + 'n', forms)
         self.assertIn('Widerständen', terms['Widerstand'][3])
 
+    def test_phrase_plural_gets_no_dative_n(self):
+        _, shown, _, forms, _ = read_terms()['spezifischer Widerstand']
+        self.assertEqual('spezifische Widerstände', shown)
+        self.assertIn('spezifischen Widerständen', forms)
+        self.assertNotIn('spezifische Widerständen', forms)
+
+    def test_abbreviations_and_apostrophes(self):
+        index = {x: word for word, (_, _, _, forms, _) in read_terms().items()
+                 for x in forms | {word}}
+        for form, word in [('bzw.', 'bzw'), ('z. B.', 'zum Beispiel'),
+                           ("Don't-Care-Stelle", 'Freistelle')]:
+            self.assertEqual(word, index[form])
+        head = 'lemma\tplural\tsubject\tzh_CN\taliases\tgender'
+        for wrong in ['.B', "'s", 'a"b', 'a&b', 'a/b']:
+            with self.assertRaises(ValueError):
+                self.read(head, f'Strom\t-\t电路理论\t电流\t{wrong}\tder')
+
     def test_senses_before_metadata(self):
         self.assertEqual(render_entry('Abbildung', '数学', 'Abbildungen', '映射；插图'),
                          '<h1>Abbildung</h1><p>映射</p><p>插图</p>'

@@ -927,10 +927,10 @@ spannungsgesteuerte Stromquelle	spannungsgesteuerte Stromquellen	电路理论	�
 spannungsgesteuerte Spannungsquelle	spannungsgesteuerte Spannungsquellen	电路理论	电压控制电压源（VCVS）	spannungsgesteuerten Spannungsquelle|spannungsgesteuerter Spannungsquelle|spannungsgesteuerte Spannungsquellen|spannungsgesteuerten Spannungsquellen|spannungsgesteuerter Spannungsquellen|VCVS	die
 stromgesteuerte Stromquelle	stromgesteuerte Stromquellen	电路理论	电流控制电流源（CCCS）	stromgesteuerten Stromquelle|stromgesteuerter Stromquelle|stromgesteuerte Stromquellen|stromgesteuerten Stromquellen|stromgesteuerter Stromquellen|CCCS	die
 stromgesteuerte Spannungsquelle	stromgesteuerte Spannungsquellen	电路理论	电流控制电压源（CCVS）	stromgesteuerten Spannungsquelle|stromgesteuerter Spannungsquelle|stromgesteuerte Spannungsquellen|stromgesteuerten Spannungsquellen|stromgesteuerter Spannungsquellen|CCVS	die
-spezifischer Widerstand	-	电路理论	电阻率，单位为 Ω·m	spezifische Widerstand|spezifischen Widerstand|spezifischem Widerstand|spezifischen Widerstands|spezifischen Widerstandes|spezifische Widerstände|spezifischen Widerständen|spezifischer Widerstände|spezifischen Widerstände	der
-idealer Übertrager	-	电路理论	理想变压器	ideale Übertrager|idealen Übertrager|idealem Übertrager|idealen Übertragers|idealen Übertragern	der
-idealer Operationsverstärker	-	电路理论	理想运算放大器	ideale Operationsverstärker|idealen Operationsverstärker|idealem Operationsverstärker|idealen Operationsverstärkers|idealen Operationsverstärkern	der
-virtueller Kurzschluss	-	电路理论	虚短，理想运放两输入端电位相等	virtuelle Kurzschluss|virtuellen Kurzschluss|virtuellem Kurzschluss|virtuellen Kurzschlusses|virtuelle Kurzschlüsse|virtuellen Kurzschlüssen|virtueller Kurzschlüsse|virtuellen Kurzschlüsse	der
+spezifischer Widerstand	spezifische Widerstände	电路理论	电阻率，单位为 Ω·m	spezifische Widerstand|spezifischen Widerstand|spezifischem Widerstand|spezifischen Widerstands|spezifischen Widerstandes|spezifische Widerstände|spezifischen Widerständen|spezifischer Widerstände|spezifischen Widerstände	der
+idealer Übertrager	ideale Übertrager	电路理论	理想变压器	ideale Übertrager|idealen Übertrager|idealem Übertrager|idealen Übertragers|idealen Übertragern	der
+idealer Operationsverstärker	ideale Operationsverstärker	电路理论	理想运算放大器	ideale Operationsverstärker|idealen Operationsverstärker|idealem Operationsverstärker|idealen Operationsverstärkers|idealen Operationsverstärkern	der
+virtueller Kurzschluss	virtuelle Kurzschlüsse	电路理论	虚短，理想运放两输入端电位相等	virtuelle Kurzschluss|virtuellen Kurzschluss|virtuellem Kurzschluss|virtuellen Kurzschlusses|virtuelle Kurzschlüsse|virtuellen Kurzschlüssen|virtueller Kurzschlüsse|virtuellen Kurzschlüsse	der
 virtuelle Masse	virtuelle Massen	电路理论	虚地	virtuellen Masse|virtueller Masse|virtuelle Massen|virtuellen Massen|virtueller Massen	die
 lineare Hülle	lineare Hüllen	电路理论	线性包，张成的子空间	linearen Hülle|linearer Hülle|lineare Hüllen|linearen Hüllen|linearer Hüllen	die
 komplexe Wechselstromrechnung	-	电路理论	复数交流电路计算法，相量法	komplexen Wechselstromrechnung|komplexer Wechselstromrechnung|komplexe Wechselstromrechnungen|komplexen Wechselstromrechnungen|komplexer Wechselstromrechnungen	die
@@ -1009,7 +1009,7 @@ De-Morgan-Regel	De-Morgan-Regeln	数字技术	德摩根定律		die
 Konsensusregel	Konsensusregeln	数字技术	共识律，多余项定律		die
 Konsensterm	Konsensterme	数字技术	共识项，冗余项	Konsensterms	der
 Entwicklungssatz	Entwicklungssätze	数字技术	展开定理，如香农展开；行列式的拉普拉斯展开	Entwicklungssatzes	der
-Freistelle	Freistellen	数字技术	无关项（Don’t-care），函数值可任取的输入组合		die
+Freistelle	Freistellen	数字技术	无关项（Don’t-care），函数值可任取的输入组合	Don't-Care-Stelle|Don't-Care-Stellen|Don't-Care-Term|Don't-Care-Terme|Don't-Care-Termen|Don't-care-Stelle|Don't-care-Stellen|Don't-care-Term|Don't-care-Terme|Don't-care-Termen|Don’t-Care-Stelle|Don’t-Care-Stellen|Don’t-Care-Term|Don’t-Care-Terme|Don’t-Care-Termen|Don’t-care-Stelle|Don’t-care-Stellen|Don’t-care-Term|Don’t-care-Terme|Don’t-care-Termen|Dont-Care-Stelle|Dont-Care-Stellen|Dont-Care-Term|Dont-Care-Terme|Dont-Care-Termen|Dont-care-Stelle|Dont-care-Stellen|Dont-care-Term|Dont-care-Terme|Dont-care-Termen	die
 Hazard	Hazards	数字技术	竞争冒险，毛刺		der
 Störimpuls	Störimpulse	数字技术	毛刺，干扰脉冲	Störimpulses	der
 Eingangskombination	Eingangskombinationen	数字技术	输入组合		die
@@ -1294,8 +1294,8 @@ sequentielle Schaltung	sequentielle Schaltungen	数字技术	时序逻辑电路	
 endlicher Automat	endliche Automaten	数字技术	有限状态机	endliche Automat|endlichen Automaten|endlichem Automaten|endliche Automaten|endlicher Automaten|FSM|FSMs	der
 steigende Taktflanke	steigende Taktflanken	数字技术	时钟上升沿	steigenden Taktflanke|steigender Taktflanke|steigende Taktflanken|steigenden Taktflanken|steigender Taktflanken	die
 fallende Taktflanke	fallende Taktflanken	数字技术	时钟下降沿	fallenden Taktflanke|fallender Taktflanke|fallende Taktflanken|fallenden Taktflanken|fallender Taktflanken	die
-kritischer Pfad	-	数字技术	关键路径，决定最小时钟周期的最长延迟路径	kritische Pfad|kritischen Pfad|kritischem Pfad|kritischen Pfads|kritischen Pfades|kritische Pfade|kritischen Pfaden|kritischer Pfade|kritischen Pfade	der
-längster Pfad	-	数字技术	最长路径	längste Pfad|längsten Pfad|längstem Pfad|längsten Pfads|längsten Pfades|längste Pfade|längsten Pfaden|längster Pfade|längsten Pfade	der
+kritischer Pfad	kritische Pfade	数字技术	关键路径，决定最小时钟周期的最长延迟路径	kritische Pfad|kritischen Pfad|kritischem Pfad|kritischen Pfads|kritischen Pfades|kritische Pfade|kritischen Pfaden|kritischer Pfade|kritischen Pfade	der
+längster Pfad	längste Pfade	数字技术	最长路径	längste Pfad|längsten Pfad|längstem Pfad|längsten Pfads|längsten Pfades|längste Pfade|längsten Pfaden|längster Pfade|längsten Pfade	der
 dynamische Verlustleistung	dynamische Verlustleistungen	数字技术	动态功耗，由负载电容充放电引起	dynamischen Verlustleistung|dynamischer Verlustleistung|dynamische Verlustleistungen|dynamischen Verlustleistungen|dynamischer Verlustleistungen	die
 statische Verlustleistung	statische Verlustleistungen	数字技术	静态功耗，主要由漏电流引起	statischen Verlustleistung|statischer Verlustleistung|statische Verlustleistungen|statischen Verlustleistungen|statischer Verlustleistungen	die
 boolesche Algebra	boolesche Algebren	数字技术	布尔代数	booleschen Algebra|boolescher Algebra|boolesche Algebren|booleschen Algebren|boolescher Algebren|Boolesche Algebra|Booleschen Algebra|Boolescher Algebra	die
@@ -2159,9 +2159,9 @@ ganze Zahl	ganze Zahlen	数学	整数	ganzen Zahl|ganzer Zahl|ganze Zahlen|ganze
 partielle Ableitung	partielle Ableitungen	数学	偏导数	partiellen Ableitung|partieller Ableitung|partielle Ableitungen|partiellen Ableitungen|partieller Ableitungen	die
 partielle Integration	partielle Integrationen	数学	分部积分	partiellen Integration|partieller Integration|partielle Integrationen|partiellen Integrationen|partieller Integrationen	die
 vollständige Induktion	vollständige Induktionen	数学	数学归纳法	vollständigen Induktion|vollständiger Induktion|vollständige Induktionen|vollständigen Induktionen|vollständiger Induktionen	die
-bestimmtes Integral	-	数学	定积分	bestimmte Integral|bestimmten Integral|bestimmtem Integral|bestimmten Integrals|bestimmte Integrale|bestimmten Integralen|bestimmter Integrale|bestimmten Integrale	das
-unbestimmtes Integral	-	数学	不定积分	unbestimmte Integral|unbestimmten Integral|unbestimmtem Integral|unbestimmten Integrals|unbestimmte Integrale|unbestimmten Integralen|unbestimmter Integrale|unbestimmten Integrale	das
-uneigentliches Integral	-	数学	反常积分，广义积分	uneigentliche Integral|uneigentlichen Integral|uneigentlichem Integral|uneigentlichen Integrals|uneigentliche Integrale|uneigentlichen Integralen|uneigentlicher Integrale|uneigentlichen Integrale	das
+bestimmtes Integral	bestimmte Integrale	数学	定积分	bestimmte Integral|bestimmten Integral|bestimmtem Integral|bestimmten Integrals|bestimmte Integrale|bestimmten Integralen|bestimmter Integrale|bestimmten Integrale	das
+unbestimmtes Integral	unbestimmte Integrale	数学	不定积分	unbestimmte Integral|unbestimmten Integral|unbestimmtem Integral|unbestimmten Integrals|unbestimmte Integrale|unbestimmten Integralen|unbestimmter Integrale|unbestimmten Integrale	das
+uneigentliches Integral	uneigentliche Integrale	数学	反常积分，广义积分	uneigentliche Integral|uneigentlichen Integral|uneigentlichem Integral|uneigentlichen Integrals|uneigentliche Integrale|uneigentlichen Integralen|uneigentlicher Integrale|uneigentlichen Integrale	das
 geometrische Reihe	geometrische Reihen	数学	几何级数，等比级数	geometrischen Reihe|geometrischer Reihe|geometrische Reihen|geometrischen Reihen|geometrischer Reihen	die
 harmonische Reihe	harmonische Reihen	数学	调和级数	harmonischen Reihe|harmonischer Reihe|harmonische Reihen|harmonischen Reihen|harmonischer Reihen	die
 alternierende Reihe	alternierende Reihen	数学	交错级数	alternierenden Reihe|alternierender Reihe|alternierende Reihen|alternierenden Reihen|alternierender Reihen	die
@@ -2169,19 +2169,19 @@ absolute Konvergenz	-	数学	绝对收敛	absoluten Konvergenz|absoluter Konverg
 gleichmäßige Konvergenz	-	数学	一致收敛	gleichmäßigen Konvergenz|gleichmäßiger Konvergenz|gleichmäßige Konvergenzen|gleichmäßigen Konvergenzen|gleichmäßiger Konvergenzen	die
 gewöhnliche Differentialgleichung	gewöhnliche Differentialgleichungen	数学	常微分方程	gewöhnlichen Differentialgleichung|gewöhnlicher Differentialgleichung|gewöhnliche Differentialgleichungen|gewöhnlichen Differentialgleichungen|gewöhnlicher Differentialgleichungen	die
 partielle Differentialgleichung	partielle Differentialgleichungen	数学	偏微分方程	partiellen Differentialgleichung|partieller Differentialgleichung|partielle Differentialgleichungen|partiellen Differentialgleichungen|partieller Differentialgleichungen	die
-charakteristisches Polynom	-	数学	特征多项式	charakteristische Polynom|charakteristischen Polynom|charakteristischem Polynom|charakteristischen Polynoms|charakteristische Polynome|charakteristischen Polynomen|charakteristischer Polynome|charakteristischen Polynome	das
+charakteristisches Polynom	charakteristische Polynome	数学	特征多项式	charakteristische Polynom|charakteristischen Polynom|charakteristischem Polynom|charakteristischen Polynoms|charakteristische Polynome|charakteristischen Polynomen|charakteristischer Polynome|charakteristischen Polynome	das
 charakteristische Gleichung	charakteristische Gleichungen	数学	特征方程	charakteristischen Gleichung|charakteristischer Gleichung|charakteristische Gleichungen|charakteristischen Gleichungen|charakteristischer Gleichungen	die
-lineares Gleichungssystem	-	数学	线性方程组	lineare Gleichungssystem|linearen Gleichungssystem|linearem Gleichungssystem|linearen Gleichungssystems|lineare Gleichungssysteme|linearen Gleichungssystemen|linearer Gleichungssysteme|linearen Gleichungssysteme	das
+lineares Gleichungssystem	lineare Gleichungssysteme	数学	线性方程组	lineare Gleichungssystem|linearen Gleichungssystem|linearem Gleichungssystem|linearen Gleichungssystems|lineare Gleichungssysteme|linearen Gleichungssystemen|linearer Gleichungssysteme|linearen Gleichungssysteme	das
 inverse Matrix	inverse Matrizen	数学	逆矩阵	inversen Matrix|inverser Matrix|inverse Matrizen|inversen Matrizen|inverser Matrizen	die
 algebraische Vielfachheit	algebraische Vielfachheiten	数学	代数重数	algebraischen Vielfachheit|algebraischer Vielfachheit|algebraische Vielfachheiten|algebraischen Vielfachheiten|algebraischer Vielfachheiten	die
 geometrische Vielfachheit	geometrische Vielfachheiten	数学	几何重数	geometrischen Vielfachheit|geometrischer Vielfachheit|geometrische Vielfachheiten|geometrischen Vielfachheiten|geometrischer Vielfachheiten	die
 erweiterte Koeffizientenmatrix	erweiterte Koeffizientenmatrizen	数学	增广矩阵	erweiterten Koeffizientenmatrix|erweiterter Koeffizientenmatrix|erweiterte Koeffizientenmatrizen|erweiterten Koeffizientenmatrizen|erweiterter Koeffizientenmatrizen	die
 hinreichende Bedingung	hinreichende Bedingungen	数学	充分条件	hinreichenden Bedingung|hinreichender Bedingung|hinreichende Bedingungen|hinreichenden Bedingungen|hinreichender Bedingungen	die
 notwendige Bedingung	notwendige Bedingungen	数学	必要条件	notwendigen Bedingung|notwendiger Bedingung|notwendige Bedingungen|notwendigen Bedingungen|notwendiger Bedingungen	die
-homogenes Gleichungssystem	-	数学	齐次方程组	homogene Gleichungssystem|homogenen Gleichungssystem|homogenem Gleichungssystem|homogenen Gleichungssystems|homogene Gleichungssysteme|homogenen Gleichungssystemen|homogener Gleichungssysteme|homogenen Gleichungssysteme	das
+homogenes Gleichungssystem	homogene Gleichungssysteme	数学	齐次方程组	homogene Gleichungssystem|homogenen Gleichungssystem|homogenem Gleichungssystem|homogenen Gleichungssystems|homogene Gleichungssysteme|homogenen Gleichungssystemen|homogener Gleichungssysteme|homogenen Gleichungssysteme	das
 lokales Maximum	lokale Maxima	数学	局部极大值	lokale Maximum|lokalen Maximum|lokalem Maximum|lokalen Maximums|lokale Maxima|lokalen Maxima|lokaler Maxima	das
 lokales Minimum	lokale Minima	数学	局部极小值	lokale Minimum|lokalen Minimum|lokalem Minimum|lokalen Minimums|lokale Minima|lokalen Minima|lokaler Minima	das
-orthogonales Komplement	-	数学	正交补	orthogonale Komplement|orthogonalen Komplement|orthogonalem Komplement|orthogonalen Komplements|orthogonalen Komplementes|orthogonale Komplemente|orthogonalen Komplementen|orthogonaler Komplemente|orthogonalen Komplemente	das
+orthogonales Komplement	orthogonale Komplemente	数学	正交补	orthogonale Komplement|orthogonalen Komplement|orthogonalem Komplement|orthogonalen Komplements|orthogonalen Komplementes|orthogonale Komplemente|orthogonalen Komplementen|orthogonaler Komplemente|orthogonalen Komplemente	das
 Wahrscheinlichkeitstheorie	Wahrscheinlichkeitstheorien	概率论	概率论		die
 Wahrscheinlichkeitsrechnung	Wahrscheinlichkeitsrechnungen	概率论	概率计算，概率论		die
 Wahrscheinlichkeit	Wahrscheinlichkeiten	概率论	概率		die
@@ -2232,8 +2232,8 @@ Quantil	Quantile	概率论	分位数	Quantils	das
 Streuung	Streuungen	概率论	离散程度；散射		die
 Kombination	Kombinationen	概率论	组合		die
 bedingte Wahrscheinlichkeit	bedingte Wahrscheinlichkeiten	概率论	条件概率	bedingten Wahrscheinlichkeit|bedingter Wahrscheinlichkeit|bedingte Wahrscheinlichkeiten|bedingten Wahrscheinlichkeiten|bedingter Wahrscheinlichkeiten	die
-zentraler Grenzwertsatz	-	概率论	中心极限定理	zentrale Grenzwertsatz|zentralen Grenzwertsatz|zentralem Grenzwertsatz|zentralen Grenzwertsatzes|zentrale Grenzwertsätze|zentralen Grenzwertsätzen|zentraler Grenzwertsätze|zentralen Grenzwertsätze	der
-stochastischer Prozess	-	概率论	随机过程	stochastische Prozess|stochastischen Prozess|stochastischem Prozess|stochastischen Prozesses|stochastische Prozesse|stochastischen Prozessen|stochastischer Prozesse|stochastischen Prozesse	der
+zentraler Grenzwertsatz	zentrale Grenzwertsätze	概率论	中心极限定理	zentrale Grenzwertsatz|zentralen Grenzwertsatz|zentralem Grenzwertsatz|zentralen Grenzwertsatzes|zentrale Grenzwertsätze|zentralen Grenzwertsätzen|zentraler Grenzwertsätze|zentralen Grenzwertsätze	der
+stochastischer Prozess	stochastische Prozesse	概率论	随机过程	stochastische Prozess|stochastischen Prozess|stochastischem Prozess|stochastischen Prozesses|stochastische Prozesse|stochastischen Prozessen|stochastischer Prozesse|stochastischen Prozesse	der
 stochastisch	-	概率论	随机的	stochastische|stochastischen|stochastischer|stochastisches|stochastischem	
 zufällig	-	概率论	随机的，偶然的	zufällige|zufälligen|zufälliger|zufälliges|zufälligem	
 normalverteilt	-	概率论	服从正态分布的	normalverteilte|normalverteilten|normalverteilter|normalverteiltes|normalverteiltem	
@@ -2489,14 +2489,14 @@ fünfwertig	-	半导体物理	五价的	fünfwertige|fünfwertigen|fünfwertiger
 parasitär	-	半导体物理	寄生的	parasitäre|parasitären|parasitärer|parasitäres|parasitärem	
 freies Elektron	freie Elektronen	半导体物理	自由电子	freie Elektron|freien Elektron|freiem Elektron|freien Elektrons|freie Elektronen|freien Elektronen|freier Elektronen	das
 effektive Masse	effektive Massen	半导体物理	有效质量	effektiven Masse|effektiver Masse|effektive Massen|effektiven Massen|effektiver Massen	die
-direkter Halbleiter	-	半导体物理	直接带隙半导体	direkte Halbleiter|direkten Halbleiter|direktem Halbleiter|direkten Halbleiters|direkten Halbleitern	der
-indirekter Halbleiter	-	半导体物理	间接带隙半导体	indirekte Halbleiter|indirekten Halbleiter|indirektem Halbleiter|indirekten Halbleiters|indirekten Halbleitern	der
+direkter Halbleiter	direkte Halbleiter	半导体物理	直接带隙半导体	direkte Halbleiter|direkten Halbleiter|direktem Halbleiter|direkten Halbleiters|direkten Halbleitern	der
+indirekter Halbleiter	indirekte Halbleiter	半导体物理	间接带隙半导体	indirekte Halbleiter|indirekten Halbleiter|indirektem Halbleiter|indirekten Halbleiters|indirekten Halbleitern	der
 integrierte Schaltung	integrierte Schaltungen	半导体物理	集成电路（IC）	integrierten Schaltung|integrierter Schaltung|integrierte Schaltungen|integrierten Schaltungen|integrierter Schaltungen	die
-thermisches Gleichgewicht	-	半导体物理	热平衡	thermische Gleichgewicht|thermischen Gleichgewicht|thermischem Gleichgewicht|thermischen Gleichgewichts|thermischen Gleichgewichtes|thermische Gleichgewichte|thermischen Gleichgewichten|thermischer Gleichgewichte|thermischen Gleichgewichte	das
+thermisches Gleichgewicht	thermische Gleichgewichte	半导体物理	热平衡	thermische Gleichgewicht|thermischen Gleichgewicht|thermischem Gleichgewicht|thermischen Gleichgewichts|thermischen Gleichgewichtes|thermische Gleichgewichte|thermischen Gleichgewichten|thermischer Gleichgewichte|thermischen Gleichgewichte	das
 effektive Zustandsdichte	effektive Zustandsdichten	半导体物理	有效态密度	effektiven Zustandsdichte|effektiver Zustandsdichte|effektive Zustandsdichten|effektiven Zustandsdichten|effektiver Zustandsdichten	die
 verbotene Zone	verbotene Zonen	半导体物理	禁带	verbotenen Zone|verbotener Zone|verbotene Zonen|verbotenen Zonen|verbotener Zonen	die
 thermische Oxidation	thermische Oxidationen	半导体物理	热氧化	thermischen Oxidation|thermischer Oxidation|thermische Oxidationen|thermischen Oxidationen|thermischer Oxidationen	die
-ohmscher Kontakt	-	半导体物理	欧姆接触	ohmsche Kontakt|ohmschen Kontakt|ohmschem Kontakt|ohmschen Kontakts|ohmschen Kontaktes|ohmsche Kontakte|ohmschen Kontakten|ohmscher Kontakte|ohmschen Kontakte	der
+ohmscher Kontakt	ohmsche Kontakte	半导体物理	欧姆接触	ohmsche Kontakt|ohmschen Kontakt|ohmschem Kontakt|ohmschen Kontakts|ohmschen Kontaktes|ohmsche Kontakte|ohmschen Kontakten|ohmscher Kontakte|ohmschen Kontakte	der
 ermitteln	-	学术德语	求出，确定，测定	ermittle|ermittelst|ermittelt|ermittelte|ermitteltest|ermittelten|ermitteltet|ermittelnd|ermittelnde|ermittelnden|ermittelnder|ermittelndes|ermittelndem|ermittelter|ermitteltes|ermitteltem	
 herleiten	-	学术德语	推导。要求写出由已知条件得到结果的过程	herleite|herleitest|herleitet|herleitete|herleitetest|herleiteten|herleitetet|leitet her|leiten her|leitete her|leiteten her|herzuleiten|herleitend|herleitende|herleitenden|herleitender|herleitendes|herleitendem|hergeleitet|hergeleitete|hergeleiteten|hergeleiteter|hergeleitetes|hergeleitetem	
 ableiten	-	学术德语	推导，导出；求导	ableite|ableitest|ableitet|ableitete|ableitetest|ableiteten|ableitetet|leitet ab|leiten ab|leitete ab|leiteten ab|abzuleiten|ableitend|ableitende|ableitenden|ableitender|ableitendes|ableitendem|abgeleitet|abgeleitete|abgeleiteten|abgeleiteter|abgeleitetes|abgeleitetem	
@@ -2939,7 +2939,7 @@ paarweise	-	学术德语	两两的，成对的	paarweisen|paarweiser|paarweises|
 gegenseitig	-	学术德语	相互的	gegenseitige|gegenseitigen|gegenseitiger|gegenseitiges|gegenseitigem	
 jeweils	-	学术德语	各自，分别；每次		
 gegebenenfalls	-	学术德语	必要时，如有需要；可能的话		
-ggf	-	学术德语	gegebenenfalls 的缩写。必要时，如有需要		
+ggf	-	学术德语	gegebenenfalls 的缩写。必要时，如有需要	ggf.	
 soweit	-	学术德语	只要，在……范围内；就……而言		
 sofern	-	学术德语	只要，如果，在……条件下		
 falls	-	学术德语	如果，若		
@@ -2967,7 +2967,7 @@ jedoch	-	学术德语	然而，但是
 dennoch	-	学术德语	尽管如此，仍然		
 allerdings	-	学术德语	不过，然而；当然		
 beziehungsweise	-	学术德语	或者，以及；更确切地说；分别（对应）		
-bzw	-	学术德语	beziehungsweise 的缩写。或者，分别		
+bzw	-	学术德语	beziehungsweise 的缩写。或者，分别	bzw.	
 insbesondere	-	学术德语	特别是，尤其		
 höchstens	-	学术德语	至多，不超过		
 mindestens	-	学术德语	至少，不少于		
@@ -3056,16 +3056,16 @@ nirgends	-	学术德语	无处，处处不
 einerseits	-	学术德语	一方面		
 andererseits	-	学术德语	另一方面		
 im Folgenden	-	学术德语	在下文中，以下		
-im Allgemeinen	-	学术德语	一般来说		
-zum Beispiel	-	学术德语	例如		
+im Allgemeinen	-	学术德语	一般来说	i. Allg.|i.Allg.	
+zum Beispiel	-	学术德语	例如	z. B.|z.B.|z B|zB	
 unter Vernachlässigung	-	学术德语	在忽略……的情况下		
 unter der Annahme	-	学术德语	在……的假设下		
 in Abhängigkeit von	-	学术德语	作为……的函数，随……而变		
 mit Hilfe	-	学术德语	借助于		
-vgl	-	学术德语	vergleiche 的缩写。参见，比较		
-bzgl	-	学术德语	bezüglich 的缩写。关于，相对于		
-usw	-	学术德语	und so weiter 的缩写。等等		
-evtl	-	学术德语	eventuell 的缩写。可能，或许		
+vgl	-	学术德语	vergleiche 的缩写。参见，比较	vgl.	
+bzgl	-	学术德语	bezüglich 的缩写。关于，相对于	bzgl.	
+usw	-	学术德语	und so weiter 的缩写。等等	usw.	
+evtl	-	学术德语	eventuell 的缩写。可能，或许	evtl.	
 eventuell	-	学术德语	可能，或许		
 derart	-	学术德语	如此，以这样的方式		
 dessen	-	学术德语	其，它的（der/das 的第二格关系代词）		
@@ -3278,14 +3278,14 @@ Skineffekt	Skineffekte	电磁场	趋肤效应	Skineffekts|Skineffektes	der
 Eindringtiefe	Eindringtiefen	电磁场	穿透深度，趋肤深度		die
 Ebene Welle	Ebene Wellen	电磁场	平面波	Ebenen Welle|Ebene Wellen|Ebenen Wellen	die
 Vakuum	Vakua	电磁场	真空	Vakuums	das
-elektrisches Feld	-	电磁场	电场	elektrische Feld|elektrischen Feld|elektrischem Feld|elektrischen Feldes|elektrischen Felds|elektrische Felder|elektrischen Feldern|elektrischer Felder|elektrischen Felder	das
-magnetisches Feld	-	电磁场	磁场	magnetische Feld|magnetischen Feld|magnetischem Feld|magnetischen Feldes|magnetischen Felds|magnetische Felder|magnetischen Feldern|magnetischer Felder|magnetischen Felder	das
+elektrisches Feld	elektrische Felder	电磁场	电场	elektrische Feld|elektrischen Feld|elektrischem Feld|elektrischen Feldes|elektrischen Felds|elektrische Felder|elektrischen Feldern|elektrischer Felder|elektrischen Felder	das
+magnetisches Feld	magnetische Felder	电磁场	磁场	magnetische Feld|magnetischen Feld|magnetischem Feld|magnetischen Feldes|magnetischen Felds|magnetische Felder|magnetischen Feldern|magnetischer Felder|magnetischen Felder	das
 elektrische Feldstärke	elektrische Feldstärken	电磁场	电场强度	elektrischen Feldstärke|elektrischer Feldstärke|elektrische Feldstärken|elektrischen Feldstärken|elektrischer Feldstärken	die
 magnetische Feldstärke	magnetische Feldstärken	电磁场	磁场强度	magnetischen Feldstärke|magnetischer Feldstärke|magnetische Feldstärken|magnetischen Feldstärken|magnetischer Feldstärken	die
 elektrische Flussdichte	elektrische Flussdichten	电磁场	电通密度，电位移	elektrischen Flussdichte|elektrischer Flussdichte|elektrische Flussdichten|elektrischen Flussdichten|elektrischer Flussdichten	die
 magnetische Flussdichte	magnetische Flussdichten	电磁场	磁通密度，磁感应强度	magnetischen Flussdichte|magnetischer Flussdichte|magnetische Flussdichten|magnetischen Flussdichten|magnetischer Flussdichten	die
-magnetischer Fluss	-	电磁场	磁通量	magnetische Fluss|magnetischen Fluss|magnetischem Fluss|magnetischen Flusses|magnetische Flüsse|magnetischen Flüssen|magnetischer Flüsse|magnetischen Flüsse	der
-magnetischer Widerstand	-	电磁场	磁阻	magnetische Widerstand|magnetischen Widerstand|magnetischem Widerstand|magnetischen Widerstands|magnetischen Widerstandes|magnetische Widerstände|magnetischen Widerständen|magnetischer Widerstände|magnetischen Widerstände	der
+magnetischer Fluss	magnetische Flüsse	电磁场	磁通量	magnetische Fluss|magnetischen Fluss|magnetischem Fluss|magnetischen Flusses|magnetische Flüsse|magnetischen Flüssen|magnetischer Flüsse|magnetischen Flüsse	der
+magnetischer Widerstand	magnetische Widerstände	电磁场	磁阻	magnetische Widerstand|magnetischen Widerstand|magnetischem Widerstand|magnetischen Widerstands|magnetischen Widerstandes|magnetische Widerstände|magnetischen Widerständen|magnetischer Widerstände|magnetischen Widerstände	der
 magnetische Spannung	magnetische Spannungen	电磁场	磁压降	magnetischen Spannung|magnetischer Spannung|magnetische Spannungen|magnetischen Spannungen|magnetischer Spannungen	die
 elektromagnetische Welle	elektromagnetische Wellen	电磁场	电磁波	elektromagnetischen Welle|elektromagnetischer Welle|elektromagnetische Wellen|elektromagnetischen Wellen|elektromagnetischer Wellen	die
 elektromagnetisch	-	电磁场	电磁的	elektromagnetische|elektromagnetischen|elektromagnetischer|elektromagnetisches|elektromagnetischem	
@@ -3500,11 +3500,11 @@ Vorsteuerung	Vorsteuerungen	控制工程	前馈控制		die
 Störgrößenaufschaltung	Störgrößenaufschaltungen	控制工程	扰动前馈补偿		die
 Ruhelage	Ruhelagen	控制工程	平衡点，静止位置		die
 Systemidentifikation	Systemidentifikationen	控制工程	系统辨识		die
-geschlossener Regelkreis	-	控制工程	闭环控制系统	geschlossene Regelkreis|geschlossenen Regelkreis|geschlossenem Regelkreis|geschlossenen Regelkreises|geschlossene Regelkreise|geschlossenen Regelkreisen|geschlossener Regelkreise|geschlossenen Regelkreise	der
-offener Regelkreis	-	控制工程	开环系统	offene Regelkreis|offenen Regelkreis|offenem Regelkreis|offenen Regelkreises|offene Regelkreise|offenen Regelkreisen|offener Regelkreise|offenen Regelkreise	der
+geschlossener Regelkreis	geschlossene Regelkreise	控制工程	闭环控制系统	geschlossene Regelkreis|geschlossenen Regelkreis|geschlossenem Regelkreis|geschlossenen Regelkreises|geschlossene Regelkreise|geschlossenen Regelkreisen|geschlossener Regelkreise|geschlossenen Regelkreise	der
+offener Regelkreis	offene Regelkreise	控制工程	开环系统	offene Regelkreis|offenen Regelkreis|offenem Regelkreis|offenen Regelkreises|offene Regelkreise|offenen Regelkreisen|offener Regelkreise|offenen Regelkreise	der
 stationäre Genauigkeit	stationäre Genauigkeiten	控制工程	稳态精度	stationären Genauigkeit|stationärer Genauigkeit|stationäre Genauigkeiten|stationären Genauigkeiten|stationärer Genauigkeiten	die
 bleibende Regelabweichung	bleibende Regelabweichungen	控制工程	稳态误差	bleibenden Regelabweichung|bleibender Regelabweichung|bleibende Regelabweichungen|bleibenden Regelabweichungen|bleibender Regelabweichungen	die
-dynamisches System	-	控制工程	动态系统	dynamische System|dynamischen System|dynamischem System|dynamischen Systems|dynamische Systeme|dynamischen Systemen|dynamischer Systeme|dynamischen Systeme	das
+dynamisches System	dynamische Systeme	控制工程	动态系统	dynamische System|dynamischen System|dynamischem System|dynamischen Systems|dynamische Systeme|dynamischen Systemen|dynamischer Systeme|dynamischen Systeme	das
 steuerbar	-	控制工程	可控的	steuerbare|steuerbaren|steuerbarer|steuerbares|steuerbarem	
 beobachtbar	-	控制工程	可观测的	beobachtbare|beobachtbaren|beobachtbarer|beobachtbares|beobachtbarem	
 asymptotisch	-	控制工程	渐近的	asymptotische|asymptotischen|asymptotischer|asymptotisches|asymptotischem	
@@ -3546,8 +3546,8 @@ Kommutierung	Kommutierungen	电力电子	换流，换相		die
 Zündwinkel	Zündwinkel	电力电子	触发角	Zündwinkels	der
 Netzteil	Netzteile	电力电子	电源（装置）	Netzteiles|Netzteils	das
 Kühlkörper	Kühlkörper	电力电子	散热器	Kühlkörpers	der
-lückender Betrieb	-	电力电子	电流断续模式（DCM）	lückende Betrieb|lückenden Betrieb|lückendem Betrieb|lückenden Betriebes|lückenden Betriebs|lückende Betriebe|lückenden Betrieben|lückender Betriebe|lückenden Betriebe	der
-nichtlückender Betrieb	-	电力电子	电流连续模式（CCM）	nichtlückende Betrieb|nichtlückenden Betrieb|nichtlückendem Betrieb|nichtlückenden Betriebes|nichtlückenden Betriebs|nichtlückende Betriebe|nichtlückenden Betrieben|nichtlückender Betriebe|nichtlückenden Betriebe	der
+lückender Betrieb	lückende Betriebe	电力电子	电流断续模式（DCM）	lückende Betrieb|lückenden Betrieb|lückendem Betrieb|lückenden Betriebes|lückenden Betriebs|lückende Betriebe|lückenden Betrieben|lückender Betriebe|lückenden Betriebe	der
+nichtlückender Betrieb	nichtlückende Betriebe	电力电子	电流连续模式（CCM）	nichtlückende Betrieb|nichtlückenden Betrieb|nichtlückendem Betrieb|nichtlückenden Betriebes|nichtlückenden Betriebs|nichtlückende Betriebe|nichtlückenden Betrieben|nichtlückender Betriebe|nichtlückenden Betriebe	der
 Energietechnik	-	电能技术	电能技术，能源工程		die
 Energieversorgung	Energieversorgungen	电能技术	能源供应，供电		die
 Energieversorgungsnetz	Energieversorgungsnetze	电能技术	供电网	Energieversorgungsnetzes	das
@@ -3667,11 +3667,11 @@ Fehlerrechnung	Fehlerrechnungen	测量技术	误差计算		die
 Analog-Digital-Umsetzer	Analog-Digital-Umsetzer	测量技术	模数转换器（ADC）	Analog-Digital-Umsetzers	der
 Digital-Analog-Umsetzer	Digital-Analog-Umsetzer	测量技术	数模转换器（DAC）	Digital-Analog-Umsetzers	der
 Abtast-Halte-Glied	Abtast-Halte-Glieder	测量技术	采样保持电路	Abtast-Halte-Glieds|Abtast-Halte-Gliedes	das
-systematischer Fehler	-	测量技术	系统误差	systematische Fehler|systematischen Fehler|systematischem Fehler|systematischen Fehlers|systematischen Fehlern	der
-zufälliger Fehler	-	测量技术	随机误差	zufällige Fehler|zufälligen Fehler|zufälligem Fehler|zufälligen Fehlers|zufälligen Fehlern	der
-relativer Fehler	-	测量技术	相对误差	relative Fehler|relativen Fehler|relativem Fehler|relativen Fehlers|relativen Fehlern	der
-absoluter Fehler	-	测量技术	绝对误差	absolute Fehler|absoluten Fehler|absolutem Fehler|absoluten Fehlers|absoluten Fehlern	der
-arithmetisches Mittel	-	测量技术	算术平均值	arithmetische Mittel|arithmetischen Mittel|arithmetischem Mittel|arithmetischen Mittels|arithmetischen Mitteln|arithmetischer Mittel	das
+systematischer Fehler	systematische Fehler	测量技术	系统误差	systematische Fehler|systematischen Fehler|systematischem Fehler|systematischen Fehlers|systematischen Fehlern	der
+zufälliger Fehler	zufällige Fehler	测量技术	随机误差	zufällige Fehler|zufälligen Fehler|zufälligem Fehler|zufälligen Fehlers|zufälligen Fehlern	der
+relativer Fehler	relative Fehler	测量技术	相对误差	relative Fehler|relativen Fehler|relativem Fehler|relativen Fehlers|relativen Fehlern	der
+absoluter Fehler	absolute Fehler	测量技术	绝对误差	absolute Fehler|absoluten Fehler|absolutem Fehler|absoluten Fehlers|absoluten Fehlern	der
+arithmetisches Mittel	arithmetische Mittel	测量技术	算术平均值	arithmetische Mittel|arithmetischen Mittel|arithmetischem Mittel|arithmetischen Mittels|arithmetischen Mitteln|arithmetischer Mittel	das
 Hochfrequenztechnik	-	高频技术	高频技术，射频工程		die
 Hochfrequenz	Hochfrequenzen	高频技术	高频，射频		die
 Mikrowelle	Mikrowellen	高频技术	微波；微波炉		die
@@ -3847,7 +3847,7 @@ Kommutator	Kommutatoren	量子力学	对易子；换向器（电机）	Kommutato
 Planck-Konstante	Planck-Konstanten	量子力学	普朗克常数		die
 Fotoeffekt	Fotoeffekte	量子力学	光电效应	Fotoeffekts|Fotoeffektes|Photoeffekte|Photoeffekten|Photoeffekts|Photoeffektes|Photoeffekt	der
 harmonischer Oszillator	harmonische Oszillatoren	量子力学	谐振子	harmonische Oszillator|harmonischen Oszillator|harmonischem Oszillator|harmonischen Oszillators|harmonische Oszillatoren|harmonischen Oszillatoren|harmonischer Oszillatoren	der
-angeregter Zustand	-	量子力学	激发态	angeregte Zustand|angeregten Zustand|angeregtem Zustand|angeregten Zustandes|angeregten Zustands|angeregte Zustände|angeregten Zuständen|angeregter Zustände|angeregten Zustände	der
+angeregter Zustand	angeregte Zustände	量子力学	激发态	angeregte Zustand|angeregten Zustand|angeregtem Zustand|angeregten Zustandes|angeregten Zustands|angeregte Zustände|angeregten Zuständen|angeregter Zustände|angeregten Zustände	der
 Robotik	-	机器人学	机器人学		die
 Roboter	Roboter	机器人学	机器人	Roboters	der
 Roboterarm	Roboterarme	机器人学	机械臂	Roboterarms|Roboterarmes	der
@@ -3910,7 +3910,7 @@ Instandhaltung	Instandhaltungen	自动化	维护，保养		die
 Verfügbarkeit	Verfügbarkeiten	自动化	可用性		die
 Inbetriebnahme	Inbetriebnahmen	自动化	投入运行，调试启用		die
 speicherprogrammierbare Steuerung	speicherprogrammierbare Steuerungen	自动化	可编程逻辑控制器（SPS，英文 PLC）	speicherprogrammierbaren Steuerung|speicherprogrammierbarer Steuerung|speicherprogrammierbare Steuerungen|speicherprogrammierbaren Steuerungen|speicherprogrammierbarer Steuerungen	die
-eingebettetes System	-	自动化	嵌入式系统	eingebettete System|eingebetteten System|eingebettetem System|eingebetteten Systems|eingebettete Systeme|eingebetteten Systemen|eingebetteter Systeme|eingebetteten Systeme	das
+eingebettetes System	eingebettete Systeme	自动化	嵌入式系统	eingebettete System|eingebetteten System|eingebettetem System|eingebetteten Systems|eingebettete Systeme|eingebetteten Systemen|eingebetteter Systeme|eingebetteten Systeme	das
 Wissensrepräsentation	Wissensrepräsentationen	人工智能	知识表示		die
 Wissensbasis	Wissensbasen	人工智能	知识库		die
 Expertensystem	Expertensysteme	人工智能	专家系统	Expertensystems	das
@@ -3928,8 +3928,8 @@ Grundlagenmodell	Grundlagenmodelle	人工智能	基础模型	Grundlagenmodells	d
 Schlussfolgern	-	人工智能	推理	Schlussfolgerns	das
 Agent	Agenten	人工智能	智能体；代理		der
 künstliche Intelligenz	-	人工智能	人工智能（KI）	künstlichen Intelligenz|künstlicher Intelligenz|künstliche Intelligenzen|künstlichen Intelligenzen|künstlicher Intelligenzen	die
-künstliches neuronales Netz	-	人工智能	人工神经网络	künstliche neuronale Netz|künstlichen neuronalen Netz|künstlichem neuronalem Netz|künstlichen neuronalen Netzes|künstliche neuronale Netze|künstlichen neuronalen Netzen|künstlicher neuronaler Netze|künstlichen neuronalen Netze	das
-neuronales Netz	-	人工智能	神经网络	neuronale Netz|neuronalen Netz|neuronalem Netz|neuronalen Netzes|neuronale Netze|neuronalen Netzen|neuronaler Netze|neuronalen Netze	das
+künstliches neuronales Netz	künstliche neuronale Netze	人工智能	人工神经网络	künstliche neuronale Netz|künstlichen neuronalen Netz|künstlichem neuronalem Netz|künstlichen neuronalen Netzes|künstliche neuronale Netze|künstlichen neuronalen Netzen|künstlicher neuronaler Netze|künstlichen neuronalen Netze	das
+neuronales Netz	neuronale Netze	人工智能	神经网络	neuronale Netz|neuronalen Netz|neuronalem Netz|neuronalen Netzes|neuronale Netze|neuronalen Netzen|neuronaler Netze|neuronalen Netze	das
 maschinelles Lernen	-	人工智能	机器学习	maschinelle Lernen|maschinellen Lernen|maschinellem Lernen|maschinellen Lernens	das
 maschinelles Sehen	-	人工智能	机器视觉	maschinelle Sehen|maschinellen Sehen|maschinellem Sehen|maschinellen Sehens	das
 Trainingsdatensatz	Trainingsdatensätze	机器学习	训练数据集	Trainingsdatensatzes	der
@@ -3974,7 +3974,7 @@ Hauptkomponentenanalyse	Hauptkomponentenanalysen	机器学习	主成分分析（
 unüberwachtes Lernen	-	机器学习	无监督学习	unüberwachte Lernen|unüberwachten Lernen|unüberwachtem Lernen|unüberwachten Lernens	das
 bestärkendes Lernen	-	机器学习	强化学习	bestärkende Lernen|bestärkenden Lernen|bestärkendem Lernen|bestärkenden Lernens	das
 tiefes Lernen	-	机器学习	深度学习	tiefe Lernen|tiefen Lernen|tiefem Lernen|tiefen Lernens	das
-faltendes neuronales Netz	-	机器学习	卷积神经网络	faltende neuronale Netz|faltenden neuronalen Netz|faltendem neuronalem Netz|faltenden neuronalen Netzes|faltende neuronale Netze|faltenden neuronalen Netzen|faltender neuronaler Netze|faltenden neuronalen Netze	das
+faltendes neuronales Netz	faltende neuronale Netze	机器学习	卷积神经网络	faltende neuronale Netz|faltenden neuronalen Netz|faltendem neuronalem Netz|faltenden neuronalen Netzes|faltende neuronale Netze|faltenden neuronalen Netzen|faltender neuronaler Netze|faltenden neuronalen Netze	das
 Umgebungswahrnehmung	Umgebungswahrnehmungen	具身智能	环境感知		die
 Wahrnehmung	Wahrnehmungen	具身智能	感知		die
 Tiefenkamera	Tiefenkameras	具身智能	深度相机		die
@@ -3993,7 +3993,7 @@ Simulationsumgebung	Simulationsumgebungen	具身智能	仿真环境		die
 Bewegungssteuerung	Bewegungssteuerungen	具身智能	运动控制		die
 verkörperte Intelligenz	-	具身智能	具身智能	verkörperten Intelligenz|verkörperter Intelligenz|verkörperte Intelligenzen|verkörperten Intelligenzen|verkörperter Intelligenzen	die
 verkörperte künstliche Intelligenz	-	具身智能	具身人工智能	verkörperten künstlichen Intelligenz|verkörperter künstlicher Intelligenz|verkörperte künstliche Intelligenzen|verkörperten künstlichen Intelligenzen|verkörperter künstlicher Intelligenzen	die
-humanoider Roboter	-	具身智能	人形机器人	humanoide Roboter|humanoiden Roboter|humanoidem Roboter|humanoiden Roboters|humanoiden Robotern	der
+humanoider Roboter	humanoide Roboter	具身智能	人形机器人	humanoide Roboter|humanoiden Roboter|humanoidem Roboter|humanoiden Roboters|humanoiden Robotern	der
 Werkstoffwissenschaft	Werkstoffwissenschaften	材料科学	材料科学		die
 Werkstoff	Werkstoffe	材料科学	材料	Werkstoffs|Werkstoffes	der
 Werkstoffkunde	-	材料科学	材料学		die
@@ -6749,9 +6749,9 @@ assoziativ	-	数学	满足结合律的；计算机技术中指相联的	assoziat
 bitseriell	-	数字技术	逐位串行的	bitserielle|bitseriellen|bitserieller|bitseriellem|bitserielles|bit-seriell|bit-serielle|bit-seriellen|bit-serieller|bit-seriellem|bit-serielles	
 nichtquellenfrei	-	电路理论	含有独立源的	nichtquellenfreie|nichtquellenfreien|nichtquellenfreier|nichtquellenfreiem|nichtquellenfreies	
 interruptfähig	-	计算机技术	支持中断的	interruptfähige|interruptfähigen|interruptfähiger|interruptfähigem|interruptfähiges|interrupt-fähig|interrupt-fähige|interrupt-fähigen|interrupt-fähiger|interrupt-fähigem|interrupt-fähiges	
-unärer Ausdruck	-	编程	一元表达式，文法中包括后缀表达式和施加一元运算符形成的表达式	Unärer-Ausdruck|unäre Ausdruck|unären Ausdruck|unärem Ausdruck|unären Ausdrucks|unären Ausdruckes|unäre Ausdrücke|unären Ausdrücken|unärer Ausdrücke|unären Ausdrücke	der
-additiver Ausdruck	-	编程	加法类表达式，包含加法和减法所在的优先级	Additiver-Ausdruck|additive Ausdruck|additiven Ausdruck|additivem Ausdruck|additiven Ausdrucks|additiven Ausdruckes|additive Ausdrücke|additiven Ausdrücken|additiver Ausdrücke|additiven Ausdrücke	der
-multiplikativer Ausdruck	-	编程	乘法类表达式，包含乘法、除法和取余所在的优先级	Multiplikativer-Ausdruck|multiplikative Ausdruck|multiplikativen Ausdruck|multiplikativem Ausdruck|multiplikativen Ausdrucks|multiplikativen Ausdruckes|multiplikative Ausdrücke|multiplikativen Ausdrücken|multiplikativer Ausdrücke|multiplikativen Ausdrücke	der
+unärer Ausdruck	unäre Ausdrücke	编程	一元表达式，文法中包括后缀表达式和施加一元运算符形成的表达式	Unärer-Ausdruck|unäre Ausdruck|unären Ausdruck|unärem Ausdruck|unären Ausdrucks|unären Ausdruckes|unäre Ausdrücke|unären Ausdrücken|unärer Ausdrücke|unären Ausdrücke	der
+additiver Ausdruck	additive Ausdrücke	编程	加法类表达式，包含加法和减法所在的优先级	Additiver-Ausdruck|additive Ausdruck|additiven Ausdruck|additivem Ausdruck|additiven Ausdrucks|additiven Ausdruckes|additive Ausdrücke|additiven Ausdrücken|additiver Ausdrücke|additiven Ausdrücke	der
+multiplikativer Ausdruck	multiplikative Ausdrücke	编程	乘法类表达式，包含乘法、除法和取余所在的优先级	Multiplikativer-Ausdruck|multiplikative Ausdruck|multiplikativen Ausdruck|multiplikativem Ausdruck|multiplikativen Ausdrucks|multiplikativen Ausdruckes|multiplikative Ausdrücke|multiplikativen Ausdrücken|multiplikativer Ausdrücke|multiplikativen Ausdrücke	der
 Lichterzeugung	-	光电子学	发光，光的产生		die
 Kantenemitter	Kantenemitter	光电子学	边发射激光器，从芯片侧面出光的激光二极管	Kantenemitters	der
 Oberflächenemitter	Oberflächenemitter	光电子学	面发射激光器，垂直于芯片表面出光，例如 VCSEL	Oberflächenemitters	der
@@ -9494,3 +9494,9 @@ insofern	-	学术德语	就此而言，在这一点上
 identifizieren	-	学术德语	识别；mit etwas identifizieren 把……与……视为等同	identifiziere|identifizierst|identifiziert|identifizierest|identifizieret|identifizierte|identifiziertest|identifizierten|identifiziertet|identifizierend|identifizierende|identifizierenden|identifizierender|identifizierendes|identifizierendem|identifizierter|identifiziertes|identifiziertem|identifizier	
 nachrechnen	-	数学	验算，核算	nachrechne|nachrechnest|nachrechnet|nachrechnete|nachrechnetest|nachrechneten|nachrechnetet|rechne nach|rechnest nach|rechnet nach|rechnete nach|rechnetest nach|rechneten nach|rechnetet nach|rechnen nach|nachzurechnen|nachrechnend|nachrechnende|nachrechnenden|nachrechnender|nachrechnendes|nachrechnendem|nachgerechnet|nachgerechnete|nachgerechneten|nachgerechneter|nachgerechnetes|nachgerechnetem	
 verwechseln	-	学术德语	混淆，弄混	verwechsle|verwechsele|verwechselst|verwechselt|verwechselte|verwechseltest|verwechselten|verwechseltet|verwechsel|verwechselnd|verwechselnde|verwechselnden|verwechselnder|verwechselndes|verwechselndem|verwechselter|verwechseltes|verwechseltem	
+das heißt	-	学术德语	也就是说，即；缩写为 d. h.	d. h.|d.h.|d h|dh	
+unter anderem	-	学术德语	其中包括，除其他外；缩写为 u. a.	u. a.|u.a.	
+siehe oben	-	学术德语	见上文；缩写为 s. o.	s. o.|s.o.	
+siehe unten	-	学术德语	见下文；缩写为 s. u.	s. u.|s.u.	
+ohne Beschränkung der Allgemeinheit	-	数学	不失一般性；缩写为 o. B. d. A.	o. B. d. A.|o.B.d.A.|oBdA|OBdA|o. E.	
+was zu beweisen war	-	数学	证毕；缩写为 w. z. b. w.	w. z. b. w.|w.z.b.w.|wzbw	
