@@ -10577,12 +10577,12 @@ kosinusförmig	-	学术德语	余弦形的，余弦变化的	cosinusförmig|cosi
 antikausal	-	学术德语	反因果的	antikausale|antikausalem|antikausalen|antikausaler|antikausales	
 mathematisch	-	学术德语	数学的，数学上的	mathematische|mathematischem|mathematischen|mathematischer|mathematisches	
 unidirektional	-	学术德语	单向的（仅单方向传输）	unidirektionale|unidirektionalem|unidirektionalen|unidirektionaler|unidirektionales	
-bspw	-	学术德语	例如（beispielsweise 的缩写）		
+bspw	-	学术德语	例如（beispielsweise 的缩写）	bspw.	
 sog	-	学术德语	所谓的（sogenannt 的缩写）		
 vergleiche	-	学术德语	参见		
 siehe	-	学术德语	见，参见		
-inkl	-	学术德语	包括，含（inklusive 的缩写）		
-allg	-	学术德语	一般地，一般的（allgemein 的缩写）		
+inkl	-	学术德语	包括，含（inklusive 的缩写）	inkl.	
+allg	-	学术德语	一般地，一般的（allgemein 的缩写）	allg.	
 stattdessen	-	学术德语	取而代之，而是		
 trotzdem	-	学术德语	尽管如此，依然		
 trotz	-	学术德语	尽管，虽然（介词，常接第二格）		
@@ -14779,3 +14779,550 @@ befüllen	-	编程	填充（数组、容器）	befülle|befüllst|befüllt|befü
 mitzählen	-	数字技术	一起计数，同步计数	mitzähle|mitzählst|mitzählt|mitzählest|mitzählet|mitzählte|mitzähltest|mitzählten|mitzähltet|zähle mit|zählst mit|zählt mit|zählest mit|zählet mit|zählte mit|zähltest mit|zählten mit|zähltet mit|zählen mit|zähl mit|mitzuzählen|mitzählend|mitzählende|mitzählenden|mitzählender|mitzählendes|mitzählendem|mitgezählt|mitgezählte|mitgezählten|mitgezählter|mitgezähltes|mitgezähltem	
 herunterzählen	-	数字技术	递减计数，倒数	herunterzähle|herunterzählst|herunterzählt|herunterzählest|herunterzählet|herunterzählte|herunterzähltest|herunterzählten|herunterzähltet|zähle herunter|zählst herunter|zählt herunter|zählest herunter|zählet herunter|zählte herunter|zähltest herunter|zählten herunter|zähltet herunter|zählen herunter|zähl herunter|herunterzuzählen|herunterzählend|herunterzählende|herunterzählenden|herunterzählender|herunterzählendes|herunterzählendem|heruntergezählt|heruntergezählte|heruntergezählten|heruntergezählter|heruntergezähltes|heruntergezähltem	
 rücksubstituieren	-	分析	回代，把换元代回原变量	rücksubstituiere|rücksubstituierst|rücksubstituiert|rücksubstituierte|rücksubstituierten|rücksubstituierter|rücksubstituiertes|rücksubstituiertem|rückzusubstituieren	
+Gemeinsamkeit	Gemeinsamkeiten	学术德语	共同点		die
+Lage	Lagen	数学	位置；情况		die
+Ort	Orte	数学	地点，位置；（数学）轨迹	Örter|Orts|Ortes|Orten|Örtern	der
+Steigerung	Steigerungen	学术德语	提高，增加		die
+Senkung	Senkungen	学术德语	降低		die
+Weg	Wege	物理	路径，路程；途径	Wegs|Weges|Wegen	der
+Umweg	Umwege	学术德语	绕路，间接途径	Umwegs|Umweges|Umwegen	der
+Trick	Tricks	学术德语	技巧，窍门		der
+Tipp	Tipps	学术德语	提示，建议		der
+Irrtum	Irrtümer	学术德语	错误，误解	Irrtumes|Irrtums|Irrtümern	der
+Missverständnis	Missverständnisse	学术德语	误解	Missverständnisses|Missverständnissen	das
+Verwechslung	Verwechslungen	学术德语	混淆，搞混		die
+Gefahr	Gefahren	学术德语	危险		die
+Risiko	Risiken	学术德语	风险	Risikos	das
+Schaden	Schäden	课程与技术	损坏，损失	Schadens	der
+Mangel	Mängel	学术德语	缺陷；缺乏	Mangels|Mängeln	der
+Preis	Preise	课程与技术	价格；代价	Preises|Preisen	der
+Gewinn	Gewinne	高频技术	（天线、放大器）增益；收益	Gewinnes|Gewinns|Gewinnen	der
+Messspitze	Messspitzen	测量技术	测量探针		die
+Messdauer	-	测量技术	测量持续时间		die
+Messzeit	Messzeiten	测量技术	测量时间		die
+Messrate	Messraten	测量技术	测量速率		die
+Messaufbau	Messaufbauten	测量技术	测量装置，实验搭建	Messaufbaus|Messaufbaues	der
+Messanordnung	Messanordnungen	测量技术	测量布置		die
+Messspannung	Messspannungen	测量技术	测量电压，被测电压		die
+Skalenendwert	Skalenendwerte	测量技术	满刻度值，满量程值	Skalenendwertes|Skalenendwerts|Skalenendwerten	der
+Skalenteil	Skalenteile	测量技术	刻度格，一格	Skalenteils|Skalenteiles|Skalenteilen	der
+Ablesefehler	Ablesefehler	测量技术	读数误差	Ablesefehlers|Ablesefehlern	der
+Ablesegenauigkeit	Ablesegenauigkeiten	测量技术	读数精度		die
+Anzeigefehler	Anzeigefehler	测量技术	示值误差	Anzeigefehlers|Anzeigefehlern	der
+Garantiefehlergrenze	Garantiefehlergrenzen	测量技术	厂家保证的误差限		die
+Fehlerband	Fehlerbänder	测量技术	误差带	Fehlerbands|Fehlerbandes|Fehlerbändern	das
+Größtfehler	Größtfehler	测量技术	最大误差，各误差绝对值相加得到的上界	Größtfehlers|Größtfehlern	der
+Nullpunktabweichung	Nullpunktabweichungen	测量技术	零点偏差		die
+Einschwingfehler	Einschwingfehler	测量技术	建立误差，未完全稳定引起的误差	Einschwingfehlers|Einschwingfehlern	der
+Kalibrierkurve	Kalibrierkurven	测量技术	校准曲线		die
+Kalibrierfaktor	Kalibrierfaktoren	测量技术	校准系数	Kalibrierfaktors	der
+Referenzmessung	Referenzmessungen	测量技术	参考测量		die
+Vergleichsmessung	Vergleichsmessungen	测量技术	对比测量		die
+Ansprechzeit	Ansprechzeiten	测量技术	响应时间		die
+Langzeitstabilität	-	测量技术	长期稳定性		die
+Temperaturkompensation	Temperaturkompensationen	测量技术	温度补偿		die
+Viertelbrücke	Viertelbrücken	测量技术	四分之一桥，只有一个有源应变片的电桥		die
+Vierleiterschaltung	Vierleiterschaltungen	测量技术	四线制接法，可消除引线电阻的影响		die
+Dreileiterschaltung	Dreileiterschaltungen	测量技术	三线制接法		die
+Zweileiterschaltung	Zweileiterschaltungen	测量技术	两线制接法		die
+Strommesszange	Strommesszangen	测量技术	钳形电流表，电流钳		die
+Frequenzmessung	Frequenzmessungen	测量技术	频率测量		die
+Drehzahlmessung	Drehzahlmessungen	测量技术	转速测量		die
+Kraftmessung	Kraftmessungen	测量技术	力的测量		die
+Druckmessung	Druckmessungen	测量技术	压力测量		die
+Durchflussmessung	Durchflussmessungen	测量技术	流量测量		die
+Füllstandsmessung	Füllstandsmessungen	测量技术	液位测量，料位测量		die
+Wegmessung	Wegmessungen	测量技术	位移测量		die
+Abstandsmessung	Abstandsmessungen	测量技术	距离测量		die
+Tastkopfabgleich	Tastkopfabgleiche	测量技术	探头补偿调节	Tastkopfabgleichs|Tastkopfabgleiches|Tastkopfabgleichen	der
+Triggerpegel	Triggerpegel	测量技术	触发电平	Triggerpegels|Triggerpegeln	der
+Zeitablenkung	Zeitablenkungen	测量技术	水平扫描，时基扫描		die
+Bildröhre	Bildröhren	测量技术	显像管		die
+Oszillogramm	Oszillogramme	测量技术	示波图，示波器波形	Oszillogramms|Oszillogrammen	das
+Signalgenerator	Signalgeneratoren	测量技术	信号发生器	Signalgenerators	der
+Effektivwertmessung	Effektivwertmessungen	测量技术	有效值测量		die
+Crestfaktor	Crestfaktoren	测量技术	波峰因数，峰值与有效值之比	Crestfaktors	der
+Bandbegrenzung	Bandbegrenzungen	信号处理	限带，带宽限制		die
+Rampenumsetzer	Rampenumsetzer	测量技术	斜坡型模数转换器	Rampenumsetzers|Rampenumsetzern	der
+Mittelung	Mittelungen	信号处理	求平均，平均		die
+Glättungsfilter	Glättungsfilter	信号处理	平滑滤波器	Glättungsfilters|Glättungsfiltern	das|der
+Rauschunterdrückung	Rauschunterdrückungen	信号处理	噪声抑制，降噪		die
+Störunterdrückung	Störunterdrückungen	电磁兼容	干扰抑制		die
+Einstreuung	Einstreuungen	电磁兼容	耦合进来的干扰		die
+Störeinstrahlung	Störeinstrahlungen	电磁兼容	辐射干扰的侵入		die
+Differenzmessung	Differenzmessungen	测量技术	差分测量		die
+Gegentaktsignal	Gegentaktsignale	电磁兼容	差模信号	Gegentaktsignals|Gegentaktsignalen	das
+Potentialtrennung	Potentialtrennungen	电路与器件	电气隔离	Potenzialtrennung|Potenzialtrennungen	die
+Reedkontakt	Reedkontakte	测量技术	干簧管触点	Reedkontakts|Reedkontaktes|Reedkontakten|Reed-Kontakt	der
+Feuchtesensor	Feuchtesensoren	测量技术	湿度传感器	Feuchtesensors	der
+Gassensor	Gassensoren	测量技术	气体传感器	Gassensors	der
+Neigungssensor	Neigungssensoren	测量技术	倾角传感器	Neigungssensors	der
+Füllstandssensor	Füllstandssensoren	测量技术	液位传感器	Füllstandssensors	der
+Magnetfeldsensor	Magnetfeldsensoren	测量技术	磁场传感器	Magnetfeldsensors	der
+Bewegungsmelder	Bewegungsmelder	测量技术	运动探测器，人体感应器	Bewegungsmelders|Bewegungsmeldern	der
+Rauchmelder	Rauchmelder	测量技术	烟雾报警器	Rauchmelders|Rauchmeldern	der
+Streckenparameter	Streckenparameter	控制工程	被控对象参数	Streckenparameters|Streckenparametern	der
+Reglereinstellung	Reglereinstellungen	控制工程	控制器整定		die
+Reglerausgang	Reglerausgänge	控制工程	控制器输出	Reglerausgangs|Reglerausganges|Reglerausgängen	der
+Regelgesetz	Regelgesetze	控制工程	控制律	Regelgesetzes|Regelgesetzen	das
+Regelalgorithmus	Regelalgorithmen	控制工程	控制算法		der
+Regelungssystem	Regelungssysteme	控制工程	控制系统	Regelungssystems|Regelungssystemen	das
+Beobachterentwurf	Beobachterentwürfe	控制工程	观测器设计	Beobachterentwurfs|Beobachterentwurfes|Beobachterentwürfen	der
+Beobachterpol	Beobachterpole	控制工程	观测器极点	Beobachterpols|Beobachterpolen	der
+Zustandsschätzung	Zustandsschätzungen	控制工程	状态估计		die
+Zustandsmodell	Zustandsmodelle	控制工程	状态模型	Zustandsmodells|Zustandsmodellen	das
+Zustandsmatrix	Zustandsmatrizen	控制工程	状态矩阵，系统矩阵	Zustandsmatrizes|Zustandsmatrices	die
+Pollage	Pollagen	控制工程	极点位置		die
+Polverteilung	Polverteilungen	控制工程	极点分布		die
+Pol-Nullstellen-Kürzung	Pol-Nullstellen-Kürzungen	控制工程	零极点对消		die
+Frequenzkennlinie	Frequenzkennlinien	控制工程	频率特性曲线		die
+Durchtrittskreisfrequenz	Durchtrittskreisfrequenzen	控制工程	穿越角频率，幅值为 1 处的角频率		die
+Knickfrequenz	Knickfrequenzen	控制工程	转折频率		die
+Stabilitätsrand	Stabilitätsränder	控制工程	稳定边界	Stabilitätsrands|Stabilitätsrandes|Stabilitätsrändern	der
+Stabilitätsgebiet	Stabilitätsgebiete	控制工程	稳定区域	Stabilitätsgebiets|Stabilitätsgebietes|Stabilitätsgebieten	das
+Routhschema	Routhschemas	控制工程	劳斯表	Routhschemata|Routhschemen|Routh-Schema|Routh-Schemas	das
+Nyquistkurve	Nyquistkurven	控制工程	奈奎斯特曲线	Nyquist-Kurve|Nyquist-Kurven	die
+Sprunghöhe	Sprunghöhen	控制工程	阶跃幅值，跃变高度		die
+Rampenantwort	Rampenantworten	控制工程	斜坡响应		die
+Vorhalteglied	Vorhalteglieder	控制工程	超前环节	Vorhalteglieds|Vorhaltegliedes|Vorhaltegliedern	das
+Proportionalglied	Proportionalglieder	控制工程	比例环节	Proportionalglieds|Proportionalgliedes|Proportionalgliedern	das
+Integralglied	Integralglieder	控制工程	积分环节	Integralglieds|Integralgliedes|Integralgliedern	das
+Differenzierglied	Differenzierglieder	控制工程	微分环节	Differenzierglieds|Differenziergliedes|Differenziergliedern	das
+Proportionalanteil	Proportionalanteile	控制工程	比例部分（P 部分）	Proportionalanteils|Proportionalanteiles|Proportionalanteilen	der
+Integralanteil	Integralanteile	控制工程	积分部分（I 部分）	Integralanteils|Integralanteiles|Integralanteilen	der
+Differentialanteil	Differentialanteile	控制工程	微分部分（D 部分）	Differentialanteils|Differentialanteiles|Differentialanteilen|Differenzialanteil|Differenzialanteils|Differenzialanteile	der
+Kaskadenregler	Kaskadenregler	控制工程	串级控制器	Kaskadenreglers|Kaskadenreglern	der
+Abtastregelung	Abtastregelungen	控制工程	采样控制		die
+Abtastsystem	Abtastsysteme	控制工程	采样系统	Abtastsystems|Abtastsystemen	das
+Optimalregler	Optimalregler	控制工程	最优控制器	Optimalreglers|Optimalreglern	der
+Riccati-Gleichung	Riccati-Gleichungen	控制工程	里卡蒂方程	Riccatigleichung|Riccatigleichungen	die
+Gütefunktional	Gütefunktionale	控制工程	性能泛函，最优控制中要最小化的指标	Gütefunktionals|Gütefunktionalen	das
+Gütemaß	Gütemaße	控制工程	性能指标	Gütemaßes|Gütemaßen	das
+Modellunsicherheit	Modellunsicherheiten	控制工程	模型不确定性		die
+Parameterunsicherheit	Parameterunsicherheiten	控制工程	参数不确定性		die
+Parameterschätzung	Parameterschätzungen	控制工程	参数估计		die
+Identifikation	Identifikationen	控制工程	辨识；识别		die
+Modellbildung	Modellbildungen	控制工程	建模		die
+Modellordnung	Modellordnungen	控制工程	模型阶数		die
+Ordnungsreduktion	Ordnungsreduktionen	控制工程	降阶		die
+Phasenebene	Phasenebenen	控制工程	相平面		die
+Einzugsgebiet	Einzugsgebiete	控制工程	吸引域	Einzugsgebiets|Einzugsgebietes|Einzugsgebieten	das
+Signalflussgraph	Signalflussgraphen	控制工程	信号流图		der
+Verzweigungspunkt	Verzweigungspunkte	控制工程	分支点，引出点	Verzweigungspunktes|Verzweigungspunkts|Verzweigungspunkten	der
+Summierstelle	Summierstellen	控制工程	求和点		die
+Kreisschaltung	Kreisschaltungen	控制工程	反馈连接		die
+Vorwärtszweig	Vorwärtszweige	控制工程	前向通路	Vorwärtszweigs|Vorwärtszweiges|Vorwärtszweigen	der
+Rückwärtszweig	Rückwärtszweige	控制工程	反馈通路	Rückwärtszweigs|Rückwärtszweiges|Rückwärtszweigen	der
+Störsprung	Störsprünge	控制工程	阶跃扰动	Störsprunges|Störsprungs|Störsprüngen	der
+Sollwertvorgabe	Sollwertvorgaben	控制工程	给定值设定		die
+Istwertgeber	Istwertgeber	控制工程	实际值传感器	Istwertgebers|Istwertgebern	der
+Stelleinrichtung	Stelleinrichtungen	控制工程	执行装置		die
+Stellbereich	Stellbereiche	控制工程	调节范围	Stellbereichs|Stellbereichen	der
+Stellventil	Stellventile	控制工程	调节阀	Stellventils|Stellventilen	das
+Stellenergie	Stellenergien	控制工程	控制能量		die
+Ventilstellung	Ventilstellungen	控制工程	阀门开度，阀位		die
+Schleppabstand	Schleppabstände	控制工程	跟踪滞后量，速度误差	Schleppabstands|Schleppabstandes|Schleppabständen	der
+Einregelzeit	Einregelzeiten	控制工程	调节时间		die
+Beharrungswert	Beharrungswerte	控制工程	稳态值	Beharrungswertes|Beharrungswerts|Beharrungswerten	der
+Beruhigungszeit	Beruhigungszeiten	控制工程	稳定时间，调节时间		die
+Widerstandsanpassung	Widerstandsanpassungen	电路理论	电阻匹配		die
+Schleifenmatrix	Schleifenmatrizen	电路理论	回路矩阵	Schleifenmatrizes|Schleifenmatrices	die
+Festzeiger	Festzeiger	电路理论	静止相量，不含旋转因子的复数振幅	Festzeigers|Festzeigern	der
+Wechselgröße	Wechselgrößen	电路理论	交变量，平均值为零的周期量		die
+Gleichgröße	Gleichgrößen	电路理论	直流量		die
+Farbcode	Farbcodes	电路与器件	色环编码		der
+Normreihe	Normreihen	电路与器件	标准系列（如电阻的 E12、E24）		die
+Tantalkondensator	Tantalkondensatoren	电路与器件	钽电容	Tantalkondensators	der
+Vorwärtsspannung	Vorwärtsspannungen	半导体物理	正向电压		die
+Bestückungsplan	Bestückungspläne	电路与器件	元件布置图	Bestückungsplans|Bestückungsplanes|Bestückungsplänen	der
+Pinabstand	Pinabstände	电路与器件	引脚间距	Pinabstands|Pinabstandes|Pinabständen	der
+Kernimplikant	Kernimplikanten	数字技术	核心质蕴涵项，必须保留的质蕴涵项		der
+Laufzeitunterschied	Laufzeitunterschiede	数字技术	传播延时差	Laufzeitunterschiedes|Laufzeitunterschieds|Laufzeitunterschieden	der
+Zustandsgraph	Zustandsgraphen	数字技术	状态图		der
+Zustandscodierung	Zustandscodierungen	数字技术	状态编码		die
+Pegelwandler	Pegelwandler	数字技术	电平转换器	Pegelwandlers|Pegelwandlern	der
+Hochpegel	Hochpegel	数字技术	高电平	Hochpegels|Hochpegeln	der
+Tiefpegel	Tiefpegel	数字技术	低电平	Tiefpegels|Tiefpegeln	der
+Rückkopplungspfad	Rückkopplungspfade	数字技术	反馈路径	Rückkopplungspfads|Rückkopplungspfades|Rückkopplungspfaden	der
+Verdrahtungskanal	Verdrahtungskanäle	微电子	布线通道	Verdrahtungskanals|Verdrahtungskanales|Verdrahtungskanälen	der
+Entwurfsregelprüfung	Entwurfsregelprüfungen	微电子	设计规则检查（DRC）		die
+Ausbeuteverlust	Ausbeuteverluste	微电子	良率损失	Ausbeuteverlustes|Ausbeuteverlusts|Ausbeuteverlusten	der
+Reflexionsgesetz	Reflexionsgesetze	光子学	反射定律	Reflexionsgesetzes|Reflexionsgesetzen	das
+Beugungsmuster	Beugungsmuster	光子学	衍射图样	Beugungsmusters|Beugungsmustern	das
+Brennebene	Brennebenen	光子学	焦平面		die
+Gegenstandsweite	Gegenstandsweiten	光子学	物距		die
+Bildweite	Bildweiten	光子学	像距		die
+Abbildungsgleichung	Abbildungsgleichungen	光子学	成像公式		die
+Strahlengang	Strahlengänge	光子学	光路	Strahlengangs|Strahlenganges|Strahlengängen	der
+Strahldurchmesser	Strahldurchmesser	光子学	光束直径	Strahldurchmessers|Strahldurchmessern	der
+Strahldivergenz	Strahldivergenzen	光子学	光束发散角		die
+Hohlspiegel	Hohlspiegel	光子学	凹面镜	Hohlspiegels|Hohlspiegeln	der
+Resonatorlänge	Resonatorlängen	光子学	谐振腔长度		die
+Resonatormode	Resonatormoden	光子学	腔模，谐振腔模式		die
+Kernradius	Kernradien	光子学	纤芯半径；核半径		der
+Mantel	Mäntel	光子学	（光纤）包层；（电缆）护套	Mantels|Mänteln	der
+Pulsverbreiterung	Pulsverbreiterungen	光子学	脉冲展宽		die
+Photonenenergie	Photonenenergien	光子学	光子能量		die
+Strahlstärke	Strahlstärken	光子学	辐射强度（单位 W/sr）		die
+Emissionsspektrum	Emissionsspektren	光子学	发射光谱	Emissionsspektra|Emissionsspektrums	das
+Kerbe	Kerben	材料科学	缺口		die
+Kerbwirkung	Kerbwirkungen	材料科学	缺口效应，缺口处的应力集中		die
+Rissbildung	Rissbildungen	材料科学	裂纹形成		die
+Rissausbreitung	Rissausbreitungen	材料科学	裂纹扩展		die
+Korngröße	Korngrößen	材料科学	晶粒尺寸		die
+Substitutionsatom	Substitutionsatome	材料科学	置换原子	Substitutionsatoms|Substitutionsatomen	das
+Gitterparameter	Gitterparameter	材料科学	晶格参数	Gitterparameters|Gitterparametern	der
+Gitterebene	Gitterebenen	材料科学	晶面		die
+Vielkristall	Vielkristalle	材料科学	多晶体	Vielkristalls|Vielkristallen	der
+Erstarrung	Erstarrungen	材料科学	凝固		die
+Keimbildung	Keimbildungen	材料科学	形核，晶核形成		die
+Ausscheidung	Ausscheidungen	材料科学	析出，析出物		die
+Halbzeug	Halbzeuge	材料科学	半成品（板材、管材、型材等）	Halbzeugs|Halbzeuges|Halbzeugen	das
+Lötverbindung	Lötverbindungen	电路与器件	焊接连接，焊点		die
+Oberflächenrauheit	Oberflächenrauheiten	材料科学	表面粗糙度		die
+Biegebalken	Biegebalken	工程力学	受弯梁	Biegebalkens	der
+Seil	Seile	工程力学	绳索	Seils|Seiles|Seilen	das
+Flaschenzug	Flaschenzüge	工程力学	滑轮组	Flaschenzuges|Flaschenzugs|Flaschenzügen	der
+Flächenschwerpunkt	Flächenschwerpunkte	工程力学	形心	Flächenschwerpunktes|Flächenschwerpunkts|Flächenschwerpunkten	der
+Verdrehwinkel	Verdrehwinkel	工程力学	扭转角	Verdrehwinkels|Verdrehwinkeln	der
+Haftreibungskoeffizient	Haftreibungskoeffizienten	工程力学	静摩擦系数		der
+Reibbeiwert	Reibbeiwerte	工程力学	摩擦系数	Reibbeiwertes|Reibbeiwerts|Reibbeiwerten	der
+Drehpunkt	Drehpunkte	工程力学	支点，转动中心	Drehpunktes|Drehpunkts|Drehpunkten	der
+Momentanpol	Momentanpole	工程力学	速度瞬心	Momentanpols|Momentanpolen	der
+Energiesatz	Energiesätze	物理	能量守恒定律	Energiesatzes|Energiesätzen	der
+Wurfweite	Wurfweiten	物理	射程，抛射距离		die
+Wurfparabel	Wurfparabeln	物理	抛物线轨迹		die
+Federsteifigkeit	Federsteifigkeiten	工程力学	弹簧刚度		die
+Dämpfungskraft	Dämpfungskräfte	工程力学	阻尼力	Dämpfungskräften	die
+Fadenpendel	Fadenpendel	物理	单摆	Fadenpendels|Fadenpendeln	das
+Einmassenschwinger	Einmassenschwinger	工程力学	单自由度振子	Einmassenschwingers|Einmassenschwingern	der
+Scheinkraft	Scheinkräfte	工程力学	惯性力，非惯性系中的虚拟力	Scheinkräften	die
+Auftrieb	Auftriebe	物理	浮力；（机翼）升力	Auftriebs|Auftriebes|Auftrieben	der
+Luftwiderstand	Luftwiderstände	物理	空气阻力	Luftwiderstands|Luftwiderstandes|Luftwiderständen	der
+machen	-	学术德语	做；使得	mache|machst|macht|machest|machet|machte|machtest|machten|machtet|mach|machend|machende|machenden|machender|machendes|machendem|gemacht|gemachte|gemachten|gemachter|gemachtes|gemachtem	
+holen	-	编程	取，取来（数据、指令）	hole|holst|holt|holest|holet|holte|holtest|holten|holtet|hol|holend|holende|holenden|holender|holendes|holendem|geholt|geholte|geholten|geholter|geholtes|geholtem	
+kommen	-	学术德语	来；zu etwas kommen：发生，出现	komme|kommst|kommt|kommest|kommet|kam|kamst|kamen|kamt|käme|kämest|kämen|kämet|komm|kommend|kommende|kommenden|kommender|kommendes|kommendem|gekommen|gekommene|gekommenen|gekommener|gekommenes|gekommenem	
+hinzukommen	-	学术德语	另外还有，加入	hinzukomme|hinzukommst|hinzukommt|hinzukommest|hinzukommet|hinzukam|hinzukamst|hinzukamen|hinzukamt|hinzukäme|hinzukämest|hinzukämen|hinzukämet|komme hinzu|kommst hinzu|kommt hinzu|kommest hinzu|kommet hinzu|kam hinzu|kamst hinzu|kamen hinzu|kamt hinzu|käme hinzu|kämest hinzu|kämen hinzu|kämet hinzu|kommen hinzu|komm hinzu|hinzuzukommen|hinzukommend|hinzukommende|hinzukommenden|hinzukommender|hinzukommendes|hinzukommendem|hinzugekommen|hinzugekommene|hinzugekommenen|hinzugekommener|hinzugekommenes|hinzugekommenem	
+fahren	-	工程力学	行驶	fahre|fährst|fährt|fahrt|fahrest|fahret|fuhr|fuhrst|fuhren|fuhrt|fahr|fahrend|fahrende|fahrenden|fahrender|fahrendes|fahrendem|gefahren|gefahrene|gefahrenen|gefahrener|gefahrenes|gefahrenem	
+sitzen	-	学术德语	坐；位于	sitze|sitzt|sitzest|sitzet|saß|saßt|saßen|säße|säßest|säßen|säßet|sitz|sitzend|sitzende|sitzenden|sitzender|sitzendes|sitzendem|gesessen|gesessene|gesessenen|gesessener|gesessenes|gesessenem	
+schauen	-	学术德语	看	schaue|schaust|schaut|schauest|schauet|schaute|schautest|schauten|schautet|schau|schauend|schauende|schauenden|schauender|schauendes|schauendem|geschaut|geschaute|geschauten|geschauter|geschautes|geschautem	
+hören	-	学术德语	听；修读（课程）	höre|hörst|hört|hörest|höret|hörte|hörtest|hörten|hörtet|hör|hörend|hörende|hörenden|hörender|hörendes|hörendem|gehört|gehörte|gehörten|gehörter|gehörtes|gehörtem	
+sagen	-	学术德语	说，表示	sage|sagst|sagt|sagest|saget|sagte|sagtest|sagten|sagtet|sag|sagend|sagende|sagenden|sagender|sagendes|sagendem|gesagt|gesagte|gesagten|gesagter|gesagtes|gesagtem	
+reden	-	学术德语	谈论，讲	rede|redest|redet|redete|redetest|redeten|redetet|redend|redende|redenden|redender|redendes|redendem|geredet|geredete|geredeten|geredeter|geredetes|geredetem	
+denken	-	学术德语	想，思考	denke|denkst|denkt|denkest|denket|dachte|dachtest|dachten|dachtet|dächte|dächtest|dächten|dächtet|denk|denkend|denkende|denkenden|denkender|denkendes|denkendem|gedacht|gedachte|gedachten|gedachter|gedachtes|gedachtem	
+glauben	-	学术德语	相信，认为	glaube|glaubst|glaubt|glaubest|glaubet|glaubte|glaubtest|glaubten|glaubtet|glaub|glaubend|glaubende|glaubenden|glaubender|glaubendes|glaubendem|geglaubt|geglaubte|geglaubten|geglaubter|geglaubtes|geglaubtem	
+meinen	-	学术德语	认为；意思是	meine|meinst|meint|meinest|meinet|meinte|meintest|meinten|meintet|meinend|meinende|meinenden|meinender|meinendes|meinendem|gemeint|gemeinte|gemeinten|gemeinter|gemeintes|gemeintem	
+lernen	-	学术德语	学习	lerne|lernst|lernt|lernest|lernet|lernte|lerntest|lernten|lerntet|lern|lernend|lernende|lernenden|lernender|lernendes|lernendem|gelernt|gelernte|gelernten|gelernter|gelerntes|gelerntem	
+lehren	-	学术德语	教授，讲授	lehre|lehrst|lehrt|lehrest|lehret|lehrte|lehrtest|lehrten|lehrtet|lehr|lehrend|lehrende|lehrenden|lehrender|lehrendes|lehrendem|gelehrt|gelehrte|gelehrten|gelehrter|gelehrtes|gelehrtem	
+üben	-	学术德语	练习	übe|übst|übt|übest|übet|übte|übtest|übten|übtet|üb|übend|übende|übenden|übender|übendes|übendem|geübt|geübte|geübten|geübter|geübtes|geübtem	
+heben	-	工程力学	举起，提升	hebe|hebst|hebt|hebest|hebet|hob|hobst|hoben|hobt|höbe|höbest|höben|höbet|heb|hebend|hebende|hebenden|hebender|hebendes|hebendem|gehoben|gehobene|gehobenen|gehobener|gehobenes|gehobenem	
+werfen	-	工程力学	抛，投；（编程）抛出异常	werfe|wirfst|wirft|werft|werfest|werfet|warf|warfst|warfen|warft|würfe|würfest|würfen|würfet|wirf|werfend|werfende|werfenden|werfender|werfendes|werfendem|geworfen|geworfene|geworfenen|geworfener|geworfenes|geworfenem	
+fangen	-	编程	捕获（异常）；抓住	fange|fängst|fängt|fangt|fangest|fanget|fing|fingst|fingen|fingt|finge|fingest|finget|fangend|fangende|fangenden|fangender|fangendes|fangendem|gefangen|gefangene|gefangenen|gefangener|gefangenes|gefangenem	
+schlagen	-	工程力学	敲打，撞击	schlage|schlägst|schlägt|schlagt|schlagest|schlaget|schlug|schlugst|schlugen|schlugt|schlüge|schlügest|schlügen|schlüget|schlagend|schlagende|schlagenden|schlagender|schlagendes|schlagendem|geschlagen|geschlagene|geschlagenen|geschlagener|geschlagenes|geschlagenem	
+kosten	-	课程与技术	花费，需要（费用、时间）	koste|kostest|kostet|kostete|kostetest|kosteten|kostetet|kostend|kostende|kostenden|kostender|kostendes|kostendem|gekostet|gekostete|gekosteten|gekosteter|gekostetes|gekostetem	
+kaufen	-	课程与技术	购买	kaufe|kaufst|kauft|kaufest|kaufet|kaufte|kauftest|kauften|kauftet|kaufend|kaufende|kaufenden|kaufender|kaufendes|kaufendem|gekauft|gekaufte|gekauften|gekaufter|gekauftes|gekauftem	
+verkaufen	-	课程与技术	出售	verkaufe|verkaufst|verkauft|verkaufest|verkaufet|verkaufte|verkauftest|verkauften|verkauftet|verkaufend|verkaufende|verkaufenden|verkaufender|verkaufendes|verkaufendem|verkaufter|verkauftes|verkauftem	
+gelingen	-	学术德语	成功（es gelingt mir：我做成了）	gelinge|gelingst|gelingt|gelingest|gelinget|gelang|gelangst|gelangen|gelangt|gelänge|gelängest|gelängen|gelänget|geling|gelingend|gelingende|gelingenden|gelingender|gelingendes|gelingendem|gelungen|gelungene|gelungenen|gelungener|gelungenes|gelungenem	
+misslingen	-	学术德语	失败，没有成功	misslinge|misslingst|misslingt|misslingest|misslinget|misslang|misslangst|misslangen|misslangt|misslänge|misslängest|misslängen|misslänget|missling|misslingend|misslingende|misslingenden|misslingender|misslingendes|misslingendem|misslungen|misslungene|misslungenen|misslungener|misslungenes|misslungenem	
+scheitern	-	学术德语	失败	scheitere|scheitre|scheiterst|scheitert|scheiterte|scheitertest|scheiterten|scheitertet|scheiter|scheiternd|scheiternde|scheiternden|scheiternder|scheiterndes|scheiterndem|gescheitert|gescheiterte|gescheiterten|gescheiterter|gescheitertes|gescheitertem	
+planen	-	学术德语	计划，规划	plane|planst|plant|planest|planet|plante|plantest|planten|plantet|planend|planende|planenden|planender|planendes|planendem|geplant|geplante|geplanten|geplanter|geplantes|geplantem	
+bestellen	-	课程与技术	订购	bestelle|bestellst|bestellt|bestellest|bestellet|bestellte|bestelltest|bestellten|bestelltet|bestell|bestellend|bestellende|bestellenden|bestellender|bestellendes|bestellendem|bestellter|bestelltes|bestelltem	
+mangeln	-	学术德语	缺少（es mangelt an）	mangele|mangle|mangelst|mangelt|mangelte|mangeltest|mangelten|mangeltet|mangelnd|mangelnde|mangelnden|mangelnder|mangelndes|mangelndem|gemangelt|gemangelte|gemangelten|gemangelter|gemangeltes|gemangeltem	
+übertreffen	-	学术德语	超过，优于	übertreffe|übertriffst|übertrifft|übertrefft|übertreffest|übertreffet|übertraf|übertrafst|übertrafen|übertraft|überträfe|überträfest|überträfen|überträfet|übertriff|übertreffend|übertreffende|übertreffenden|übertreffender|übertreffendes|übertreffendem|übertroffen|übertroffene|übertroffenen|übertroffener|übertroffenes|übertroffenem	
+ähneln	-	学术德语	与……相似（+ 第三格）	ähnele|ähnle|ähnelst|ähnelt|ähnelte|ähneltest|ähnelten|ähneltet|ähnel|ähnelnd|ähnelnde|ähnelnden|ähnelnder|ähnelndes|ähnelndem|geähnelt|geähnelte|geähnelten|geähnelter|geähneltes|geähneltem	
+illustrieren	-	学术德语	用图说明，举例说明	illustriere|illustrierst|illustriert|illustrierest|illustrieret|illustrierte|illustriertest|illustrierten|illustriertet|illustrierend|illustrierende|illustrierenden|illustrierender|illustrierendes|illustrierendem|illustrierter|illustriertes|illustriertem	
+scheinen	-	学术德语	似乎，看起来；发光	scheine|scheinst|scheint|scheinest|scheinet|schien|schienst|schienen|schient|schiene|schienest|schienet|scheinend|scheinende|scheinenden|scheinender|scheinendes|scheinendem|geschienen|geschienene|geschienenen|geschienener|geschienenes|geschienenem	
+pflegen	-	学术德语	维护；（+ zu 不定式）通常会	pflege|pflegst|pflegt|pflegest|pfleget|pflegte|pflegtest|pflegten|pflegtet|pfleg|pflegend|pflegende|pflegenden|pflegender|pflegendes|pflegendem|gepflegt|gepflegte|gepflegten|gepflegter|gepflegtes|gepflegtem	
+drohen	-	学术德语	有……的危险，即将发生（坏事）	drohe|drohst|droht|drohest|drohet|drohte|drohtest|drohten|drohtet|droh|drohend|drohende|drohenden|drohender|drohendes|drohendem|gedroht|gedrohte|gedrohten|gedrohter|gedrohtes|gedrohtem	
+aber	-	学术德语	但是，不过		
+auch	-	学术德语	也；auch wenn：即使		
+ob	-	学术德语	是否		
+oder	-	学术德语	或，或者		
+und	-	学术德语	和，并且		
+denn	-	学术德语	因为（后接主句语序）；（用于疑问句）到底		
+doch	-	学术德语	但是，然而；还是		
+sondern	-	学术德语	而是（nicht A, sondern B：不是 A，而是 B）		
+weil	-	学术德语	因为（引导从句）		
+dass	-	学术德语	（引导从句，相当于英语 that）		
+obgleich	-	学术德语	尽管，虽然		
+wenngleich	-	学术德语	尽管，虽然		
+wofür	-	学术德语	为此；为了什么		
+worauf	-	学术德语	在……之上；对此；随后		
+worin	-	学术德语	在其中；在哪方面		
+wovon	-	学术德语	关于什么；其中的		
+wozu	-	学术德语	为了什么，有什么用；对此		
+hiermit	-	学术德语	由此，以此		
+hiervon	-	学术德语	由此；其中的		
+dahin	-	学术德语	到那里；bis dahin：在那之前		
+daneben	-	学术德语	在旁边；此外		
+daran	-	学术德语	在那上面；对此		
+darauf	-	学术德语	在那上面；随后；对此		
+darin	-	学术德语	在其中，在那里面		
+darüber	-	学术德语	在那上方；关于此；darüber hinaus：此外		
+darum	-	学术德语	因此；围绕它		
+darunter	-	学术德语	在那下面；其中包括		
+davon	-	学术德语	由此；其中的；关于此		
+davor	-	学术德语	在那前面；在那之前		
+dazwischen	-	学术德语	在两者之间		
+dahingegen	-	学术德语	相反，与此相对		
+zwar	-	学术德语	虽然（zwar …, aber …：虽然……但是……）；und zwar：也就是，具体说		
+sogar	-	学术德语	甚至		
+selbst	-	学术德语	自己，本身；甚至		
+nur	-	学术德语	只，仅仅		
+fast	-	学术德语	几乎，差不多		
+etwa	-	学术德语	大约；例如		
+schon	-	学术德语	已经；仅仅……就		
+noch	-	学术德语	还，仍然；再		
+erst	-	学术德语	才；首先		
+bald	-	学术德语	不久，很快		
+sofort	-	学术德语	立刻，马上		
+jetzt	-	学术德语	现在		
+manchmal	-	学术德语	有时		
+oft	-	学术德语	经常	öfter	
+selten	-	学术德语	很少，罕见的	seltener|seltene|seltenen|seltenes|seltenem	
+meist	-	学术德语	大多，通常		
+meistens	-	学术德语	大多数情况下，通常		
+immer	-	学术德语	总是；（+ 比较级）越来越		
+nie	-	学术德语	从不		
+wieder	-	学术德语	又，再次		
+nochmals	-	学术德语	再一次		
+dann	-	学术德语	那么；然后（wenn …, dann …：如果……那么……）		
+vorher	-	学术德语	之前，事先		
+nachher	-	学术德语	之后		
+inzwischen	-	学术德语	在此期间，目前已经		
+mittlerweile	-	学术德语	目前已经，在此期间		
+vorübergehend	-	学术德语	暂时的，临时的	vorübergehende|vorübergehenden|vorübergehender|vorübergehendes|vorübergehendem	
+zeitweise	-	学术德语	有时，暂时		
+gelegentlich	-	学术德语	偶尔		
+vermutlich	-	学术德语	大概，据推测		
+eigentlich	-	学术德语	其实，本来；真正的	eigentliche|eigentlichen|eigentlicher|eigentliches|eigentlichem	
+generell	-	学术德语	一般的，总的来说	generelle|generellen|genereller|generelles|generellem	
+zusammen	-	学术德语	一起，合计		
+mehr	-	学术德语	更多；nicht mehr：不再		
+weniger	-	学术德语	更少；减去		
+viel	-	学术德语	很多；（+ 比较级）……得多	viele|vielen|vieler|vieles|vielem	
+wenig	-	学术德语	少，不多	wenige|wenigen|wenigem|weniges	
+einige	-	学术德语	一些，若干	einigen|einiger|einiges|einigem	
+manche	-	学术德语	有些	manchen|mancher|manches|manchem	
+alle	-	学术德语	所有的，全部；每隔（alle 2 ms：每 2 ms 一次）	allen|aller|alles|allem	
+beide	-	学术德语	两个都，双方	beiden|beider|beides|beidem	
+jeder	-	学术德语	每个	jede|jeden|jedes|jedem	
+keiner	-	学术德语	没有，不（kein Strom：没有电流）；没有一个	keine|keinen|keines|keinem|kein	
+solche	-	学术德语	这样的，这种	solch|solchen|solcher|solches|solchem	
+jener	-	学术德语	那个	jene|jenen|jenes|jenem	
+welcher	-	学术德语	哪个；（关系代词）那个	welche|welchen|welches|welchem	
+irgendein	-	学术德语	某个，任意一个	irgendeine|irgendeinen|irgendeiner|irgendeines|irgendeinem	
+dort	-	学术德语	那里		
+hier	-	学术德语	这里，此处		
+hinaus	-	学术德语	向外；超出		
+hinein	-	学术德语	进入里面		
+heraus	-	学术德语	出来		
+herein	-	学术德语	进来		
+hindurch	-	学术德语	穿过；在整个……期间		
+zurück	-	学术德语	返回，向后		
+vorwärts	-	学术德语	向前		
+rückwärts	-	学术德语	向后，倒着		
+aufwärts	-	学术德语	向上		
+abwärts	-	学术德语	向下		
+einwärts	-	学术德语	向内		
+auswärts	-	学术德语	向外		
+erstens	-	学术德语	第一，首先		
+zweitens	-	学术德语	第二，其次		
+drittens	-	学术德语	第三		
+überdies	-	学术德语	此外，而且		
+umso	-	学术德语	越……（je …, umso …：越……越……）		
+desto	-	学术德语	越……（je …, desto …：越……越……）		
+je	-	学术德语	每；je …, desto …：越……越……；je nach：取决于		
+statt	-	学术德语	代替，而不是（+ 第二格）		
+samt	-	学术德语	连同（+ 第三格）		
+binnen	-	学术德语	在……之内（时间，+ 第三格）		
+seitens	-	学术德语	从……方面（+ 第二格）		
+mangels	-	学术德语	由于缺少（+ 第二格）		
+angesichts	-	学术德语	鉴于（+ 第二格）		
+abzüglich	-	学术德语	减去，扣除（+ 第二格）		
+zuzüglich	-	学术德语	加上，另加（+ 第二格）		
+exklusive	-	学术德语	不包括（+ 第二格）		
+pro	-	学术德语	每（pro Sekunde：每秒）		
+gegen	-	学术德语	趋于（gegen null）；对着，反对（+ 第四格）		
+für	-	学术德语	对于，为了；当（für x = 0：当 x = 0 时）（+ 第四格）	fürs	
+ohne	-	学术德语	没有，不计（+ 第四格）		
+um	-	学术德语	围绕；相差（um 10 % größer：大 10 %）；um … zu：为了（+ 第四格）	ums	
+durch	-	学术德语	通过；被；除以（+ 第四格）	durchs	
+bis	-	学术德语	直到，到……为止（+ 第四格）		
+bei	-	学术德语	在……时，在……情况下；在……处（+ 第三格）	beim	
+mit	-	学术德语	用，带有；其中（mit a = 2：其中 a = 2）（+ 第三格）		
+nach	-	学术德语	在……之后；按照；对（nach x ableiten：对 x 求导）（+ 第三格）		
+seit	-	学术德语	自……以来（+ 第三格）		
+von	-	学术德语	……的；从；由（被动句的施动者）（+ 第三格）	vom	
+zu	-	学术德语	到，向；（+ 不定式）要，去；太（+ 第三格）	zum|zur	
+aus	-	学术德语	从……中；由……制成；关断的（+ 第三格）		
+an	-	学术德语	在……边，在……上；接通的（+ 第三格或第四格）	am|ans	
+auf	-	学术德语	在……上面；到……上（+ 第三格或第四格）	aufs	
+hinter	-	学术德语	在……后面（+ 第三格或第四格）	hinters|hinterm	
+in	-	学术德语	在……里；进入……；以……为单位；im = in dem（+ 第三格或第四格）	im|ins	
+neben	-	学术德语	在……旁边；除……之外（+ 第三格或第四格）		
+über	-	学术德语	在……上方；关于；通过；随……变化（+ 第三格或第四格）	übers	
+unter	-	学术德语	在……下面；在……条件下；在……之中（+ 第三格或第四格）	unters|unterm	
+vor	-	学术德语	在……前面；在……之前（+ 第三格或第四格）	vors|vorm	
+zwischen	-	学术德语	在……之间（+ 第三格或第四格）		
+ab	-	学术德语	从……起（+ 第三格）		
+entgegen	-	学术德语	与……相反，逆着（+ 第三格）		
+dank	-	学术德语	由于，多亏（+ 第二格或第三格）		
+diesseits	-	学术德语	在……这一侧（+ 第二格）		
+jenseits	-	学术德语	在……另一侧，超出（+ 第二格）		
+beiderseits	-	学术德语	在两侧（+ 第二格）		
+plus	-	数学	加		
+minus	-	数学	减；负		
+mal	-	数学	乘；……次		
+in Bezug auf	-	学术德语	关于，相对于（+ 第四格）		
+im Hinblick auf	-	学术德语	考虑到，就……而言（+ 第四格）		
+im Gegensatz zu	-	学术德语	与……相反（+ 第三格）		
+im Vergleich zu	-	学术德语	与……相比（+ 第三格）		
+im Wesentlichen	-	学术德语	基本上，主要		
+im Mittel	-	学术德语	平均来说		
+im Durchschnitt	-	学术德语	平均来说		
+im Leerlauf	-	电路理论	空载时，开路时		
+im Kurzschluss	-	电路理论	短路时		
+im eingeschwungenen Zustand	-	信号处理	在稳态下		
+zur Verfügung stehen	-	学术德语	可供使用	steht zur Verfügung|stehen zur Verfügung|zur Verfügung steht	
+zur Verfügung stellen	-	学术德语	提供	stellt zur Verfügung|stellen zur Verfügung|zur Verfügung stellt|zur Verfügung gestellt	
+in Betrieb nehmen	-	课程与技术	投入运行，启用	in Betrieb genommen|nimmt in Betrieb	
+in Kauf nehmen	-	学术德语	接受（某个缺点），作为代价	in Kauf genommen|nimmt in Kauf	
+in Betracht ziehen	-	学术德语	考虑	in Betracht gezogen|zieht in Betracht	
+zum Einsatz kommen	-	学术德语	得到应用	kommt zum Einsatz|kommen zum Einsatz|zum Einsatz kommt	
+von Hand	-	学术德语	手工，手算		
+auf diese Weise	-	学术德语	以这种方式，这样		
+nach Voraussetzung	-	数学	根据前提		
+per Definition	-	数学	根据定义		
+je nach	-	学术德语	取决于，视……而定（+ 第三格）		
+je nachdem	-	学术德语	视情况而定		
+bis auf	-	学术德语	除了；bis auf eine Konstante：相差一个常数（+ 第四格）		
+in diesem Fall	-	学术德语	在这种情况下		
+vor allem	-	学术德语	首先，尤其		
+unter Umständen	-	学术德语	可能，在某些情况下；缩写为 u. U.		
+ohne Weiteres	-	学术德语	直接，轻易地	ohne weiteres	
+bei Bedarf	-	学术德语	需要时		
+von null verschieden	-	数学	不等于零的，非零的		
+gegen null	-	数学	（趋）于零		
+gleich null	-	数学	等于零		
+im Uhrzeigersinn	-	物理	顺时针方向		
+gegen den Uhrzeigersinn	-	物理	逆时针方向	entgegen dem Uhrzeigersinn	
+zum Zeitpunkt	-	学术德语	在……时刻		
+mit anderen Worten	-	学术德语	换句话说		
+zum einen	-	学术德语	一方面（与 zum anderen 连用）		
+zum anderen	-	学术德语	另一方面（与 zum einen 连用）		
+nach wie vor	-	学术德语	仍然，一如既往		
+nach und nach	-	学术德语	逐渐		
+in erster Näherung	-	学术德语	在一阶近似下，粗略地看		
+in guter Näherung	-	学术德语	近似程度很好地		
+zu Beginn	-	学术德语	开始时		
+im Voraus	-	学术德语	事先		
+im Nachhinein	-	学术德语	事后		
+im Prinzip	-	学术德语	原则上		
+zum Teil	-	学术德语	部分地；缩写为 z. T.		
+der Reihe nach	-	学术德语	按顺序，依次		
+aus diesem Grund	-	学术德语	因此，由于这个原因		
+unter der Voraussetzung	-	学术德语	在……的前提下		
+unter der Bedingung	-	学术德语	在……的条件下		
+in Reihe	-	电路理论	串联地		
+in Reihe schalten	-	电路理论	串联	in Reihe geschaltet|in Reihe geschaltete|in Reihe geschalteten|in Reihe geschalteter	
+parallel schalten	-	电路理论	并联	parallel geschaltet|parallel geschaltete|parallel geschalteten|parallel geschalteter	
+in Phase	-	信号处理	同相		
+in Sperrrichtung	-	半导体物理	反向偏置，沿截止方向		
+in Durchlassrichtung	-	半导体物理	正向偏置，沿导通方向		
+in Betrieb	-	课程与技术	运行中		
+außer Betrieb	-	课程与技术	停用，停止运行		
+unter Last	-	电能技术	带负载时		
+es gilt	-	数学	有，成立（后接公式或条件）		
+es sei	-	数学	设，令		
+es gibt	-	数学	存在，有（+ 第四格）		
+zu zeigen	-	数学	要证明的是；待证		
+größer gleich	-	数学	大于等于		
+kleiner gleich	-	数学	小于等于		
+zum Quadrat	-	数学	的平方		
+hoch drei	-	数学	的三次方		
+weder noch	-	学术德语	既不……也不……（weder A noch B）		
+sowohl als auch	-	学术德语	既……又……（sowohl A als auch B）		
+entweder oder	-	学术德语	要么……要么……（entweder A oder B）		
+i. A.	-	学术德语	一般来说（im Allgemeinen 的缩写）		
+sog.	-	学术德语	所谓的（sogenannt 的缩写）		
+zzgl.	-	学术德语	另加（zuzüglich 的缩写）	zzgl	
+max.	-	学术德语	最大，最多（maximal 的缩写）		
+min.	-	学术德语	最小，至少（minimal 的缩写）；分钟		
+Nr.	-	学术德语	编号，第……号（Nummer 的缩写）		
+u. U.	-	学术德语	可能（unter Umständen 的缩写）		
+z. T.	-	学术德语	部分地（zum Teil 的缩写）		
+o. g.	-	学术德语	上述的（oben genannt 的缩写）		
+m. a. W.	-	学术德语	换句话说（mit anderen Worten 的缩写）		
+q. e. d.	-	数学	证毕		
+f. ü.	-	数学	几乎处处（fast überall 的缩写）		
+entspr.	-	学术德语	相应的（entsprechend 的缩写）	entspr	
+insb.	-	学术德语	特别是（insbesondere 的缩写）	insb	
+jew.	-	学术德语	各自，每次（jeweils 的缩写）	jew	
+Aufg.	-	学术德语	题目（Aufgabe 的缩写）	Aufg	
+Pkt.	-	学术德语	分，分数；点（Punkt 的缩写）	Pkt	
+Std.	-	学术德语	小时（Stunde 的缩写）	Std	
+Kosten	-	课程与技术	费用，成本（复数）		
+sein	-	学术德语	是；（与第二分词连用的助动词）；他的，它的	bin|bist|ist|sind|seid|seist|seiest|seien|seiet|war|warst|waren|wart|wäre|wärst|wärest|wären|wärt|wäret|gewesen|seiend|seine|seinen|seiner|seines|seinem	
+haben	-	学术德语	有；（与第二分词连用的助动词）；haben zu：必须	habe|hast|hat|habt|habest|habet|hatte|hattest|hatten|hattet|hätte|hättest|hätten|hättet|gehabt|habend	
+können	-	学术德语	能够，可以；可能	kann|kannst|könnt|könne|könnest|könnet|konnte|konntest|konnten|konntet|könnte|könntest|könnten|könntet|gekonnt	
+müssen	-	学术德语	必须；一定是；nicht müssen：不必	muss|musst|müsst|müsse|müssest|müsset|musste|musstest|mussten|musstet|müsste|müsstest|müssten|müsstet|gemusst	
+sollen	-	学术德语	应该，要（题目中的要求）；据说	soll|sollst|sollt|solle|sollest|sollet|sollte|solltest|sollten|solltet|gesollt	
+wollen	-	学术德语	想要，打算	will|willst|wollt|wolle|wollest|wollet|wollte|wolltest|wollten|wolltet|gewollt	
+dürfen	-	学术德语	可以，允许；nicht dürfen：不得，禁止	darf|darfst|dürft|dürfe|dürfest|dürfet|durfte|durftest|durften|durftet|dürfte|dürftest|dürften|dürftet|gedurft	
+mögen	-	学术德语	喜欢；möchte：想要；（möge）愿，设	mag|magst|mögt|möge|mögest|möget|mochte|mochtest|mochten|mochtet|möchte|möchtest|möchten|möchtet|gemocht	
+vermögen	-	学术德语	能够（+ zu 不定式）	vermag|vermagst|vermögt|vermöge|vermögest|vermöget|vermochte|vermochtest|vermochten|vermochtet|vermöchte|vermöchtest|vermöchten|vermöchtet|vermocht	
+tun	-	学术德语	做	tue|tust|tut|tuest|tuet|tat|tatst|taten|tatet|täte|tätest|täten|tätet|getan|tuend|tu	
+der	-	学术德语	这个（定冠词，die 为阴性和复数，das 为中性）；（关系代词）那个	die|das|den|dem|des|dessen|deren|denen	
+ein	-	学术德语	一个（不定冠词）	eine|einen|einem|einer|eines	
+nicht	-	学术德语	不，没有		
+nichts	-	学术德语	没有什么，什么都不		
+man	-	学术德语	人们，我们（泛指，不必译出）		
+sich	-	学术德语	自己（反身代词）；彼此		
+es	-	学术德语	它；（形式主语，不必译出）		
+er	-	学术德语	他，它（指代阳性名词）	ihn|ihm	
+sie	-	学术德语	她，它，它们；Sie：您；ihr、ihre：她的，它的，它们的	ihr|ihnen|ihre|ihren|ihrer|ihres|ihrem	
+wir	-	学术德语	我们	uns|unser|unsere|unseren|unserer|unseres|unserem	
+dieser	-	学术德语	这个，后者	diese|dieses|diesen|diesem|dies	
+wie	-	学术德语	如何；像……一样；so groß wie：和……一样大		
+wo	-	学术德语	哪里；在……的地方		
+was	-	学术德语	什么；（关系代词）这一点	wessen	
+wer	-	学术德语	谁	wen|wem	
+wann	-	学术德语	什么时候		
+warum	-	学术德语	为什么		
+wieso	-	学术德语	为什么		
+wenn	-	学术德语	如果；当……时		
+als	-	学术德语	作为；比（größer als：大于）；当……时（过去）		
+so	-	学术德语	这样；那么；so groß wie möglich：尽可能大		
+woher	-	学术德语	从哪里		
+wohin	-	学术德语	到哪里		
+zwei	-	数学	二	zweier|zweien	
+drei	-	数学	三	dreier|dreien	
+vier	-	数学	四		
+fünf	-	数学	五		
+sechs	-	数学	六		
+acht	-	数学	八；außer Acht lassen：不考虑		
+neun	-	数学	九		
+zehn	-	数学	十		
+elf	-	数学	十一		
+zwölf	-	数学	十二		
+hundert	-	数学	百，一百	hunderte|hunderten	
+tausend	-	数学	千，一千	tausende|tausenden	
+erste	-	学术德语	第一；最先的	ersten|erster|erstes|erstem	
+zweite	-	学术德语	第二	zweiten|zweiter|zweites|zweitem	
+dritte	-	学术德语	第三	dritten|dritter|drittes|drittem	
+letzte	-	学术德语	最后的；上一个	letzten|letzter|letztes|letztem	
+andere	-	学术德语	别的，另外的	anderen|anderer|anderes|anderem|andre|andren|andrer|andres	
+sonstige	-	学术德语	其他的，其余的	sonstigen|sonstiger|sonstiges|sonstigem	
+eigene	-	学术德语	自己的，自身的	eigen|eigenen|eigener|eigenes|eigenem	
+gar	-	学术德语	gar nicht：完全不；gar kein：完全没有		
+sehr	-	学术德语	很，非常		
+recht	-	学术德语	相当；直角的（rechter Winkel：直角）	rechte|rechten|rechter|rechtes|rechtem	
+ziemlich	-	学术德语	相当，颇		
+besonders	-	学术德语	特别，尤其		
+genug	-	学术德语	足够		
+alt	-	学术德语	旧的；上一次的（迭代中的旧值）	alte|alten|alter|altes|altem|älter|ältere|älteren|älterer|älteres|älterem|älteste|ältesten|ältester|ältestes|ältestem	
+schlecht	-	学术德语	差的，不好的	schlechte|schlechten|schlechter|schlechtes|schlechtem|schlechtere|schlechteren|schlechterer|schlechteres|schlechterem|schlechteste|schlechtesten|schlechtester|schlechtestes|schlechtestem	
+ja	-	学术德语	是；（语气词）毕竟		
+nein	-	学术德语	不，不是		
+bitte	-	学术德语	请		
