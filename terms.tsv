@@ -12879,3 +12879,864 @@ parallelverschieben	-	数学	平移	parallelverschiebe|parallelverschiebst|paral
 n-Typ	-	半导体物理	n 型，多数载流子为电子	n-Typs	der
 p-Typ	-	半导体物理	p 型，多数载流子为空穴	p-Typs	der
 Low-Power	-	微电子	低功耗		
+messbar	-	测量技术	可测量的；（数学）可测的	messbare|messbaren|messbarer|messbares|messbarem	
+dissipativ	-	电路理论	耗散的，如把电能不可逆地转化为热	dissipative|dissipativen|dissipativer|dissipatives|dissipativem	
+involutorisch	-	线性代数	对合的，即自身就是逆：A² = E	involutorische|involutorischen|involutorischer|involutorisches|involutorischem	
+divergenzfrei	-	电磁场	无散的，散度为零	divergenzfreie|divergenzfreien|divergenzfreier|divergenzfreies|divergenzfreiem	
+rotationsfrei	-	电磁场	无旋的，旋度为零	rotationsfreie|rotationsfreien|rotationsfreier|rotationsfreies|rotationsfreiem	
+doppeltlogarithmisch	-	数学	双对数的，两轴都取对数	doppeltlogarithmische|doppeltlogarithmischen|doppeltlogarithmischer|doppeltlogarithmisches|doppeltlogarithmischem	
+maßstabsgetreu	-	学术德语	按比例的	maßstabsgetreue|maßstabsgetreuen|maßstabsgetreuer|maßstabsgetreues|maßstabsgetreuem	
+temperaturstabil	-	材料科学	温度稳定的，特性几乎不随温度变化	temperaturstabile|temperaturstabilen|temperaturstabiler|temperaturstabiles|temperaturstabilem|temperaturstabilere|temperaturstabileren|temperaturstabilerer|temperaturstabileres|temperaturstabilerem|temperaturstabilste|temperaturstabilsten|temperaturstabilster|temperaturstabilstes|temperaturstabilstem	
+spannungsfest	-	电路与器件	耐压的	spannungsfeste|spannungsfesten|spannungsfester|spannungsfestes|spannungsfestem	
+eigensicher	-	电能技术	本质安全的	eigensichere|eigensicheren|eigensicherer|eigensicheres|eigensicherem	
+ausfallsicher	-	计算机技术	抗失效的，出故障时仍能维持关键功能的	ausfallsichere|ausfallsicheren|ausfallsicherer|ausfallsicheres|ausfallsicherem	
+störungsfrei	-	通信	无干扰的；无故障的	störungsfreie|störungsfreien|störungsfreier|störungsfreies|störungsfreiem	
+verzerrungsfrei	-	信号处理	无失真的	verzerrungsfreie|verzerrungsfreien|verzerrungsfreier|verzerrungsfreies|verzerrungsfreiem	
+abwärtskompatibel	-	计算机技术	向下兼容的	abwärtskompatible|abwärtskompatiblen|abwärtskompatibler|abwärtskompatibles|abwärtskompatiblem	
+parallelisierbar	-	计算机技术	可并行化的	parallelisierbare|parallelisierbaren|parallelisierbarer|parallelisierbares|parallelisierbarem	
+massebezogen	-	电路理论	以地为参考的，单端的	massebezogene|massebezogenen|massebezogener|massebezogenes|massebezogenem	
+potentialgetrennt	-	电路理论	电气隔离的，两侧没有导电连接	potentialgetrennte|potentialgetrennten|potentialgetrennter|potentialgetrenntes|potentialgetrenntem|potenzialgetrennt|potenzialgetrennte|potenzialgetrennten|potenzialgetrennter|potenzialgetrenntes|potenzialgetrenntem	
+antiferromagnetisch	-	材料科学	反铁磁的	antiferromagnetische|antiferromagnetischen|antiferromagnetischer|antiferromagnetisches|antiferromagnetischem	
+ferrimagnetisch	-	材料科学	亚铁磁的	ferrimagnetische|ferrimagnetischen|ferrimagnetischer|ferrimagnetisches|ferrimagnetischem	
+piezoelektrisch	-	材料科学	压电的	piezoelektrische|piezoelektrischen|piezoelektrischer|piezoelektrisches|piezoelektrischem	
+pyroelektrisch	-	材料科学	热释电的	pyroelektrische|pyroelektrischen|pyroelektrischer|pyroelektrisches|pyroelektrischem	
+elektrochemisch	-	物理	电化学的	elektrochemische|elektrochemischen|elektrochemischer|elektrochemisches|elektrochemischem	
+elektrothermisch	-	物理	电热的	elektrothermische|elektrothermischen|elektrothermischer|elektrothermisches|elektrothermischem	
+thermoelektrisch	-	物理	热电的	thermoelektrische|thermoelektrischen|thermoelektrischer|thermoelektrisches|thermoelektrischem	
+photoelektrisch	-	物理	光电的	photoelektrische|photoelektrischen|photoelektrischer|photoelektrisches|photoelektrischem|fotoelektrisch|fotoelektrische|fotoelektrischen|fotoelektrischer|fotoelektrisches|fotoelektrischem	
+phasenverschoben	-	电路理论	有相位差的，相移的	phasenverschobene|phasenverschobenen|phasenverschobener|phasenverschobenes|phasenverschobenem	
+phasenstarr	-	信号处理	锁相的，相位关系固定的	phasenstarre|phasenstarren|phasenstarrer|phasenstarres|phasenstarrem	
+mittelwertfrei	-	信号处理	零均值的，不含直流分量	mittelwertfreie|mittelwertfreien|mittelwertfreier|mittelwertfreies|mittelwertfreiem	
+gleichanteilfrei	-	信号处理	无直流分量的	gleichanteilfreie|gleichanteilfreien|gleichanteilfreier|gleichanteilfreies|gleichanteilfreiem|gleichanteilsfrei|gleichanteilsfreie|gleichanteilsfreien|gleichanteilsfreier|gleichanteilsfreies|gleichanteilsfreiem	
+rechteckförmig	-	信号处理	矩形的，方波状的	rechteckförmige|rechteckförmigen|rechteckförmiger|rechteckförmiges|rechteckförmigem	
+dreieckförmig	-	信号处理	三角形的，三角波状的	dreieckförmige|dreieckförmigen|dreieckförmiger|dreieckförmiges|dreieckförmigem	
+sägezahnförmig	-	信号处理	锯齿形的	sägezahnförmige|sägezahnförmigen|sägezahnförmiger|sägezahnförmiges|sägezahnförmigem	
+impulsförmig	-	信号处理	脉冲状的	impulsförmige|impulsförmigen|impulsförmiger|impulsförmiges|impulsförmigem	
+glockenförmig	-	概率论	钟形的	glockenförmige|glockenförmigen|glockenförmiger|glockenförmiges|glockenförmigem	
+trapezförmig	-	数学	梯形的	trapezförmige|trapezförmigen|trapezförmiger|trapezförmiges|trapezförmigem	
+wellenförmig	-	物理	波浪形的，波状的	wellenförmige|wellenförmigen|wellenförmiger|wellenförmiges|wellenförmigem	
+ringförmig	-	物理	环形的	ringförmige|ringförmigen|ringförmiger|ringförmiges|ringförmigem	
+kugelförmig	-	物理	球形的	kugelförmige|kugelförmigen|kugelförmiger|kugelförmiges|kugelförmigem	
+spiralförmig	-	数学	螺旋形的	spiralförmige|spiralförmigen|spiralförmiger|spiralförmiges|spiralförmigem	
+toroidal	-	电磁场	环形的，环面形的	toroidale|toroidalen|toroidaler|toroidales|toroidalem	
+rotationssymmetrisch	-	电磁场	旋转对称的	rotationssymmetrische|rotationssymmetrischen|rotationssymmetrischer|rotationssymmetrisches|rotationssymmetrischem	
+zylindersymmetrisch	-	电磁场	柱对称的	zylindersymmetrische|zylindersymmetrischen|zylindersymmetrischer|zylindersymmetrisches|zylindersymmetrischem	
+kugelsymmetrisch	-	电磁场	球对称的	kugelsymmetrische|kugelsymmetrischen|kugelsymmetrischer|kugelsymmetrisches|kugelsymmetrischem	
+spiegelsymmetrisch	-	数学	镜面对称的；（平面图形）轴对称的	spiegelsymmetrische|spiegelsymmetrischen|spiegelsymmetrischer|spiegelsymmetrisches|spiegelsymmetrischem	
+translationsinvariant	-	信号处理	平移不变的	translationsinvariante|translationsinvarianten|translationsinvarianter|translationsinvariantes|translationsinvariantem	
+drehinvariant	-	数学	旋转不变的	drehinvariante|drehinvarianten|drehinvarianter|drehinvariantes|drehinvariantem	
+komplanar	-	线性代数	共面的	komplanare|komplanaren|komplanarer|komplanares|komplanarem	
+koplanar	-	高频技术	共面的	koplanare|koplanaren|koplanarer|koplanares|koplanarem	
+exzentrisch	-	工程力学	偏心的	exzentrische|exzentrischen|exzentrischer|exzentrisches|exzentrischem	
+koaxial	-	高频技术	同轴的	koaxiale|koaxialen|koaxialer|koaxiales|koaxialem	
+azimutal	-	电磁场	方位角方向的	azimutale|azimutalen|azimutaler|azimutales|azimutalem	
+diffus	-	物理	漫射的，弥散的；模糊的	diffuse|diffusen|diffuser|diffuses|diffusem	
+doppelbrechend	-	光子学	双折射的	doppelbrechende|doppelbrechenden|doppelbrechender|doppelbrechendes|doppelbrechendem	
+dichroitisch	-	光子学	二向色的	dichroitische|dichroitischen|dichroitischer|dichroitisches|dichroitischem	
+chiral	-	物理	手性的	chirale|chiralen|chiraler|chirales|chiralem	
+opak	-	光子学	不透光的	opake|opaken|opaker|opakes|opakem	
+photonisch	-	光子学	光子的，光子学的	photonische|photonischen|photonischer|photonisches|photonischem	
+elektrooptisch	-	光子学	电光的	elektrooptische|elektrooptischen|elektrooptischer|elektrooptisches|elektrooptischem	
+magnetooptisch	-	光子学	磁光的	magnetooptische|magnetooptischen|magnetooptischer|magnetooptisches|magnetooptischem	
+magnetostriktiv	-	材料科学	磁致伸缩的	magnetostriktive|magnetostriktiven|magnetostriktiver|magnetostriktives|magnetostriktivem	
+elektroakustisch	-	物理	电声的	elektroakustische|elektroakustischen|elektroakustischer|elektroakustisches|elektroakustischem	
+elektrodynamisch	-	电磁场	电动力学的；（换能器、仪表）电动式的	elektrodynamische|elektrodynamischen|elektrodynamischer|elektrodynamisches|elektrodynamischem	
+elektrolytisch	-	物理	电解的	elektrolytische|elektrolytischen|elektrolytischer|elektrolytisches|elektrolytischem	
+katalytisch	-	物理	催化的	katalytische|katalytischen|katalytischer|katalytisches|katalytischem	
+exotherm	-	物理	放热的	exotherme|exothermen|exothermer|exothermes|exothermem	
+endotherm	-	物理	吸热的	endotherme|endothermen|endothermer|endothermes|endothermem	
+konvektiv	-	物理	对流的	konvektive|konvektiven|konvektiver|konvektives|konvektivem	
+isentrop	-	物理	等熵的	isentrope|isentropen|isentroper|isentropes|isentropem	
+thermodynamisch	-	物理	热力学的	thermodynamische|thermodynamischen|thermodynamischer|thermodynamisches|thermodynamischem	
+relativistisch	-	物理	相对论的，相对论性的	relativistische|relativistischen|relativistischer|relativistisches|relativistischem	
+nichtrelativistisch	-	物理	非相对论的	nichtrelativistische|nichtrelativistischen|nichtrelativistischer|nichtrelativistisches|nichtrelativistischem	
+quantenmechanisch	-	量子力学	量子力学的	quantenmechanische|quantenmechanischen|quantenmechanischer|quantenmechanisches|quantenmechanischem	
+phänomenologisch	-	物理	唯象的，只描述现象、不解释微观机理	phänomenologische|phänomenologischen|phänomenologischer|phänomenologisches|phänomenologischem	
+semiempirisch	-	物理	半经验的	semiempirische|semiempirischen|semiempirischer|semiempirisches|semiempirischem	
+halbzahlig	-	量子力学	半整数的	halbzahlige|halbzahligen|halbzahliger|halbzahliges|halbzahligem	
+inelastisch	-	物理	非弹性的	inelastische|inelastischen|inelastischer|inelastisches|inelastischem|unelastisch|unelastische|unelastischen|unelastischer|unelastisches|unelastischem	
+radioaktiv	-	物理	放射性的	radioaktive|radioaktiven|radioaktiver|radioaktives|radioaktivem	
+spontan	-	物理	自发的	spontane|spontanen|spontaner|spontanes|spontanem	
+atomar	-	物理	原子的；（操作）不可分割的	atomare|atomaren|atomarer|atomares|atomarem	
+unmagnetisch	-	材料科学	无磁性的	unmagnetische|unmagnetischen|unmagnetischer|unmagnetisches|unmagnetischem	
+permanentmagnetisch	-	材料科学	永磁的	permanentmagnetische|permanentmagnetischen|permanentmagnetischer|permanentmagnetisches|permanentmagnetischem	
+remanent	-	材料科学	剩余的，剩磁的；掉电后仍保持的	remanente|remanenten|remanenter|remanentes|remanentem	
+hexagonal	-	材料科学	六方的；六边形的	hexagonale|hexagonalen|hexagonaler|hexagonales|hexagonalem	
+tetragonal	-	材料科学	四方的（晶系）	tetragonale|tetragonalen|tetragonaler|tetragonales|tetragonalem	
+orthorhombisch	-	材料科学	正交的（晶系）	orthorhombische|orthorhombischen|orthorhombischer|orthorhombisches|orthorhombischem	
+monoklin	-	材料科学	单斜的（晶系）	monokline|monoklinen|monokliner|monoklines|monoklinem	
+triklin	-	材料科学	三斜的（晶系）	trikline|triklinen|trikliner|triklines|triklinem	
+rhomboedrisch	-	材料科学	菱方的，菱面体的	rhomboedrische|rhomboedrischen|rhomboedrischer|rhomboedrisches|rhomboedrischem	
+nanokristallin	-	材料科学	纳米晶的	nanokristalline|nanokristallinen|nanokristalliner|nanokristallines|nanokristallinem	
+feinkörnig	-	材料科学	细晶粒的，细颗粒的	feinkörnige|feinkörnigen|feinkörniger|feinkörniges|feinkörnigem|feinkörnigere|feinkörnigeren|feinkörnigerer|feinkörnigeres|feinkörnigerem|feinkörnigste|feinkörnigsten|feinkörnigster|feinkörnigstes|feinkörnigstem	
+grobkörnig	-	材料科学	粗晶粒的，粗颗粒的	grobkörnige|grobkörnigen|grobkörniger|grobkörniges|grobkörnigem|grobkörnigere|grobkörnigeren|grobkörnigerer|grobkörnigeres|grobkörnigerem|grobkörnigste|grobkörnigsten|grobkörnigster|grobkörnigstes|grobkörnigstem	
+porös	-	材料科学	多孔的	poröse|porösen|poröser|poröses|porösem|porösere|poröseren|poröserer|poröseres|poröserem|poröseste|porösesten|porösester|porösestes|porösestem	
+hochrein	-	微电子	高纯的	hochreine|hochreinen|hochreiner|hochreines|hochreinem	
+metastabil	-	数字技术	亚稳的，暂时停在不稳定的中间状态	metastabile|metastabilen|metastabiler|metastabiles|metastabilem	
+viskoelastisch	-	材料科学	黏弹性的	viskoelastische|viskoelastischen|viskoelastischer|viskoelastisches|viskoelastischem	
+dünnflüssig	-	材料科学	稀薄易流动的，低黏度的	dünnflüssige|dünnflüssigen|dünnflüssiger|dünnflüssiges|dünnflüssigem|dünnflüssigere|dünnflüssigeren|dünnflüssigerer|dünnflüssigeres|dünnflüssigerem|dünnflüssigste|dünnflüssigsten|dünnflüssigster|dünnflüssigstes|dünnflüssigstem	
+zähflüssig	-	材料科学	黏稠的，高黏度的	zähflüssige|zähflüssigen|zähflüssiger|zähflüssiges|zähflüssigem|zähflüssigere|zähflüssigeren|zähflüssigerer|zähflüssigeres|zähflüssigerem|zähflüssigste|zähflüssigsten|zähflüssigster|zähflüssigstes|zähflüssigstem	
+durchlässig	-	物理	可透过的，可渗透的	durchlässige|durchlässigen|durchlässiger|durchlässiges|durchlässigem|durchlässigere|durchlässigeren|durchlässigerer|durchlässigeres|durchlässigerem|durchlässigste|durchlässigsten|durchlässigster|durchlässigstes|durchlässigstem	
+undurchlässig	-	物理	不可透过的	undurchlässige|undurchlässigen|undurchlässiger|undurchlässiges|undurchlässigem	
+lichtundurchlässig	-	光子学	不透光的	lichtundurchlässige|lichtundurchlässigen|lichtundurchlässiger|lichtundurchlässiges|lichtundurchlässigem	
+stoßfest	-	工程力学	抗冲击的	stoßfeste|stoßfesten|stoßfester|stoßfestes|stoßfestem	
+torsionssteif	-	工程力学	抗扭的，扭转刚性的	torsionssteife|torsionssteifen|torsionssteifer|torsionssteifes|torsionssteifem	
+drehmomentfrei	-	工程力学	无力矩的	drehmomentfreie|drehmomentfreien|drehmomentfreier|drehmomentfreies|drehmomentfreiem	
+reißfest	-	工程力学	抗撕裂的，抗拉断的	reißfeste|reißfesten|reißfester|reißfestes|reißfestem	
+formschlüssig	-	工程力学	形状配合的（靠几何形状锁合传力）	formschlüssige|formschlüssigen|formschlüssiger|formschlüssiges|formschlüssigem	
+kraftschlüssig	-	工程力学	力配合的（靠摩擦力传力）	kraftschlüssige|kraftschlüssigen|kraftschlüssiger|kraftschlüssiges|kraftschlüssigem	
+stoffschlüssig	-	工程力学	材料结合的（如焊接、粘接）	stoffschlüssige|stoffschlüssigen|stoffschlüssiger|stoffschlüssiges|stoffschlüssigem	
+federnd	-	工程力学	有弹性的，弹簧支承的	federnde|federnden|federnder|federndes|federndem	
+drehbar	-	工程力学	可旋转的	drehbare|drehbaren|drehbarer|drehbares|drehbarem	
+verstellbar	-	工程力学	可调节的	verstellbare|verstellbaren|verstellbarer|verstellbares|verstellbarem	
+raumfest	-	工程力学	固定于空间的，相对惯性系静止的	raumfeste|raumfesten|raumfester|raumfestes|raumfestem	
+körperfest	-	工程力学	固连于物体的	körperfeste|körperfesten|körperfester|körperfestes|körperfestem	
+planparallel	-	光子学	平面平行的	planparallle|planparalllen|planparalller|planparallles|planparalllem	
+gasdicht	-	材料科学	气密的	gasdichte|gasdichten|gasdichter|gasdichtes|gasdichtem	
+wasserdicht	-	材料科学	防水的，不透水的	wasserdichte|wasserdichten|wasserdichter|wasserdichtes|wasserdichtem	
+staubdicht	-	材料科学	防尘的，尘密的	staubdichte|staubdichten|staubdichter|staubdichtes|staubdichtem	
+luftdicht	-	材料科学	不透气的，气密的	luftdichte|luftdichten|luftdichter|luftdichtes|luftdichtem	
+vakuumdicht	-	材料科学	真空密封的	vakuumdichte|vakuumdichten|vakuumdichter|vakuumdichtes|vakuumdichtem	
+hermetisch	-	材料科学	密封的，气密的	hermetische|hermetischen|hermetischer|hermetisches|hermetischem	
+flammhemmend	-	材料科学	阻燃的	flammhemmende|flammhemmenden|flammhemmender|flammhemmendes|flammhemmendem	
+feuchteempfindlich	-	材料科学	对湿度敏感的	feuchteempfindliche|feuchteempfindlichen|feuchteempfindlicher|feuchteempfindliches|feuchteempfindlichem|feuchteempfindlichere|feuchteempfindlicheren|feuchteempfindlicherer|feuchteempfindlicheres|feuchteempfindlicherem|feuchteempfindlichste|feuchteempfindlichsten|feuchteempfindlichster|feuchteempfindlichstes|feuchteempfindlichstem	
+temperaturempfindlich	-	测量技术	对温度敏感的	temperaturempfindliche|temperaturempfindlichen|temperaturempfindlicher|temperaturempfindliches|temperaturempfindlichem|temperaturempfindlichere|temperaturempfindlicheren|temperaturempfindlicherer|temperaturempfindlicheres|temperaturempfindlicherem|temperaturempfindlichste|temperaturempfindlichsten|temperaturempfindlichster|temperaturempfindlichstes|temperaturempfindlichstem	
+berührungsempfindlich	-	测量技术	触敏的	berührungsempfindliche|berührungsempfindlichen|berührungsempfindlicher|berührungsempfindliches|berührungsempfindlichem|berührungsempfindlichere|berührungsempfindlicheren|berührungsempfindlicherer|berührungsempfindlicheres|berührungsempfindlicherem|berührungsempfindlichste|berührungsempfindlichsten|berührungsempfindlichster|berührungsempfindlichstes|berührungsempfindlichstem	
+wärmeleitend	-	材料科学	导热的	wärmeleitende|wärmeleitenden|wärmeleitender|wärmeleitendes|wärmeleitendem	
+wärmeisoliert	-	物理	隔热的，绝热的	wärmeisolierte|wärmeisolierten|wärmeisolierter|wärmeisoliertes|wärmeisoliertem	
+gasisoliert	-	电能技术	气体绝缘的	gasisolierte|gasisolierten|gasisolierter|gasisoliertes|gasisoliertem	
+luftisoliert	-	电能技术	空气绝缘的	luftisolierte|luftisolierten|luftisolierter|luftisoliertes|luftisoliertem	
+ölisoliert	-	电能技术	油绝缘的	ölisolierte|ölisolierten|ölisolierter|ölisoliertes|ölisoliertem	
+hochspannungsfest	-	电能技术	耐高压的	hochspannungsfeste|hochspannungsfesten|hochspannungsfester|hochspannungsfestes|hochspannungsfestem	
+durchschlagsicher	-	电能技术	耐击穿的	durchschlagsichere|durchschlagsicheren|durchschlagsicherer|durchschlagsicheres|durchschlagsicherem	
+spannungsführend	-	电能技术	带电的，带电压的	spannungsführende|spannungsführenden|spannungsführender|spannungsführendes|spannungsführendem	
+stromführend	-	电能技术	载流的，有电流流过的	stromführende|stromführenden|stromführender|stromführendes|stromführendem	
+stromdurchflossen	-	电磁场	通有电流的	stromdurchflossene|stromdurchflossenen|stromdurchflossener|stromdurchflossenes|stromdurchflossenem	
+stromabhängig	-	电路理论	与电流有关的	stromabhängige|stromabhängigen|stromabhängiger|stromabhängiges|stromabhängigem	
+ungeerdet	-	电能技术	未接地的	ungeerdete|ungeerdeten|ungeerdeter|ungeerdetes|ungeerdetem	
+erdfrei	-	电能技术	不接地的，浮地的	erdfreie|erdfreien|erdfreier|erdfreies|erdfreiem	
+allpolig	-	电能技术	全极的，同时断开或接通所有极的	allpolige|allpoligen|allpoliger|allpoliges|allpoligem	
+einpolig	-	电能技术	单极的	einpolige|einpoligen|einpoliger|einpoliges|einpoligem	
+niedrigpolig	-	电能技术	极数少的	niedrigpolige|niedrigpoligen|niedrigpoliger|niedrigpoliges|niedrigpoligem	
+hochpolig	-	电能技术	多极的	hochpolige|hochpoligen|hochpoliger|hochpoliges|hochpoligem	
+polumschaltbar	-	电能技术	可变极的（改变极对数来调速）	polumschaltbare|polumschaltbaren|polumschaltbarer|polumschaltbares|polumschaltbarem	
+selbsterregt	-	电能技术	自励的，自激的	selbsterregte|selbsterregten|selbsterregter|selbsterregtes|selbsterregtem	
+netzparallel	-	电能技术	并网的，与电网并联的	netzparallle|netzparalllen|netzparalller|netzparallles|netzparalllem	
+netzsynchron	-	电能技术	与电网同步的	netzsynchrone|netzsynchronen|netzsynchroner|netzsynchrones|netzsynchronem	
+netzunabhängig	-	电能技术	不依赖电网的，离网的	netzunabhängige|netzunabhängigen|netzunabhängiger|netzunabhängiges|netzunabhängigem	
+lastgeführt	-	电力电子	负载换相的	lastgeführte|lastgeführten|lastgeführter|lastgeführtes|lastgeführtem	
+lückend	-	电力电子	断续的（电流），即电流有一段时间为零	lückende|lückenden|lückender|lückendes|lückendem	
+nichtlückend	-	电力电子	连续的（电流），即电流不降到零	nichtlückende|nichtlückenden|nichtlückender|nichtlückendes|nichtlückendem	
+rückwärtssperrend	-	电力电子	反向阻断的	rückwärtssperrende|rückwärtssperrenden|rückwärtssperrender|rückwärtssperrendes|rückwärtssperrendem	
+rückwärtsleitend	-	电力电子	反向导通的	rückwärtsleitende|rückwärtsleitenden|rückwärtsleitender|rückwärtsleitendes|rückwärtsleitendem	
+oberschwingungsfrei	-	电力电子	不含高次谐波的	oberschwingungsfreie|oberschwingungsfreien|oberschwingungsfreier|oberschwingungsfreies|oberschwingungsfreiem	
+energieautark	-	电能技术	能量自给的	energieautarke|energieautarken|energieautarker|energieautarkes|energieautarkem	
+energiesparend	-	电能技术	节能的	energiesparende|energiesparenden|energiesparender|energiesparendes|energiesparendem|energiesparendere|energiesparenderen|energiesparenderer|energiesparenderes|energiesparenderem|energiesparendste|energiesparendsten|energiesparendster|energiesparendstes|energiesparendstem	
+wartungsfrei	-	电能技术	免维护的	wartungsfreie|wartungsfreien|wartungsfreier|wartungsfreies|wartungsfreiem	
+unterbrechungsfrei	-	电能技术	不间断的	unterbrechungsfreie|unterbrechungsfreien|unterbrechungsfreier|unterbrechungsfreies|unterbrechungsfreiem	
+dreiadrig	-	电能技术	三芯的	dreiadrige|dreiadrigen|dreiadriger|dreiadriges|dreiadrigem	
+zweiadrig	-	电能技术	双芯的	zweiadrige|zweiadrigen|zweiadriger|zweiadriges|zweiadrigem	
+mehradrig	-	电能技术	多芯的	mehradrige|mehradrigen|mehradriger|mehradriges|mehradrigem	
+mehrphasig	-	电能技术	多相的	mehrphasige|mehrphasigen|mehrphasiger|mehrphasiges|mehrphasigem	
+zweiphasig	-	电能技术	两相的	zweiphasige|zweiphasigen|zweiphasiger|zweiphasiges|zweiphasigem	
+induktionsarm	-	电路与器件	低电感的	induktionsarme|induktionsarmen|induktionsarmer|induktionsarmes|induktionsarmem	
+induktionsfrei	-	电路与器件	无感的	induktionsfreie|induktionsfreien|induktionsfreier|induktionsfreies|induktionsfreiem	
+streufeldarm	-	电磁兼容	漏磁场小的	streufeldarme|streufeldarmen|streufeldarmer|streufeldarmes|streufeldarmem	
+geschirmt	-	电磁兼容	屏蔽的	geschirmte|geschirmten|geschirmter|geschirmtes|geschirmtem	
+ungeschirmt	-	电磁兼容	未屏蔽的	ungeschirmte|ungeschirmten|ungeschirmter|ungeschirmtes|ungeschirmtem	
+verdrillt	-	通信	绞合的，双绞的	verdrillte|verdrillten|verdrillter|verdrilltes|verdrilltem	
+kabelgebunden	-	通信	有线的	kabelgebundene|kabelgebundenen|kabelgebundener|kabelgebundenes|kabelgebundenem	
+kabellos	-	通信	无线的	kabellose|kabellosen|kabelloser|kabelloses|kabellosem	
+kontaktlos	-	通信	非接触的	kontaktlose|kontaktlosen|kontaktloser|kontaktloses|kontaktlosem	
+kurzwellig	-	物理	短波的，波长短的	kurzwellige|kurzwelligen|kurzwelliger|kurzwelliges|kurzwelligem|kurzwelligere|kurzwelligeren|kurzwelligerer|kurzwelligeres|kurzwelligerem|kurzwelligste|kurzwelligsten|kurzwelligster|kurzwelligstes|kurzwelligstem	
+langwellig	-	物理	长波的，波长长的	langwellige|langwelligen|langwelliger|langwelliges|langwelligem|langwelligere|langwelligeren|langwelligerer|langwelligeres|langwelligerem|langwelligste|langwelligsten|langwelligster|langwelligstes|langwelligstem	
+wellenlängenabhängig	-	光子学	与波长有关的	wellenlängenabhängige|wellenlängenabhängigen|wellenlängenabhängiger|wellenlängenabhängiges|wellenlängenabhängigem	
+winkelabhängig	-	物理	与角度有关的	winkelabhängige|winkelabhängigen|winkelabhängiger|winkelabhängiges|winkelabhängigem	
+spektral	-	信号处理	频谱的，光谱的	spektrale|spektralen|spektraler|spektrales|spektralem	
+abstimmbar	-	高频技术	可调谐的	abstimmbare|abstimmbaren|abstimmbarer|abstimmbares|abstimmbarem	
+durchstimmbar	-	高频技术	可在一定频率或波长范围内调谐的	durchstimmbare|durchstimmbaren|durchstimmbarer|durchstimmbares|durchstimmbarem	
+frequenzselektiv	-	高频技术	频率选择性的	frequenzselektive|frequenzselektiven|frequenzselektiver|frequenzselektives|frequenzselektivem	
+frequenzmoduliert	-	通信	调频的	frequenzmodulierte|frequenzmodulierten|frequenzmodulierter|frequenzmoduliertes|frequenzmoduliertem	
+amplitudenmoduliert	-	通信	调幅的	amplitudenmodulierte|amplitudenmodulierten|amplitudenmodulierter|amplitudenmoduliertes|amplitudenmoduliertem	
+phasenmoduliert	-	通信	调相的	phasenmodulierte|phasenmodulierten|phasenmodulierter|phasenmoduliertes|phasenmoduliertem	
+pulsweitenmoduliert	-	电力电子	脉宽调制的	pulsweitenmodulierte|pulsweitenmodulierten|pulsweitenmodulierter|pulsweitenmoduliertes|pulsweitenmoduliertem	
+selektiv	-	信号处理	选择性的	selektive|selektiven|selektiver|selektives|selektivem|selektivere|selektiveren|selektiverer|selektiveres|selektiverem|selektivste|selektivsten|selektivster|selektivstes|selektivstem	
+resonant	-	电路理论	谐振的	resonante|resonanten|resonanter|resonantes|resonantem	
+subharmonisch	-	信号处理	次谐波的，分谐波的	subharmonische|subharmonischen|subharmonischer|subharmonisches|subharmonischem	
+aliasfrei	-	信号处理	无混叠的	aliasfreie|aliasfreien|aliasfreier|aliasfreies|aliasfreiem	
+tiefpassgefiltert	-	信号处理	经低通滤波的	tiefpassgefilterte|tiefpassgefilterten|tiefpassgefilterter|tiefpassgefiltertes|tiefpassgefiltertem	
+unverzerrt	-	信号处理	未失真的；（统计）无偏的	unverzerrte|unverzerrten|unverzerrter|unverzerrtes|unverzerrtem	
+hochauflösend	-	信号处理	高分辨率的	hochauflösende|hochauflösenden|hochauflösender|hochauflösendes|hochauflösendem	
+autoregressiv	-	信号处理	自回归的	autoregressive|autoregressiven|autoregressiver|autoregressives|autoregressivem	
+prädiktiv	-	控制工程	预测性的	prädiktive|prädiktiven|prädiktiver|prädiktives|prädiktivem	
+adaptiv	-	控制工程	自适应的	adaptive|adaptiven|adaptiver|adaptives|adaptivem	
+schwingfähig	-	控制工程	能振荡的	schwingfähige|schwingfähigen|schwingfähiger|schwingfähiges|schwingfähigem|schwingungsfähig|schwingungsfähige|schwingungsfähigen|schwingungsfähiger|schwingungsfähiges|schwingungsfähigem	
+sprungfähig	-	控制工程	有直通的，即输入跃变时输出立即跃变	sprungfähige|sprungfähigen|sprungfähiger|sprungfähiges|sprungfähigem	
+strombegrenzt	-	电路理论	限流的	strombegrenzte|strombegrenzten|strombegrenzter|strombegrenztes|strombegrenztem	
+hysteresebehaftet	-	电路理论	有滞回的，有磁滞的	hysteresebehaftete|hysteresebehafteten|hysteresebehafteter|hysteresebehaftetes|hysteresebehaftetem	
+hysteresefrei	-	电路理论	无滞回的	hysteresefreie|hysteresefreien|hysteresefreier|hysteresefreies|hysteresefreiem	
+selbsthaltend	-	数字技术	自保持的	selbsthaltende|selbsthaltenden|selbsthaltender|selbsthaltendes|selbsthaltendem	
+schaltbar	-	电路理论	可开关的，可切换的	schaltbare|schaltbaren|schaltbarer|schaltbares|schaltbarem	
+umschaltbar	-	电路理论	可切换的	umschaltbare|umschaltbaren|umschaltbarer|umschaltbares|umschaltbarem	
+abschaltbar	-	电力电子	可关断的	abschaltbare|abschaltbaren|abschaltbarer|abschaltbares|abschaltbarem	
+gleichstrommäßig	-	电路理论	就直流而言，直流意义上的	gleichstrommäßige|gleichstrommäßigen|gleichstrommäßiger|gleichstrommäßiges|gleichstrommäßigem	
+wechselstrommäßig	-	电路理论	就交流而言，交流意义上的	wechselstrommäßige|wechselstrommäßigen|wechselstrommäßiger|wechselstrommäßiges|wechselstrommäßigem	
+wechselspannungsmäßig	-	电路理论	就交流电压而言	wechselspannungsmäßige|wechselspannungsmäßigen|wechselspannungsmäßiger|wechselspannungsmäßiges|wechselspannungsmäßigem	
+leistungslos	-	电路理论	不消耗功率的	leistungslose|leistungslosen|leistungsloser|leistungsloses|leistungslosem	
+ladungsneutral	-	半导体物理	电中性的	ladungsneutrale|ladungsneutralen|ladungsneutraler|ladungsneutrales|ladungsneutralem	
+raumladungsbegrenzt	-	半导体物理	空间电荷限制的	raumladungsbegrenzte|raumladungsbegrenzten|raumladungsbegrenzter|raumladungsbegrenztes|raumladungsbegrenztem	
+selbstjustierend	-	微电子	自对准的	selbstjustierende|selbstjustierenden|selbstjustierender|selbstjustierendes|selbstjustierendem	
+strahlungslos	-	半导体物理	无辐射的	strahlungslose|strahlungslosen|strahlungsloser|strahlungsloses|strahlungslosem	
+strahlungsfest	-	微电子	抗辐射的	strahlungsfeste|strahlungsfesten|strahlungsfester|strahlungsfestes|strahlungsfestem	
+ungesättigt	-	半导体物理	未饱和的	ungesättigte|ungesättigten|ungesättigter|ungesättigtes|ungesättigtem	
+mehrlagig	-	微电子	多层的	mehrlagige|mehrlagigen|mehrlagiger|mehrlagiges|mehrlagigem	
+einlagig	-	微电子	单层的	einlagige|einlagigen|einlagiger|einlagiges|einlagigem	
+mehrschichtig	-	微电子	多层的	mehrschichtige|mehrschichtigen|mehrschichtiger|mehrschichtiges|mehrschichtigem	
+lötbar	-	微电子	可焊接的	lötbare|lötbaren|lötbarer|lötbares|lötbarem	
+flächig	-	微电子	平面状的，大面积的	flächige|flächigen|flächiger|flächiges|flächigem	
+flächenhaft	-	电磁场	面状的，按面分布的	flächenhafte|flächenhaften|flächenhafter|flächenhaftes|flächenhaftem	
+repulsiv	-	物理	排斥的	repulsive|repulsiven|repulsiver|repulsives|repulsivem	
+unterkritisch	-	物理	亚临界的；（阻尼）欠阻尼的	unterkritische|unterkritischen|unterkritischer|unterkritisches|unterkritischem	
+überkritisch	-	物理	超临界的；（阻尼）过阻尼的	überkritische|überkritischen|überkritischer|überkritisches|überkritischem	
+unpolar	-	物理	非极性的	unpolare|unpolaren|unpolarer|unpolares|unpolarem	
+linksdrehend	-	电磁场	左旋的	linksdrehende|linksdrehenden|linksdrehender|linksdrehendes|linksdrehendem	
+rechtsdrehend	-	电磁场	右旋的	rechtsdrehende|rechtsdrehenden|rechtsdrehender|rechtsdrehendes|rechtsdrehendem	
+rechtshändig	-	电磁场	右手的，右手系的	rechtshändige|rechtshändigen|rechtshändiger|rechtshändiges|rechtshändigem	
+linkshändig	-	电磁场	左手的，左手系的	linkshändige|linkshändigen|linkshändiger|linkshändiges|linkshändigem	
+heterogen	-	计算机技术	异构的；非均匀的	heterogene|heterogenen|heterogener|heterogenes|heterogenem	
+irreduzibel	-	数学	不可约的	irreduzible|irreduziblen|irreduzibler|irreduzibles|irreduziblem	
+reduzibel	-	数学	可约的	reduzible|reduziblen|reduzibler|reduzibles|reduziblem	
+konform	-	数学	共形的，保角的；符合的	konforme|konformen|konformer|konformes|konformem	
+flächentreu	-	数学	保面积的	flächentreue|flächentreuen|flächentreuer|flächentreues|flächentreuem	
+quadratintegrierbar	-	数学	平方可积的	quadratintegrierbare|quadratintegrierbaren|quadratintegrierbarer|quadratintegrierbares|quadratintegrierbarem	
+spitzwinklig	-	数学	锐角的	spitzwinklige|spitzwinkligen|spitzwinkliger|spitzwinkliges|spitzwinkligem	
+stumpfwinklig	-	数学	钝角的	stumpfwinklige|stumpfwinkligen|stumpfwinkliger|stumpfwinkliges|stumpfwinkligem	
+schiefwinklig	-	数学	斜角的，不成直角的	schiefwinklige|schiefwinkligen|schiefwinkliger|schiefwinkliges|schiefwinkligem	
+faktorisierbar	-	数学	可因式分解的，可分解的	faktorisierbare|faktorisierbaren|faktorisierbarer|faktorisierbares|faktorisierbarem	
+regellos	-	数学	无规则的，杂乱的	regellose|regellosen|regelloser|regelloses|regellosem	
+chaotisch	-	物理	混沌的；混乱的	chaotische|chaotischen|chaotischer|chaotisches|chaotischem	
+ungleichförmig	-	物理	不均匀的，非匀速的	ungleichförmige|ungleichförmigen|ungleichförmiger|ungleichförmiges|ungleichförmigem	
+pulsierend	-	电路理论	脉动的	pulsierende|pulsierenden|pulsierender|pulsierendes|pulsierendem	
+widersprüchlich	-	学术德语	矛盾的，不一致的	widersprüchliche|widersprüchlichen|widersprüchlicher|widersprüchliches|widersprüchlichem	
+symbolisch	-	数学	符号的；象征性的	symbolische|symbolischen|symbolischer|symbolisches|symbolischem	
+subtraktiv	-	数学	减法的，相减的	subtraktive|subtraktiven|subtraktiver|subtraktives|subtraktivem	
+sukzessiv	-	数值数学	逐次的，逐步的	sukzessive|sukzessiven|sukzessiver|sukzessives|sukzessivem	
+inkrementell	-	计算机技术	增量的	inkrementelle|inkrementellen|inkrementeller|inkrementelles|inkrementellem	
+rechenintensiv	-	计算机技术	计算量大的	rechenintensive|rechenintensiven|rechenintensiver|rechenintensives|rechenintensivem|rechenintensivere|rechenintensiveren|rechenintensiverer|rechenintensiveres|rechenintensiverem|rechenintensivste|rechenintensivsten|rechenintensivster|rechenintensivstes|rechenintensivstem	
+binomialverteilt	-	概率论	服从二项分布的	binomialverteilte|binomialverteilten|binomialverteilter|binomialverteiltes|binomialverteiltem	
+poissonverteilt	-	概率论	服从泊松分布的	poissonverteilte|poissonverteilten|poissonverteilter|poissonverteiltes|poissonverteiltem	
+exponentialverteilt	-	概率论	服从指数分布的	exponentialverteilte|exponentialverteilten|exponentialverteilter|exponentialverteiltes|exponentialverteiltem	
+repräsentativ	-	概率论	有代表性的	repräsentative|repräsentativen|repräsentativer|repräsentatives|repräsentativem	
+randomisiert	-	概率论	随机化的	randomisierte|randomisierten|randomisierter|randomisiertes|randomisiertem	
+ungewichtet	-	概率论	未加权的	ungewichtete|ungewichteten|ungewichteter|ungewichtetes|ungewichtetem	
+zweiwertig	-	数字技术	二值的；（化学）二价的	zweiwertige|zweiwertigen|zweiwertiger|zweiwertiges|zweiwertigem	
+mehrwertig	-	数字技术	多值的；（化学）多价的	mehrwertige|mehrwertigen|mehrwertiger|mehrwertiges|mehrwertigem	
+negierbar	-	数字技术	可取反的	negierbare|negierbaren|negierbarer|negierbares|negierbarem	
+ungesteuert	-	电力电子	不可控的，不受控的	ungesteuerte|ungesteuerten|ungesteuerter|ungesteuertes|ungesteuertem	
+unverzögert	-	数字技术	无延迟的	unverzögerte|unverzögerten|unverzögerter|unverzögertes|unverzögertem	
+redundanzfrei	-	数字技术	无冗余的	redundanzfreie|redundanzfreien|redundanzfreier|redundanzfreies|redundanzfreiem	
+alphanumerisch	-	计算机技术	字母数字的	alphanumerische|alphanumerischen|alphanumerischer|alphanumerisches|alphanumerischem	
+schreibgeschützt	-	计算机技术	写保护的，只读的	schreibgeschützte|schreibgeschützten|schreibgeschützter|schreibgeschütztes|schreibgeschütztem	
+menügesteuert	-	计算机技术	菜单驱动的	menügesteuerte|menügesteuerten|menügesteuerter|menügesteuertes|menügesteuertem	
+maschinenlesbar	-	计算机技术	机器可读的	maschinenlesbare|maschinenlesbaren|maschinenlesbarer|maschinenlesbares|maschinenlesbarem	
+maschinennah	-	计算机技术	接近硬件的，底层的	maschinennahe|maschinennahen|maschinennaher|maschinennahes|maschinennahem	
+hochverfügbar	-	计算机技术	高可用的	hochverfügbare|hochverfügbaren|hochverfügbarer|hochverfügbares|hochverfügbarem	
+echtzeitnah	-	计算机技术	近实时的	echtzeitnahe|echtzeitnahen|echtzeitnaher|echtzeitnahes|echtzeitnahem	
+sicherheitskritisch	-	计算机技术	安全攸关的	sicherheitskritische|sicherheitskritischen|sicherheitskritischer|sicherheitskritisches|sicherheitskritischem	
+jungfräulich	-	材料科学	（磁化曲线）初始的，从磁中性状态开始的	jungfräuliche|jungfräulichen|jungfräulicher|jungfräuliches|jungfräulichem	
+objektorientiert	-	编程	面向对象的	objektorientierte|objektorientierten|objektorientierter|objektorientiertes|objektorientiertem	
+semantisch	-	编程	语义的	semantische|semantischen|semantischer|semantisches|semantischem	
+syntaktisch	-	编程	语法的，句法的	syntaktische|syntaktischen|syntaktischer|syntaktisches|syntaktischem	
+granular	-	计算机技术	颗粒状的；细分程度的	granulare|granularen|granularer|granulares|granularem	
+farbkodiert	-	电路与器件	用颜色编码的	farbkodierte|farbkodierten|farbkodierter|farbkodiertes|farbkodiertem|farbcodiert|farbcodierte|farbcodierten|farbcodierter|farbcodiertes|farbcodiertem	
+mechatronisch	-	机器人学	机电一体化的	mechatronische|mechatronischen|mechatronischer|mechatronisches|mechatronischem	
+hydraulisch	-	工程力学	液压的	hydraulische|hydraulischen|hydraulischer|hydraulisches|hydraulischem	
+pneumatisch	-	工程力学	气动的	pneumatische|pneumatischen|pneumatischer|pneumatisches|pneumatischem	
+manuell	-	课程与技术	手动的，人工的	manuelle|manuellen|manueller|manuelles|manuellem	
+maschinell	-	课程与技术	机器的，机械的	maschinelle|maschinellen|maschineller|maschinelles|maschinellem	
+flexibel	-	学术德语	灵活的；柔性的	flexible|flexiblen|flexibler|flexibles|flexiblem|flexiblere|flexibleren|flexiblerer|flexibleres|flexiblerem|flexibelste|flexibelsten|flexibelster|flexibelstes|flexibelstem	
+neutral	-	课程与技术	中性的	neutrale|neutralen|neutraler|neutrales|neutralem	
+langlebig	-	材料科学	寿命长的，耐用的	langlebige|langlebigen|langlebiger|langlebiges|langlebigem|langlebigere|langlebigeren|langlebigerer|langlebigeres|langlebigerem|langlebigste|langlebigsten|langlebigster|langlebigstes|langlebigstem	
+kurzlebig	-	物理	寿命短的	kurzlebige|kurzlebigen|kurzlebiger|kurzlebiges|kurzlebigem|kurzlebigere|kurzlebigeren|kurzlebigerer|kurzlebigeres|kurzlebigerem|kurzlebigste|kurzlebigsten|kurzlebigster|kurzlebigstes|kurzlebigstem	
+tragbar	-	课程与技术	便携的；可承受的	tragbare|tragbaren|tragbarer|tragbares|tragbarem	
+brennbar	-	材料科学	可燃的	brennbare|brennbaren|brennbarer|brennbares|brennbarem	
+genormt	-	课程与技术	标准化的，符合标准的	genormte|genormten|genormter|genormtes|genormtem	
+versetzt	-	工程力学	错开的，偏移的	versetzte|versetzten|versetzter|versetztes|versetztem	
+selbstähnlich	-	数学	自相似的	selbstähnliche|selbstähnlichen|selbstähnlicher|selbstähnliches|selbstähnlichem	
+selbstkonsistent	-	物理	自洽的	selbstkonsistente|selbstkonsistenten|selbstkonsistenter|selbstkonsistentes|selbstkonsistentem	
+selbstheilend	-	材料科学	自愈的	selbstheilende|selbstheilenden|selbstheilender|selbstheilendes|selbstheilendem	
+fluoreszierend	-	物理	发荧光的	fluoreszierende|fluoreszierenden|fluoreszierender|fluoreszierendes|fluoreszierendem	
+nichtmetallisch	-	材料科学	非金属的	nichtmetallische|nichtmetallischen|nichtmetallischer|nichtmetallisches|nichtmetallischem	
+gleitend	-	物理	滑动的；浮动的	gleitende|gleitenden|gleitender|gleitendes|gleitendem	
+freilaufend	-	电路理论	自由运行的；续流的	freilaufende|freilaufenden|freilaufender|freilaufendes|freilaufendem	
+halbseitig	-	学术德语	半页的；单侧的	halbseitige|halbseitigen|halbseitiger|halbseitiges|halbseitigem	
+lotrecht	-	数学	垂直的，铅垂的	lotrechte|lotrechten|lotrechter|lotrechtes|lotrechtem	
+Raum	Räume	数学	空间；房间，教室	Raums|Raumes|Räumen	der
+Zelle	Zellen	电路与器件	单元，存储单元；电池单体；（表格）单元格；细胞		die
+Sprache	Sprachen	编程	语言		die
+Anlage	Anlagen	电能技术	设备，装置，成套系统；附件		die
+Motor	Motoren	电能技术	电动机；发动机	Motore|Motors	der
+Magnet	Magnete	电磁场	磁体，磁铁	Magneten|Magnetes	der
+Magnetismus	-	电磁场	磁性，磁学		der
+Licht	Lichter	光子学	光；（复数 Lichter）灯，灯光	Lichts|Lichtes|Lichtern	das
+Glas	Gläser	材料科学	玻璃	Glases|Gläsern	das
+Faser	Fasern	光子学	光纤；纤维		die
+Lampe	Lampen	电路与器件	灯		die
+Elektronik	-	电路与器件	电子学；电子设备		die
+Elektrik	-	电能技术	电气设备，电路系统		die
+Akustik	-	物理	声学		die
+Chemie	-	材料科学	化学		die
+Oxid	Oxide	材料科学	氧化物	Oxides|Oxids|Oxiden	das
+Dioxid	Dioxide	材料科学	二氧化物	Dioxids|Dioxides|Dioxiden	das
+Säure	Säuren	材料科学	酸		die
+Newton	-	工程力学	牛顿（力的单位，N）	Newtons	das
+Kilonewton	-	工程力学	千牛（kN）	Kilonewtons	das
+Kilojoule	-	物理	千焦（kJ）	Kilojoules	das
+Kilovolt	-	电能技术	千伏（kV）	Kilovolts	das
+Megavolt	-	电能技术	兆伏（MV）	Megavolts	das
+Elektronenvolt	-	半导体物理	电子伏特（eV）	Elektronenvolts	das
+Milliampere	-	电路理论	毫安（mA）	Milliamperes	das
+Kilowatt	-	电能技术	千瓦（kW）	Kilowatts	das
+Megawatt	-	电能技术	兆瓦（MW）	Megawatts	das
+Gigawatt	-	电能技术	吉瓦（GW）	Gigawatts	das
+Nanometer	-	微电子	纳米（nm）	Nanometers|Nanometern	der
+Mikrometer	-	微电子	der：微米（µm）；das：千分尺	Mikrometers|Mikrometern	der|das
+Kette	Ketten	数学	链；链条		die
+Kontrolle	Kontrollen	学术德语	检查，核对；控制		die
+Abzug	Abzüge	学术德语	扣除，扣分；减去	Abzugs|Abzuges|Abzügen	der
+Hauptgruppe	Hauptgruppen	材料科学	主族（元素周期表）		die
+Nebengruppe	Nebengruppen	材料科学	副族，过渡族（元素周期表）		die
+Untergruppe	Untergruppen	数学	子群；分组，小类		die
+Entwicklungszeile	Entwicklungszeilen	线性代数	（行列式）按其展开的那一行		die
+Entwicklungsspalte	Entwicklungsspalten	线性代数	（行列式）按其展开的那一列		die
+Baugröße	Baugrößen	课程与技术	结构尺寸，规格尺寸		die
+Unterbaugruppe	Unterbaugruppen	课程与技术	子组件		die
+Energieverbrauch	-	电能技术	能耗	Energieverbrauchs|Energieverbrauches	der
+Luftdruck	-	物理	气压	Luftdrucks|Luftdruckes	der
+Schaltfläche	Schaltflächen	计算机技术	（图形界面的）按钮		die
+Auswahlliste	Auswahllisten	计算机技术	选择列表		die
+Dezimalformat	Dezimalformate	计算机技术	十进制格式	Dezimalformates|Dezimalformats|Dezimalformaten	das
+Datenformat	Datenformate	计算机技术	数据格式	Datenformates|Datenformats|Datenformaten	das
+Dateiformat	Dateiformate	计算机技术	文件格式	Dateiformates|Dateiformats|Dateiformaten	das
+Herstellungsprozess	Herstellungsprozesse	微电子	制造工艺，生产过程	Herstellungsprozesses|Herstellungsprozessen	der
+Ausführungsform	Ausführungsformen	课程与技术	结构形式，实施形式		die
+Rechtfertigung	Rechtfertigungen	学术德语	理由，论证		die
+Vordergrund	Vordergründe	学术德语	前景；（计算机）前台；im Vordergrund stehen：处于首要地位	Vordergrundes|Vordergrunds|Vordergründen	der
+Gesichtspunkt	Gesichtspunkte	学术德语	角度，观点	Gesichtspunktes|Gesichtspunkts|Gesichtspunkten	der
+Grundgesetz	Grundgesetze	物理	基本定律；（法律）德国基本法	Grundgesetzes|Grundgesetzen	das
+Konstellation	Konstellationen	学术德语	组合情况，配置		die
+Zeitabstand	Zeitabstände	物理	时间间隔	Zeitabstands|Zeitabstandes|Zeitabständen	der
+Zeitdauer	Zeitdauern	物理	持续时间		die
+Gegenprobe	Gegenproben	学术德语	反向验算，核对		die
+Ausrufezeichen	Ausrufezeichen	编程	感叹号（!）	Ausrufezeichens	das
+Vierergruppe	Vierergruppen	数字技术	四个一组；（数学）克莱因四元群		die
+Dreiergruppe	Dreiergruppen	数字技术	三个一组		die
+Zusatzinformation	Zusatzinformationen	学术德语	附加信息		die
+Folgezeile	Folgezeilen	编程	下一行		die
+Extraktion	Extraktionen	学术德语	提取；萃取		die
+Flachbandkabel	Flachbandkabel	电路与器件	扁平排线	Flachbandkabels|Flachbandkabeln	das
+Batterielebensdauer	Batterielebensdauern	电能技术	电池寿命		die
+Lichtsignal	Lichtsignale	光子学	光信号；信号灯	Lichtsignals|Lichtsignalen	das
+Lüftersteuerung	Lüftersteuerungen	控制工程	风扇控制		die
+Handbetrieb	-	自动化	手动运行	Handbetriebes|Handbetriebs	der
+Normalzustand	Normalzustände	物理	正常状态；（超导体的）正常态	Normalzustandes|Normalzustands|Normalzuständen	der
+Fehlverhalten	-	计算机技术	异常行为，故障表现	Fehlverhaltens	das
+Gegenmaßnahme	Gegenmaßnahmen	学术德语	应对措施		die
+Naturgesetz	Naturgesetze	物理	自然定律	Naturgesetzes|Naturgesetzen	das
+Drehzahlanzeige	Drehzahlanzeigen	测量技术	转速显示		die
+Bewegungsrichtung	Bewegungsrichtungen	工程力学	运动方向		die
+Strömungsrichtung	Strömungsrichtungen	物理	流动方向		die
+Fahrtrichtung	Fahrtrichtungen	工程力学	行驶方向		die
+Nichtbeachtung	-	学术德语	不遵守，忽视		die
+Regenwahrscheinlichkeit	Regenwahrscheinlichkeiten	概率论	降雨概率		die
+Zeitdruck	-	学术德语	时间压力，时间紧	Zeitdrucks|Zeitdruckes	der
+Anwesenheitsliste	Anwesenheitslisten	学术德语	签到表		die
+Prüfungsausschuss	Prüfungsausschüsse	学术德语	考试委员会	Prüfungsausschusses|Prüfungsausschüssen	der
+Personalisierung	Personalisierungen	学术德语	个性化；考试中指把试卷与考生身份对应		die
+Beeinträchtigung	Beeinträchtigungen	学术德语	妨碍，影响；身体或心理上的障碍		die
+Erkrankung	Erkrankungen	学术德语	患病，疾病		die
+Ableitstrom	Ableitströme	电能技术	泄漏电流，对地漏电流	Ableitstroms|Ableitstromes|Ableitströmen	der
+Kriechstrom	Kriechströme	电能技术	爬电电流，沿绝缘表面的漏电流	Kriechstromes|Kriechstroms|Kriechströmen	der
+Kriechstrecke	Kriechstrecken	电能技术	爬电距离，沿绝缘表面的最短距离		die
+Luftstrecke	Luftstrecken	电能技术	电气间隙，空气中的最短距离		die
+Berührungsspannung	Berührungsspannungen	电能技术	接触电压		die
+Schrittspannung	Schrittspannungen	电能技术	跨步电压		die
+Schutzerdung	Schutzerdungen	电能技术	保护接地		die
+Starkstrom	-	电能技术	强电，动力电	Starkstromes|Starkstroms	der
+Notstrom	-	电能技术	应急电源供电	Notstroms	der
+Blitzstoßspannung	Blitzstoßspannungen	电能技术	雷电冲击电压		die
+Schaltstoßspannung	Schaltstoßspannungen	电能技术	操作冲击电压		die
+Glimmentladung	Glimmentladungen	物理	辉光放电		die
+Koronaentladung	Koronaentladungen	电能技术	电晕放电		die
+Gleitentladung	Gleitentladungen	电能技术	沿面放电		die
+Gasentladung	Gasentladungen	物理	气体放电		die
+Blitzableiter	Blitzableiter	电能技术	避雷针，避雷装置	Blitzableiters|Blitzableitern	der
+Läuferstrom	Läuferströme	电能技术	转子电流	Läuferstroms|Läuferstromes|Läuferströmen	der
+Steinmetzschaltung	Steinmetzschaltungen	电能技术	斯坦梅茨电路（用电容让三相电机接单相电网运行）		die
+Kippschlupf	-	电能技术	临界转差率，对应最大转矩	Kippschlupfs|Kippschlupfes	der
+Rastmoment	Rastmomente	电能技术	齿槽转矩；定位转矩	Rastmoments|Rastmomentes|Rastmomenten	das
+Ankerrückwirkung	Ankerrückwirkungen	电能技术	电枢反应		die
+Wendepol	Wendepole	电能技术	换向极	Wendepols|Wendepolen	der
+Kompensationswicklung	Kompensationswicklungen	电能技术	补偿绕组		die
+Kommutatormotor	Kommutatormotoren	电能技术	换向器电动机	Kommutatormotore|Kommutatormotors	der
+Drehstrommotor	Drehstrommotoren	电能技术	三相交流电动机	Drehstrommotore|Drehstrommotors	der
+Wechselstrommotor	Wechselstrommotoren	电能技术	交流电动机	Wechselstrommotore|Wechselstrommotors	der
+Drehstromgenerator	Drehstromgeneratoren	电能技术	三相发电机	Drehstromgenerators	der
+Elektroantrieb	Elektroantriebe	电能技术	电力驱动	Elektroantriebes|Elektroantriebs|Elektroantrieben	der
+Leerlaufverlust	Leerlaufverluste	电能技术	空载损耗	Leerlaufverlustes|Leerlaufverlusts|Leerlaufverlusten	der
+Kernverlust	Kernverluste	电能技术	铁心损耗，磁芯损耗	Kernverlustes|Kernverlusts|Kernverlusten	der
+Schwungmasse	Schwungmassen	电能技术	转动惯量体，飞轮质量		die
+Lastflussberechnung	Lastflussberechnungen	电能技术	潮流计算		die
+Hochspannungsgleichstromübertragung	Hochspannungsgleichstromübertragungen	电能技术	高压直流输电（HGÜ）		die
+Hochspannungstransformator	Hochspannungstransformatoren	电能技术	高压变压器	Hochspannungstransformators	der
+Ringkerntransformator	Ringkerntransformatoren	电能技术	环形变压器	Ringkerntransformators	der
+Autotransformator	Autotransformatoren	电能技术	自耦变压器	Autotransformators	der
+Mittelspannungsleitung	Mittelspannungsleitungen	电能技术	中压线路		die
+Blockheizkraftwerk	Blockheizkraftwerke	电能技术	分布式热电联产机组（BHKW）	Blockheizkraftwerks|Blockheizkraftwerkes|Blockheizkraftwerken|BHKW	das
+Heizkraftwerk	Heizkraftwerke	电能技术	热电厂	Heizkraftwerkes|Heizkraftwerks|Heizkraftwerken	das
+Atomkraftwerk	Atomkraftwerke	电能技术	核电站	Atomkraftwerkes|Atomkraftwerks|Atomkraftwerken	das
+Gezeitenkraftwerk	Gezeitenkraftwerke	电能技术	潮汐电站	Gezeitenkraftwerks|Gezeitenkraftwerkes|Gezeitenkraftwerken	das
+Speicherkraftwerk	Speicherkraftwerke	电能技术	蓄能电站，水库式电站	Speicherkraftwerks|Speicherkraftwerkes|Speicherkraftwerken	das
+Solarstrom	-	电能技术	太阳能电力	Solarstroms|Solarstromes	der
+Sonnenenergie	-	电能技术	太阳能		die
+Windenergie	-	电能技术	风能		die
+Windkraft	-	电能技术	风力，风能		die
+Kernenergie	-	电能技术	核能		die
+Primärenergie	Primärenergien	电能技术	一次能源		die
+Solaranlage	Solaranlagen	电能技术	太阳能装置		die
+Brennstoff	Brennstoffe	电能技术	燃料	Brennstoffes|Brennstoffs|Brennstoffen	der
+Steckdose	Steckdosen	电能技术	插座		die
+Nullleiter	Nullleiter	电能技术	（旧称）保护中性导体（PEN）；（口语）中性线，零线	Nullleiters|Nullleitern	der
+Netzstecker	Netzstecker	电能技术	电源插头	Netzsteckers|Netzsteckern	der
+Bremsstrahlung	-	物理	轫致辐射		die
+Gammastrahlung	-	物理	伽马辐射		die
+Betastrahlung	-	物理	贝塔辐射		die
+Infrarotstrahlung	-	光子学	红外辐射		die
+Ultraviolettstrahlung	-	光子学	紫外辐射		die
+Hintergrundstrahlung	-	物理	背景辐射		die
+Röntgenstrahl	Röntgenstrahlen	物理	X 射线	Röntgenstrahles|Röntgenstrahls	der
+Elektronenstrahl	Elektronenstrahlen	物理	电子束	Elektronenstrahls|Elektronenstrahles	der
+Ionenstrahl	Ionenstrahlen	微电子	离子束	Ionenstrahles|Ionenstrahls	der
+Quasiteilchen	Quasiteilchen	固体物理	准粒子	Quasiteilchens	das
+Elementarteilchen	Elementarteilchen	物理	基本粒子	Elementarteilchens	das
+Antiteilchen	Antiteilchen	物理	反粒子	Antiteilchens	das
+Kernphysik	-	物理	核物理		die
+Atomphysik	-	物理	原子物理		die
+Teilchenphysik	-	物理	粒子物理		die
+Festkörperphysik	-	固体物理	固体物理		die
+Experimentalphysik	-	物理	实验物理		die
+Quantenfeldtheorie	Quantenfeldtheorien	量子力学	量子场论		die
+Quantenelektrodynamik	-	量子力学	量子电动力学		die
+Quantenoptik	-	光子学	量子光学		die
+Quantenspeicher	Quantenspeicher	量子力学	量子存储器	Quantenspeichers|Quantenspeichern	der
+Doppelspaltexperiment	Doppelspaltexperimente	量子力学	双缝实验	Doppelspaltexperiments|Doppelspaltexperimentes|Doppelspaltexperimenten	das
+Gedankenexperiment	Gedankenexperimente	物理	思想实验	Gedankenexperimentes|Gedankenexperiments|Gedankenexperimenten	das
+Drehimpulsoperator	Drehimpulsoperatoren	量子力学	角动量算符	Drehimpulsoperators	der
+Nullpunktsenergie	Nullpunktsenergien	量子力学	零点能		die
+Atommasse	Atommassen	物理	原子质量		die
+Elektronenmasse	Elektronenmassen	物理	电子质量		die
+Protonenmasse	Protonenmassen	物理	质子质量		die
+Neutronenmasse	Neutronenmassen	物理	中子质量		die
+Kernladungszahl	Kernladungszahlen	物理	核电荷数，原子序数		die
+Edelgas	Edelgase	材料科学	稀有气体	Edelgases|Edelgasen	das
+Schalenmodell	Schalenmodelle	物理	壳层模型	Schalenmodells|Schalenmodellen	das
+Gravitationskonstante	-	物理	引力常数		die
+Gravitationskraft	Gravitationskräfte	工程力学	引力	Gravitationskräften	die
+Lichtteilchen	Lichtteilchen	光子学	光粒子，光子	Lichtteilchens	das
+Stoßkopplung	Stoßkopplungen	光子学	端面耦合，对接耦合		die
+Kerndurchmesser	Kerndurchmesser	光子学	纤芯直径	Kerndurchmessers|Kerndurchmessern	der
+Interferenzfilter	Interferenzfilter	光子学	干涉滤光片	Interferenzfilters|Interferenzfiltern	das|der
+Glasfaserleitung	Glasfaserleitungen	通信	光纤线路		die
+Kohlenstoffdioxid	-	材料科学	二氧化碳	Kohlenstoffdioxids	das
+Aluminiumoxid	Aluminiumoxide	材料科学	氧化铝	Aluminiumoxides|Aluminiumoxids|Aluminiumoxiden	das
+Zinkoxid	-	材料科学	氧化锌	Zinkoxides|Zinkoxids	das
+Metalloxid	Metalloxide	微电子	金属氧化物	Metalloxides|Metalloxids|Metalloxiden	das
+Kohlenstofffaser	Kohlenstofffasern	材料科学	碳纤维		die
+Edelstahl	Edelstähle	材料科学	优质钢，特种钢；（日常用语）不锈钢	Edelstahle|Edelstahles|Edelstahls|Edelstählen|Edelstahlen	der
+Schwermetall	Schwermetalle	材料科学	重金属	Schwermetalles|Schwermetalls|Schwermetallen	das
+Leichtmetall	Leichtmetalle	材料科学	轻金属	Leichtmetalles|Leichtmetalls|Leichtmetallen	das
+Erdalkalimetall	Erdalkalimetalle	材料科学	碱土金属	Erdalkalimetalles|Erdalkalimetalls|Erdalkalimetallen	das
+Schaumstoff	Schaumstoffe	材料科学	泡沫材料	Schaumstoffes|Schaumstoffs|Schaumstoffen	der
+Klebstoff	Klebstoffe	材料科学	胶黏剂	Klebstoffs|Klebstoffes|Klebstoffen	der
+Schmelzprozess	Schmelzprozesse	材料科学	熔化过程	Schmelzprozesses|Schmelzprozessen	der
+Alterungsprozess	Alterungsprozesse	材料科学	老化过程	Alterungsprozesses|Alterungsprozessen	der
+Siedepunkt	Siedepunkte	物理	沸点	Siedepunktes|Siedepunkts|Siedepunkten	der
+Gefrierpunkt	Gefrierpunkte	物理	凝固点，冰点	Gefrierpunktes|Gefrierpunkts|Gefrierpunkten	der
+Brennwert	Brennwerte	物理	高位热值	Brennwertes|Brennwerts|Brennwerten	der
+Heizwert	Heizwerte	物理	低位热值	Heizwerts|Heizwertes|Heizwerten	der
+Härteprüfung	Härteprüfungen	材料科学	硬度测试		die
+Werkstoffprüfung	Werkstoffprüfungen	材料科学	材料检测		die
+Kupferdraht	Kupferdrähte	材料科学	铜线	Kupferdrahtes|Kupferdrahts|Kupferdrähten	der
+Golddraht	Golddrähte	微电子	金丝，金线	Golddrahtes|Golddrahts|Golddrähten	der
+Kupferkabel	Kupferkabel	电能技术	铜缆	Kupferkabels|Kupferkabeln	das
+Erdungskabel	Erdungskabel	电能技术	接地线	Erdungskabels|Erdungskabeln	das
+Datenkabel	Datenkabel	通信	数据线	Datenkabels|Datenkabeln	das
+Ladekabel	Ladekabel	电能技术	充电线	Ladekabels|Ladekabeln	das
+Patchkabel	Patchkabel	通信	跳线，短网线	Patchkabels|Patchkabeln	das
+Auftriebskraft	Auftriebskräfte	工程力学	浮力，升力	Auftriebskräften	die
+Scherkraft	Scherkräfte	工程力学	剪切力	Scherkräften	die
+Fliehkraft	Fliehkräfte	工程力学	离心力	Fliehkräften	die
+Gegenkraft	Gegenkräfte	工程力学	反方向的力，抵抗力；（牛顿第三定律）反作用力	Gegenkräften	die
+Lagerkraft	Lagerkräfte	工程力学	支座反力，轴承力	Lagerkräften	die
+Auflagerreaktion	Auflagerreaktionen	工程力学	支座反力		die
+Seilkraft	Seilkräfte	工程力学	绳索拉力	Seilkräften	die
+Stabkraft	Stabkräfte	工程力学	（桁架）杆件轴力，即拉力或压力	Stabkräften	die
+Schwerpunktsatz	Schwerpunktsätze	工程力学	质心运动定理	Schwerpunktsatzes|Schwerpunktsätzen	der
+Relativbeschleunigung	Relativbeschleunigungen	工程力学	相对加速度		die
+Relativgeschwindigkeit	Relativgeschwindigkeiten	工程力学	相对速度		die
+Anfangsgeschwindigkeit	Anfangsgeschwindigkeiten	工程力学	初速度		die
+Durchschnittsgeschwindigkeit	Durchschnittsgeschwindigkeiten	工程力学	平均速度		die
+Umfangsgeschwindigkeit	Umfangsgeschwindigkeiten	工程力学	圆周速度，线速度		die
+Rotationsgeschwindigkeit	Rotationsgeschwindigkeiten	工程力学	转动速度		die
+Höchstgeschwindigkeit	Höchstgeschwindigkeiten	工程力学	最高速度		die
+Umdrehung	Umdrehungen	工程力学	转，圈		die
+Rotationsbewegung	Rotationsbewegungen	工程力学	转动		die
+Kugellager	Kugellager	工程力学	球轴承	Kugellagers|Kugellagern	das
+Nockenwelle	Nockenwellen	工程力学	凸轮轴		die
+Kurbelwelle	Kurbelwellen	工程力学	曲轴		die
+Planetengetriebe	Planetengetriebe	工程力学	行星齿轮传动机构，行星齿轮箱	Planetengetriebes|Planetengetrieben	das
+Schneckengetriebe	Schneckengetriebe	工程力学	蜗杆传动	Schneckengetriebes|Schneckengetrieben	das
+Strömungsmechanik	-	工程力学	流体力学		die
+Kontinuumsmechanik	-	工程力学	连续介质力学		die
+Feinmechanik	-	工程力学	精密机械		die
+Aerodynamik	-	工程力学	空气动力学		die
+Querwelle	Querwellen	物理	横波；（机械）横轴		die
+Längswelle	Längswellen	物理	纵波；（机械）纵轴		die
+Gravitationswelle	Gravitationswellen	物理	引力波		die
+Mittelwelle	Mittelwellen	高频技术	中波		die
+Langwelle	Langwellen	高频技术	长波		die
+Schockwelle	Schockwellen	物理	激波，冲击波		die
+Wellentheorie	-	物理	波动理论		die
+Neigungswinkel	Neigungswinkel	数学	倾角	Neigungswinkels|Neigungswinkeln	der
+Steigungswinkel	Steigungswinkel	数学	倾斜角，坡角	Steigungswinkels|Steigungswinkeln	der
+Scheitelwinkel	Scheitelwinkel	数学	对顶角	Scheitelwinkels|Scheitelwinkeln	der
+Nebenwinkel	Nebenwinkel	数学	邻补角	Nebenwinkels|Nebenwinkeln	der
+Innenwinkel	Innenwinkel	数学	内角	Innenwinkels|Innenwinkeln	der
+Außenwinkel	Außenwinkel	数学	外角	Außenwinkels|Außenwinkeln	der
+Geodreieck	Geodreiecke	数学	三角尺	Geodreieckes|Geodreiecks|Geodreiecken	das
+Inkreis	Inkreise	数学	内切圆	Inkreises|Inkreisen	der
+Umkreis	Umkreise	数学	外接圆；周围区域	Umkreises|Umkreisen	der
+Innenwinkelsumme	Innenwinkelsummen	数学	内角和		die
+Kreisdurchmesser	Kreisdurchmesser	数学	圆直径	Kreisdurchmessers|Kreisdurchmessern	der
+Halbmesser	Halbmesser	数学	半径	Halbmessers|Halbmessern	der
+Kreisfläche	Kreisflächen	数学	圆面积		die
+Dreiecksfläche	Dreiecksflächen	数学	三角形面积		die
+Kugelfläche	Kugelflächen	数学	球面		die
+Kegelfläche	Kegelflächen	数学	锥面		die
+Schnittfläche	Schnittflächen	数学	截面，交面		die
+Grundfläche	Grundflächen	数学	底面，底面积		die
+Gesamtfläche	Gesamtflächen	数学	总面积		die
+Kubikwurzel	Kubikwurzeln	数学	立方根		die
+Kubikzahl	Kubikzahlen	数学	立方数		die
+Quadratzahl	Quadratzahlen	数学	平方数		die
+Quersumme	Quersummen	数学	各位数字之和		die
+Kardinalzahl	Kardinalzahlen	数学	基数		die
+Ordinalzahl	Ordinalzahlen	数学	序数		die
+Primfaktor	Primfaktoren	数学	质因数	Primfaktors	der
+Primzahltest	Primzahltests	数学	素性检验	Primzahlteste|Primzahltestes|Primzahltesten	der
+Wurzelexponent	Wurzelexponenten	数学	根指数		der
+Potenzexponent	Potenzexponenten	数学	幂指数		der
+Bruchrechnung	Bruchrechnungen	数学	分数运算		die
+Infinitesimalrechnung	-	分析	微积分		die
+Mandelbrotmenge	Mandelbrotmengen	数学	曼德博集合		die
+Restmenge	Restmengen	数学	剩余量；剩余集合		die
+Zahlenraum	Zahlenräume	数学	数的范围	Zahlenraumes|Zahlenraums|Zahlenräumen	der
+Gruppentheorie	-	数学	群论		die
+Teilbarkeitsregel	Teilbarkeitsregeln	数学	整除规则		die
+Punktrechnung	Punktrechnungen	数学	乘除运算		die
+Strichrechnung	Strichrechnungen	数学	加减运算		die
+Zehnerlogarithmus	Zehnerlogarithmen	数学	常用对数，以 10 为底		der
+Sinuskurve	Sinuskurven	数学	正弦曲线		die
+Extrempunkt	Extrempunkte	分析	极值点	Extrempunktes|Extrempunkts|Extrempunkten	der
+Berührungspunkt	Berührungspunkte	分析	切点，接触点	Berührungspunktes|Berührungspunkts|Berührungspunkten	der
+Existenzbeweis	Existenzbeweise	数学	存在性证明	Existenzbeweises|Existenzbeweisen	der
+Gegenbeweis	Gegenbeweise	数学	反驳某一主张的证明，反证（不是反证法）	Gegenbeweises|Gegenbeweisen	der
+Ortsraum	Ortsräume	信号处理	空域，位置空间	Ortsraums|Ortsraumes|Ortsräumen	der
+Radiusvektor	Radiusvektoren	线性代数	位置矢量，径矢	Radiusvektors	der
+Lotfußpunkt	Lotfußpunkte	线性代数	垂足	Lotfußpunkts|Lotfußpunktes|Lotfußpunkten	der
+Ordinalskala	Ordinalskalen	概率论	顺序尺度，次序量表	Ordinalskalas	die
+Nominalskala	Nominalskalen	概率论	名义尺度，分类量表	Nominalskalas	die
+Intervallskala	Intervallskalen	概率论	区间尺度，等距量表	Intervallskalas	die
+Zufallsversuch	Zufallsversuche	概率论	随机试验	Zufallsversuches|Zufallsversuchs|Zufallsversuchen	der
+Varianzanalyse	Varianzanalysen	概率论	方差分析		die
+Häufigkeitsverteilung	Häufigkeitsverteilungen	概率论	频数分布		die
+Vertrauensintervall	Vertrauensintervalle	概率论	置信区间	Vertrauensintervalls|Vertrauensintervallen	das
+Mindestwert	Mindestwerte	数学	最小允许值	Mindestwertes|Mindestwerts|Mindestwerten	der
+Höchstwert	Höchstwerte	数学	最大值，最高值	Höchstwertes|Höchstwerts|Höchstwerten	der
+Durchschnittswert	Durchschnittswerte	概率论	平均值	Durchschnittswertes|Durchschnittswerts|Durchschnittswerten	der
+Erfahrungswert	Erfahrungswerte	学术德语	经验值	Erfahrungswertes|Erfahrungswerts|Erfahrungswerten	der
+Richtwert	Richtwerte	课程与技术	参考值，指导值	Richtwertes|Richtwerts|Richtwerten	der
+Schwellenwert	Schwellenwerte	信号处理	阈值	Schwellenwertes|Schwellenwerts|Schwellenwerten	der
+Vergleichswert	Vergleichswerte	测量技术	对比值，参考值	Vergleichswertes|Vergleichswerts|Vergleichswerten	der
+Zufallsgenerator	Zufallsgeneratoren	概率论	随机数发生器	Zufallsgenerators	der
+Zufallszahlengenerator	Zufallszahlengeneratoren	计算机技术	随机数生成器	Zufallszahlengenerators	der
+Verfahrensfehler	Verfahrensfehler	数值数学	方法误差，算法本身的误差	Verfahrensfehlers|Verfahrensfehlern	der
+Ungenauigkeit	Ungenauigkeiten	测量技术	不精确，不准确度		die
+Rohdaten	-	测量技术	原始数据		
+Bedienungsfehler	Bedienungsfehler	测量技术	操作失误	Bedienungsfehlers|Bedienungsfehlern	der
+Montagefehler	Montagefehler	测量技术	安装错误	Montagefehlers|Montagefehlern	der
+Rastermessung	Rastermessungen	测量技术	栅格测量，逐点扫描测量		die
+Geschwindigkeitsmessung	Geschwindigkeitsmessungen	测量技术	测速		die
+Temperaturmessgerät	Temperaturmessgeräte	测量技术	温度测量仪	Temperaturmessgeräts|Temperaturmessgerätes|Temperaturmessgeräten	das
+Druckmesser	Druckmesser	测量技术	压力计	Druckmessers|Druckmessern	der
+Drehzahlmesser	Drehzahlmesser	测量技术	转速表	Drehzahlmessers|Drehzahlmessern	der
+Geschwindigkeitsmesser	Geschwindigkeitsmesser	测量技术	速度计	Geschwindigkeitsmessers|Geschwindigkeitsmessern	der
+Thermometer	Thermometer	测量技术	温度计	Thermometers|Thermometern	das
+Barometer	Barometer	测量技术	气压计	Barometers|Barometern	das
+Manometer	Manometer	测量技术	压力表	Manometers|Manometern	das
+Hygrometer	Hygrometer	测量技术	湿度计	Hygrometers|Hygrometern	das
+Dynamometer	Dynamometer	测量技术	测力计	Dynamometers|Dynamometern	das
+Kalorimeter	Kalorimeter	测量技术	量热器	Kalorimeters|Kalorimetern	das
+Dosimeter	Dosimeter	测量技术	剂量计	Dosimeters|Dosimetern	das
+Spektrometer	Spektrometer	测量技术	光谱仪，频谱分析仪器	Spektrometers|Spektrometern	das
+Magnetometer	Magnetometer	测量技术	磁强计	Magnetometers|Magnetometern	das
+Pyrometer	Pyrometer	测量技术	高温计，红外测温仪	Pyrometers|Pyrometern	das
+Bolometer	Bolometer	测量技术	测辐射热计	Bolometers|Bolometern	das
+Goniometer	Goniometer	测量技术	测角仪	Goniometers|Goniometern	das
+Photometer	Photometer	测量技术	光度计	Photometers|Photometern|Fotometer|Fotometers|Fotometern	das
+Luxmeter	Luxmeter	测量技术	照度计	Luxmeters|Luxmetern	das
+Stroboskop	Stroboskope	测量技术	频闪仪	Stroboskops|Stroboskopen	das
+Elektronenmikroskop	Elektronenmikroskope	微电子	电子显微镜	Elektronenmikroskops|Elektronenmikroskopen	das
+Mikroskop	Mikroskope	测量技术	显微镜	Mikroskops|Mikroskopen	das
+Tomografie	Tomografien	医学技术	断层成像	Tomographie|Tomographien	die
+Computertomograf	Computertomografen	医学技术	CT 扫描仪	Computertomograph|Computertomographen	der
+Holografie	Holografien	光子学	全息术	Holographie|Holographien	die
+Kraftmessdose	Kraftmessdosen	测量技术	测力传感器，称重传感器		die
+Wärmesensor	Wärmesensoren	测量技术	热传感器	Wärmesensors	der
+Biosensor	Biosensoren	医学技术	生物传感器	Biosensors	der
+Tastteiler	Tastteiler	测量技术	分压探头	Tastteilers|Tastteilern	der
+Kompensationsmessung	Kompensationsmessungen	测量技术	补偿法测量		die
+Ansprechschwelle	Ansprechschwellen	测量技术	响应阈值，动作阈值		die
+Einstellzeit	Einstellzeiten	测量技术	建立时间，稳定时间		die
+Nullpunktdrift	-	测量技术	零点漂移		die
+Basiseinheit	Basiseinheiten	物理	基本单位		die
+Vorsatzzeichen	Vorsatzzeichen	物理	单位词头符号，如 k、m、µ	Vorsatzzeichens	das
+Maßsystem	Maßsysteme	物理	单位制	Maßsystems|Maßsystemen	das
+Druckregler	Druckregler	控制工程	调压阀，压力调节器	Druckreglers|Druckreglern	der
+Fernsteuerung	Fernsteuerungen	控制工程	遥控		die
+Regelsystem	Regelsysteme	控制工程	闭环控制系统，反馈控制系统	Regelsystems|Regelsystemen	das
+Leittechnik	-	自动化	（电站、过程的）控制与监控技术		die
+Produktionssteuerung	Produktionssteuerungen	自动化	生产控制		die
+Fertigungstechnik	-	自动化	制造技术		die
+Gebäudeleittechnik	-	自动化	楼宇自动化控制技术		die
+Kompensator	Kompensatoren	控制工程	补偿器	Kompensators	der
+Indikator	Indikatoren	测量技术	指示器；指标	Indikators	der
+Stabilisator	Stabilisatoren	电路与器件	稳压器；稳定剂	Stabilisators	der
+Trennlinie	Trennlinien	学术德语	分界线		die
+Quantenkryptografie	Quantenkryptografien	量子力学	量子密码学	Quantenkryptographie	die
+Funkgerät	Funkgeräte	通信	无线电台，对讲机	Funkgerätes|Funkgeräts|Funkgeräten	das
+Funk	-	通信	无线电	Funks	der
+Störsender	Störsender	通信	干扰发射机	Störsenders|Störsendern	der
+Funksignal	Funksignale	通信	无线电信号	Funksignals|Funksignalen	das
+Nachrichtenkanal	Nachrichtenkanäle	通信	信息信道	Nachrichtenkanals|Nachrichtenkanälen	der
+Radioteleskop	Radioteleskope	高频技术	射电望远镜	Radioteleskops|Radioteleskopen	das
+Stabantenne	Stabantennen	高频技术	杆状天线，鞭状天线		die
+Ferritantenne	Ferritantennen	高频技术	铁氧体天线		die
+Seitenbandmodulation	Seitenbandmodulationen	通信	边带调制		die
+Anpassungsnetzwerk	Anpassungsnetzwerke	高频技术	匹配网络	Anpassungsnetzwerks|Anpassungsnetzwerkes|Anpassungsnetzwerken	das
+Übertragungstechnik	-	通信	传输技术		die
+Echolot	Echolote	测量技术	回声测深仪	Echolotes|Echolots|Echoloten	das
+Barcode	Barcodes	计算机技术	条形码	Strichcode|Strichcodes	der
+Morsecode	Morsecodes	通信	莫尔斯电码		der
+Laufwerk	Laufwerke	计算机技术	驱动器（磁盘、光盘等）	Laufwerks|Laufwerkes|Laufwerken	das
+Doppelkernprozessor	Doppelkernprozessoren	计算机技术	双核处理器	Doppelkernprozessors	der
+Großrechner	Großrechner	计算机技术	大型计算机	Großrechners|Großrechnern	der
+Fehlerspeicher	Fehlerspeicher	计算机技术	故障存储器	Fehlerspeichers|Fehlerspeichern	der
+Sperrvariable	Sperrvariablen	计算机技术	锁变量		die
+Streuwerttabelle	Streuwerttabellen	计算机技术	散列表，哈希表		die
+Kellerspeicher	Kellerspeicher	计算机技术	栈，后进先出的存储结构	Kellerspeichers|Kellerspeichern	der
+Netzmaske	Netzmasken	计算机技术	子网掩码		die
+Staukontrolle	Staukontrollen	计算机技术	拥塞控制		die
+Empfangspuffer	Empfangspuffer	计算机技术	接收缓冲区	Empfangspuffers|Empfangspuffern	der
+Datensicherung	Datensicherungen	计算机技术	数据备份		die
+Defragmentierung	Defragmentierungen	计算机技术	碎片整理		die
+Authentifizierung	Authentifizierungen	计算机技术	身份认证		die
+Registrierung	Registrierungen	计算机技术	注册，登记		die
+Deserialisierung	Deserialisierungen	计算机技术	反序列化		die
+Archivierung	Archivierungen	计算机技术	归档		die
+Visualisierung	Visualisierungen	计算机技术	可视化		die
+Skriptsprache	Skriptsprachen	编程	脚本语言		die
+Beschreibungssprache	Beschreibungssprachen	编程	描述语言		die
+Abfragesprache	Abfragesprachen	编程	查询语言		die
+Computersprache	Computersprachen	编程	计算机语言		die
+Programmfehler	Programmfehler	编程	程序错误	Programmfehlers|Programmfehlern	der
+Softwarefehler	Softwarefehler	编程	软件错误	Softwarefehlers|Softwarefehlern	der
+Tippfehler	Tippfehler	编程	输入错误，拼写错误	Tippfehlers|Tippfehlern	der
+Suchfunktion	Suchfunktionen	编程	搜索功能		die
+Hilfsprogramm	Hilfsprogramme	计算机技术	实用工具，辅助程序	Hilfsprogramms|Hilfsprogrammes|Hilfsprogrammen	das
+Codegenerator	Codegeneratoren	编程	代码生成器	Codegenerators	der
+Mauszeiger	Mauszeiger	计算机技术	鼠标指针	Mauszeigers|Mauszeigern	der
+Datenmodell	Datenmodelle	计算机技术	数据模型	Datenmodells|Datenmodellen	das
+Managementsystem	Managementsysteme	计算机技术	管理系统	Managementsystems|Managementsystemen	das
+Datenbankmanagementsystem	Datenbankmanagementsysteme	计算机技术	数据库管理系统（DBMS）	Datenbankmanagementsystems|Datenbankmanagementsystemen	das
+Ternärsystem	-	数字技术	三进制	Ternärsystems	das
+Zeichenreihe	Zeichenreihen	编程	字符序列		die
+Greifpunkt	Greifpunkte	机器人学	抓取点	Greifpunktes|Greifpunkts|Greifpunkten	der
+Orientierungspunkt	Orientierungspunkte	机器人学	定位参照点，路标	Orientierungspunktes|Orientierungspunkts|Orientierungspunkten	der
+Herzfrequenz	Herzfrequenzen	医学技术	心率		die
+Blutdruck	-	医学技术	血压	Blutdruckes|Blutdrucks	der
+Sauerstoffsättigung	Sauerstoffsättigungen	医学技术	血氧饱和度		die
+Strahlendosis	Strahlendosen	医学技术	辐射剂量		die
+Ultraschallgerät	Ultraschallgeräte	医学技术	超声设备	Ultraschallgeräts|Ultraschallgerätes|Ultraschallgeräten	das
+Hörgerät	Hörgeräte	医学技术	助听器	Hörgerätes|Hörgeräts|Hörgeräten	das
+Beatmungsgerät	Beatmungsgeräte	医学技术	呼吸机	Beatmungsgeräts|Beatmungsgerätes|Beatmungsgeräten	das
+Defibrillator	Defibrillatoren	医学技术	除颤器	Defibrillators	der
+Röntgenbestrahlung	Röntgenbestrahlungen	医学技术	X 射线照射		die
+Metallschicht	Metallschichten	微电子	金属层		die
+Abkühlung	Abkühlungen	物理	冷却		die
+Meter	-	物理	米（m）	Meters|Metern	der
+Millimeter	-	物理	毫米（mm）	Millimeters|Millimetern	der
+Zentimeter	-	物理	厘米（cm）	Zentimeters|Zentimetern	der
+Kilometer	-	物理	千米（km）	Kilometers|Kilometern	der
+gleitender Mittelwert	gleitende Mittelwerte	概率论	滑动平均值	gleitende Mittelwert|gleitendem Mittelwert|gleitenden Mittelwert|gleitenden Mittelwerte|gleitenden Mittelwerten|gleitenden Mittelwertes|gleitenden Mittelwerts|gleitender Mittelwerte	der
+parasitäre Kapazität	parasitäre Kapazitäten	微电子	寄生电容	parasitären Kapazität|parasitären Kapazitäten|parasitärer Kapazität|parasitärer Kapazitäten	die
+asynchroner Zähler	asynchrone Zähler	数字技术	异步计数器	asynchronem Zähler|asynchronen Zähler|asynchronen Zählern|asynchronen Zählers	der
+synchroner Zähler	synchrone Zähler	数字技术	同步计数器	synchronem Zähler|synchronen Zähler|synchronen Zählern|synchronen Zählers	der
+logische Verknüpfung	logische Verknüpfungen	数字技术	逻辑运算	logischen Verknüpfung|logischen Verknüpfungen|logischer Verknüpfung|logischer Verknüpfungen	die
+physikalische Adresse	physikalische Adressen	计算机技术	物理地址	physikalischen Adresse|physikalischen Adressen|physikalischer Adresse|physikalischer Adressen	die
+indirekte Adressierung	indirekte Adressierungen	计算机技术	间接寻址	indirekten Adressierung|indirekten Adressierungen|indirekter Adressierung|indirekter Adressierungen	die
+formaler Parameter	formale Parameter	编程	形式参数	formalem Parameter|formalen Parameter|formalen Parametern|formalen Parameters	der
+ungerichteter Graph	ungerichtete Graphen	数学	无向图	ungerichtete Graph|ungerichtetem Graphen|ungerichteten Graphen|ungerichteter Graphen	der
+freie Schwingung	freie Schwingungen	物理	自由振动，自由振荡	freien Schwingung|freien Schwingungen|freier Schwingung|freier Schwingungen	die
+erzwungene Schwingung	erzwungene Schwingungen	物理	受迫振动，强迫振荡	erzwungenen Schwingung|erzwungenen Schwingungen|erzwungener Schwingung|erzwungener Schwingungen	die
+gedämpfte Schwingung	gedämpfte Schwingungen	物理	阻尼振动，衰减振荡	gedämpften Schwingung|gedämpften Schwingungen|gedämpfter Schwingung|gedämpfter Schwingungen	die
+gekoppelter Schwingkreis	gekoppelte Schwingkreise	电路理论	耦合谐振电路	gekoppelte Schwingkreis|gekoppeltem Schwingkreis|gekoppelten Schwingkreis|gekoppelten Schwingkreise|gekoppelten Schwingkreisen|gekoppelten Schwingkreises|gekoppelter Schwingkreise	der
+mathematisches Pendel	mathematische Pendel	工程力学	单摆，理想摆	mathematischem Pendel|mathematischen Pendel|mathematischen Pendeln|mathematischen Pendels|mathematischer Pendel	das
+starrer Körper	starre Körper	工程力学	刚体	starrem Körper|starren Körper|starren Körpern|starren Körpers	der
+thermische Leitfähigkeit	thermische Leitfähigkeiten	物理	热导率	thermischen Leitfähigkeit|thermischen Leitfähigkeiten|thermischer Leitfähigkeit|thermischer Leitfähigkeiten	die
+ohmsches Gesetz	ohmsche Gesetze	电路理论	欧姆定律	ohmsche Gesetz|ohmschem Gesetz|ohmschen Gesetz|ohmschen Gesetze|ohmschen Gesetzen|ohmschen Gesetzes|ohmscher Gesetze	das
+ohmscher Widerstand	ohmsche Widerstände	电路理论	欧姆电阻，纯电阻	ohmsche Widerstand|ohmschem Widerstand|ohmschen Widerstand|ohmschen Widerstandes|ohmschen Widerstands|ohmschen Widerstände|ohmschen Widerständen|ohmscher Widerstände	der
+kapazitive Kopplung	kapazitive Kopplungen	电磁兼容	电容耦合	kapazitiven Kopplung|kapazitiven Kopplungen|kapazitiver Kopplung|kapazitiver Kopplungen	die
+induktive Kopplung	induktive Kopplungen	电磁兼容	电感耦合	induktiven Kopplung|induktiven Kopplungen|induktiver Kopplung|induktiver Kopplungen	die
+galvanische Kopplung	galvanische Kopplungen	电磁兼容	传导耦合，公共阻抗耦合	galvanischen Kopplung|galvanischen Kopplungen|galvanischer Kopplung|galvanischer Kopplungen	die
+symmetrische Last	symmetrische Lasten	电能技术	对称负载	symmetrischen Last|symmetrischen Lasten|symmetrischer Last|symmetrischer Lasten	die
+unsymmetrische Last	unsymmetrische Lasten	电能技术	不对称负载	unsymmetrischen Last|unsymmetrischen Lasten|unsymmetrischer Last|unsymmetrischer Lasten	die
+ohmsche Last	ohmsche Lasten	电路理论	阻性负载	ohmschen Last|ohmschen Lasten|ohmscher Last|ohmscher Lasten	die
+induktive Last	induktive Lasten	电路理论	感性负载	induktiven Last|induktiven Lasten|induktiver Last|induktiver Lasten	die
+kapazitive Last	kapazitive Lasten	电路理论	容性负载	kapazitiven Last|kapazitiven Lasten|kapazitiver Last|kapazitiver Lasten	die
+positive Logik	positive Logiken	数字技术	正逻辑，高电平表示 1	positiven Logik|positiven Logiken|positiver Logik|positiver Logiken	die
+negative Logik	negative Logiken	数字技术	负逻辑，低电平表示 1	negativen Logik|negativen Logiken|negativer Logik|negativer Logiken	die
+metastabiler Zustand	metastabile Zustände	数字技术	亚稳态	metastabile Zustand|metastabilem Zustand|metastabilen Zustand|metastabilen Zustandes|metastabilen Zustands|metastabilen Zustände|metastabilen Zuständen|metastabiler Zustände	der
+gebundener Zustand	gebundene Zustände	量子力学	束缚态	gebundene Zustand|gebundenem Zustand|gebundenen Zustand|gebundenen Zustandes|gebundenen Zustands|gebundenen Zustände|gebundenen Zuständen|gebundener Zustände	der
+lokales Extremum	lokale Extrema	分析	局部极值	lokale Extremum|lokalem Extremum|lokalen Extrema|lokalen Extremum|lokalen Extremums|lokaler Extrema	das
+geometrisches Mittel	geometrische Mittel	数学	几何平均值	geometrischem Mittel|geometrischen Mittel|geometrischen Mitteln|geometrischen Mittels|geometrischer Mittel	das
+quadratisches Mittel	quadratische Mittel	数学	均方根，二次平均值	quadratischem Mittel|quadratischen Mittel|quadratischen Mitteln|quadratischen Mittels|quadratischer Mittel	das
+überbestimmtes Gleichungssystem	überbestimmte Gleichungssysteme	线性代数	超定方程组，方程数多于未知数	überbestimmte Gleichungssystem|überbestimmtem Gleichungssystem|überbestimmten Gleichungssystem|überbestimmten Gleichungssysteme|überbestimmten Gleichungssystemen|überbestimmten Gleichungssystems|überbestimmter Gleichungssysteme	das
+leere Anweisung	leere Anweisungen	编程	空语句	leeren Anweisung|leeren Anweisungen|leerer Anweisung|leerer Anweisungen	die
+dynamischer Speicher	dynamische Speicher	计算机技术	动态存储器；动态分配的内存	dynamischem Speicher|dynamischen Speicher|dynamischen Speichern|dynamischen Speichers	der
+aktives Bauelement	aktive Bauelemente	电路理论	有源元件	aktive Bauelement|aktivem Bauelement|aktiven Bauelement|aktiven Bauelemente|aktiven Bauelementen|aktiven Bauelementes|aktiven Bauelements|aktiver Bauelemente	das
+passives Bauelement	passive Bauelemente	电路理论	无源元件	passive Bauelement|passivem Bauelement|passiven Bauelement|passiven Bauelemente|passiven Bauelementen|passiven Bauelementes|passiven Bauelements|passiver Bauelemente	das
+passives Filter	passive Filter	信号处理	无源滤波器	passivem Filter|passiven Filter|passiven Filtern|passiven Filters|passiver Filter	das
+aktives Filter	aktive Filter	信号处理	有源滤波器	aktivem Filter|aktiven Filter|aktiven Filtern|aktiven Filters|aktiver Filter	das
+digitales Filter	digitale Filter	信号处理	数字滤波器	digitalem Filter|digitalen Filter|digitalen Filtern|digitalen Filters|digitaler Filter	das
+periodisches Signal	periodische Signale	信号处理	周期信号	periodische Signal|periodischem Signal|periodischen Signal|periodischen Signale|periodischen Signalen|periodischen Signals|periodischer Signale	das
+magnetischer Kreis	magnetische Kreise	电磁场	磁路	magnetische Kreis|magnetischem Kreis|magnetischen Kreis|magnetischen Kreise|magnetischen Kreisen|magnetischen Kreises|magnetischer Kreise	der
+spezifische Wärmekapazität	spezifische Wärmekapazitäten	物理	比热容	spezifischen Wärmekapazität|spezifischen Wärmekapazitäten|spezifischer Wärmekapazität|spezifischer Wärmekapazitäten	die
+gedruckte Schaltung	gedruckte Schaltungen	微电子	印制电路	gedruckten Schaltung|gedruckten Schaltungen|gedruckter Schaltung|gedruckter Schaltungen	die
+angepasste Leitung	angepasste Leitungen	高频技术	匹配线路，末端无反射	angepassten Leitung|angepassten Leitungen|angepasster Leitung|angepasster Leitungen	die
+verlustlose Leitung	verlustlose Leitungen	高频技术	无损传输线	verlustlosen Leitung|verlustlosen Leitungen|verlustloser Leitung|verlustloser Leitungen	die
+verlustbehaftete Leitung	verlustbehaftete Leitungen	高频技术	有损传输线	verlustbehafteten Leitung|verlustbehafteten Leitungen|verlustbehafteter Leitung|verlustbehafteter Leitungen	die
+unterdrücken	-	信号处理	抑制，抑止	unterdrücke|unterdrückst|unterdrückt|unterdrückest|unterdrücket|unterdrückte|unterdrücktest|unterdrückten|unterdrücktet|unterdrück|unterdrückend|unterdrückende|unterdrückenden|unterdrückender|unterdrückendes|unterdrückendem|unterdrückter|unterdrücktes|unterdrücktem	
+maskieren	-	计算机技术	屏蔽，用掩码处理；掩蔽	maskiere|maskierst|maskiert|maskierest|maskieret|maskierte|maskiertest|maskierten|maskiertet|maskierend|maskierende|maskierenden|maskierender|maskierendes|maskierendem|maskierter|maskiertes|maskiertem	
+parallelisieren	-	计算机技术	并行化	parallelisiere|parallelisierst|parallelisiert|parallelisierest|parallelisieret|parallelisierte|parallelisiertest|parallelisierten|parallelisiertet|parallelisierend|parallelisierende|parallelisierenden|parallelisierender|parallelisierendes|parallelisierendem|parallelisierter|parallelisiertes|parallelisiertem	
+transmittieren	-	光子学	透射	transmittiere|transmittierst|transmittiert|transmittierest|transmittieret|transmittierte|transmittiertest|transmittierten|transmittiertet|transmittierend|transmittierende|transmittierenden|transmittierender|transmittierendes|transmittierendem|transmittierter|transmittiertes|transmittiertem	
+depolarisieren	-	物理	退极化，消偏振	depolarisiere|depolarisierst|depolarisiert|depolarisierest|depolarisieret|depolarisierte|depolarisiertest|depolarisierten|depolarisiertet|depolarisierend|depolarisierende|depolarisierenden|depolarisierender|depolarisierendes|depolarisierendem|depolarisierter|depolarisiertes|depolarisiertem	
+falsifizieren	-	学术德语	证伪	falsifiziere|falsifizierst|falsifiziert|falsifizierest|falsifizieret|falsifizierte|falsifiziertest|falsifizierten|falsifiziertet|falsifizierend|falsifizierende|falsifizierenden|falsifizierender|falsifizierendes|falsifizierendem|falsifizierter|falsifiziertes|falsifiziertem	
+logarithmieren	-	数学	取对数	logarithmiere|logarithmierst|logarithmiert|logarithmierest|logarithmieret|logarithmierte|logarithmiertest|logarithmierten|logarithmiertet|logarithmierend|logarithmierende|logarithmierenden|logarithmierender|logarithmierendes|logarithmierendem|logarithmierter|logarithmiertes|logarithmiertem	
+permutieren	-	数学	置换，排列	permutiere|permutierst|permutiert|permutierest|permutieret|permutierte|permutiertest|permutierten|permutiertet|permutierend|permutierende|permutierenden|permutierender|permutierendes|permutierendem|permutierter|permutiertes|permutiertem	
+generalisieren	-	机器学习	泛化；推广	generalisiere|generalisierst|generalisiert|generalisierest|generalisieret|generalisierte|generalisiertest|generalisierten|generalisiertet|generalisierend|generalisierende|generalisierenden|generalisierender|generalisierendes|generalisierendem|generalisierter|generalisiertes|generalisiertem	
+vektorisieren	-	编程	向量化	vektorisiere|vektorisierst|vektorisiert|vektorisierest|vektorisieret|vektorisierte|vektorisiertest|vektorisierten|vektorisiertet|vektorisierend|vektorisierende|vektorisierenden|vektorisierender|vektorisierendes|vektorisierendem|vektorisierter|vektorisiertes|vektorisiertem	
+virtualisieren	-	计算机技术	虚拟化	virtualisiere|virtualisierst|virtualisiert|virtualisierest|virtualisieret|virtualisierte|virtualisiertest|virtualisierten|virtualisiertet|virtualisierend|virtualisierende|virtualisierenden|virtualisierender|virtualisierendes|virtualisierendem|virtualisierter|virtualisiertes|virtualisiertem	
+emulieren	-	计算机技术	仿真，模拟另一种硬件或系统的行为	emuliere|emulierst|emuliert|emulierest|emulieret|emulierte|emuliertest|emulierten|emuliertet|emulierend|emulierende|emulierenden|emulierender|emulierendes|emulierendem|emulierter|emuliertes|emuliertem	
+dekomprimieren	-	计算机技术	解压缩	dekomprimiere|dekomprimierst|dekomprimiert|dekomprimierest|dekomprimieret|dekomprimierte|dekomprimiertest|dekomprimierten|dekomprimiertet|dekomprimierend|dekomprimierende|dekomprimierenden|dekomprimierender|dekomprimierendes|dekomprimierendem|dekomprimierter|dekomprimiertes|dekomprimiertem	
+deserialisieren	-	计算机技术	反序列化	deserialisiere|deserialisierst|deserialisiert|deserialisierest|deserialisieret|deserialisierte|deserialisiertest|deserialisierten|deserialisiertet|deserialisierend|deserialisierende|deserialisierenden|deserialisierender|deserialisierendes|deserialisierendem|deserialisierter|deserialisiertes|deserialisiertem	
+tokenisieren	-	机器学习	分词，切分为词元	tokenisiere|tokenisierst|tokenisiert|tokenisierest|tokenisieret|tokenisierte|tokenisiertest|tokenisierten|tokenisiertet|tokenisierend|tokenisierende|tokenisierenden|tokenisierender|tokenisierendes|tokenisierendem|tokenisierter|tokenisiertes|tokenisiertem	
+kaskadieren	-	电路理论	级联	kaskadiere|kaskadierst|kaskadiert|kaskadierest|kaskadieret|kaskadierte|kaskadiertest|kaskadierten|kaskadiertet|kaskadierend|kaskadierende|kaskadierenden|kaskadierender|kaskadierendes|kaskadierendem|kaskadierter|kaskadiertes|kaskadiertem	
+symmetrieren	-	电路理论	使对称，平衡	symmetriere|symmetrierst|symmetriert|symmetrierest|symmetrieret|symmetrierte|symmetriertest|symmetrierten|symmetriertet|symmetrierend|symmetrierende|symmetrierenden|symmetrierender|symmetrierendes|symmetrierendem|symmetrierter|symmetriertes|symmetriertem	
+neutralisieren	-	物理	中和，抵消	neutralisiere|neutralisierst|neutralisiert|neutralisierest|neutralisieret|neutralisierte|neutralisiertest|neutralisierten|neutralisiertet|neutralisierend|neutralisierende|neutralisierenden|neutralisierender|neutralisierendes|neutralisierendem|neutralisierter|neutralisiertes|neutralisiertem	
+metallisieren	-	微电子	金属化	metallisiere|metallisierst|metallisiert|metallisierest|metallisieret|metallisierte|metallisiertest|metallisierten|metallisiertet|metallisierend|metallisierende|metallisierenden|metallisierender|metallisierendes|metallisierendem|metallisierter|metallisiertes|metallisiertem	
+laminieren	-	微电子	层压	laminiere|laminierst|laminiert|laminierest|laminieret|laminierte|laminiertest|laminierten|laminiertet|laminierend|laminierende|laminierenden|laminierender|laminierendes|laminierendem|laminierter|laminiertes|laminiertem	
+galvanisieren	-	微电子	电镀	galvanisiere|galvanisierst|galvanisiert|galvanisierest|galvanisieret|galvanisierte|galvanisiertest|galvanisierten|galvanisiertet|galvanisierend|galvanisierende|galvanisierenden|galvanisierender|galvanisierendes|galvanisierendem|galvanisierter|galvanisiertes|galvanisiertem	
+kondensieren	-	物理	冷凝，凝结	kondensiere|kondensierst|kondensiert|kondensierest|kondensieret|kondensierte|kondensiertest|kondensierten|kondensiertet|kondensierend|kondensierende|kondensierenden|kondensierender|kondensierendes|kondensierendem|kondensierter|kondensiertes|kondensiertem	
+evakuieren	-	物理	抽真空	evakuiere|evakuierst|evakuiert|evakuierest|evakuieret|evakuierte|evakuiertest|evakuierten|evakuiertet|evakuierend|evakuierende|evakuierenden|evakuierender|evakuierendes|evakuierendem|evakuierter|evakuiertes|evakuiertem	
+relaxieren	-	物理	弛豫	relaxiere|relaxierst|relaxiert|relaxierest|relaxieret|relaxierte|relaxiertest|relaxierten|relaxiertet|relaxierend|relaxierende|relaxierenden|relaxierender|relaxierendes|relaxierendem|relaxierter|relaxiertes|relaxiertem	
+fluoreszieren	-	物理	发荧光	fluoresziere|fluoreszierst|fluoresziert|fluoreszierest|fluoreszieret|fluoreszierte|fluoresziertest|fluoreszierten|fluoresziertet|fluoreszierend|fluoreszierende|fluoreszierenden|fluoreszierender|fluoreszierendes|fluoreszierendem|fluoreszierter|fluoresziertes|fluoresziertem	
+lumineszieren	-	物理	发光（冷发光）	luminesziere|lumineszierst|luminesziert|lumineszierest|lumineszieret|lumineszierte|luminesziertest|lumineszierten|luminesziertet|lumineszierend|lumineszierende|lumineszierenden|lumineszierender|lumineszierendes|lumineszierendem|lumineszierter|luminesziertes|luminesziertem	
+kollimieren	-	光子学	准直	kollimiere|kollimierst|kollimiert|kollimierest|kollimieret|kollimierte|kollimiertest|kollimierten|kollimiertet|kollimierend|kollimierende|kollimierenden|kollimierender|kollimierendes|kollimierendem|kollimierter|kollimiertes|kollimiertem	
+stimulieren	-	光子学	激励，激发	stimuliere|stimulierst|stimuliert|stimulierest|stimulieret|stimulierte|stimuliertest|stimulierten|stimuliertet|stimulierend|stimulierende|stimulierenden|stimulierender|stimulierendes|stimulierendem|stimulierter|stimuliertes|stimuliertem	
+vibrieren	-	工程力学	振动	vibriere|vibrierst|vibriert|vibrierest|vibrieret|vibrierte|vibriertest|vibrierten|vibriertet|vibrierend|vibrierende|vibrierenden|vibrierender|vibrierendes|vibrierendem|vibrierter|vibriertes|vibriertem	
+elektrifizieren	-	电能技术	电气化	elektrifiziere|elektrifizierst|elektrifiziert|elektrifizierest|elektrifizieret|elektrifizierte|elektrifiziertest|elektrifizierten|elektrifiziertet|elektrifizierend|elektrifizierende|elektrifizierenden|elektrifizierender|elektrifizierendes|elektrifizierendem|elektrifizierter|elektrifiziertes|elektrifiziertem	
+selektieren	-	学术德语	选择，筛选	selektiere|selektierst|selektiert|selektierest|selektieret|selektierte|selektiertest|selektierten|selektiertet|selektierend|selektierende|selektierenden|selektierender|selektierendes|selektierendem|selektierter|selektiertes|selektiertem	
+separieren	-	数学	分离	separiere|separierst|separiert|separierest|separieret|separierte|separiertest|separierten|separiertet|separierend|separierende|separierenden|separierender|separierendes|separierendem|separierter|separiertes|separiertem	
+tabellieren	-	学术德语	列成表	tabelliere|tabellierst|tabelliert|tabellierest|tabellieret|tabellierte|tabelliertest|tabellierten|tabelliertet|tabellierend|tabellierende|tabellierenden|tabellierender|tabellierendes|tabellierendem|tabellierter|tabelliertes|tabelliertem	
+nivellieren	-	测量技术	水准测量，找平	nivelliere|nivellierst|nivelliert|nivellierest|nivellieret|nivellierte|nivelliertest|nivellierten|nivelliertet|nivellierend|nivellierende|nivellierenden|nivellierender|nivellierendes|nivellierendem|nivellierter|nivelliertes|nivelliertem	
+imprägnieren	-	材料科学	浸渍	imprägniere|imprägnierst|imprägniert|imprägnierest|imprägnieret|imprägnierte|imprägniertest|imprägnierten|imprägniertet|imprägnierend|imprägnierende|imprägnierenden|imprägnierender|imprägnierendes|imprägnierendem|imprägnierter|imprägniertes|imprägniertem	
+übertakten	-	计算机技术	超频	übertakte|übertaktest|übertaktet|übertaktete|übertaktetest|übertakteten|übertaktetet|übertaktend|übertaktende|übertaktenden|übertaktender|übertaktendes|übertaktendem|übertakteter|übertaktetes|übertaktetem	
+verdrillen	-	通信	绞合，双绞	verdrille|verdrillst|verdrillt|verdrillest|verdrillet|verdrillte|verdrilltest|verdrillten|verdrilltet|verdrill|verdrillend|verdrillende|verdrillenden|verdrillender|verdrillendes|verdrillendem|verdrillter|verdrilltes|verdrilltem	
+verkabeln	-	电能技术	布线	verkabele|verkable|verkabelst|verkabelt|verkabelte|verkabeltest|verkabelten|verkabeltet|verkabel|verkabelnd|verkabelnde|verkabelnden|verkabelnder|verkabelndes|verkabelndem|verkabelter|verkabeltes|verkabeltem	
+verlöten	-	微电子	焊接，焊牢	verlöte|verlötest|verlötet|verlötete|verlötetest|verlöteten|verlötetet|verlötend|verlötende|verlötenden|verlötender|verlötendes|verlötendem|verlöteter|verlötetes|verlötetem	
+entlöten	-	微电子	拆焊	entlöte|entlötest|entlötet|entlötete|entlötetest|entlöteten|entlötetet|entlötend|entlötende|entlötenden|entlötender|entlötendes|entlötendem|entlöteter|entlötetes|entlötetem	
+entriegeln	-	电路与器件	解锁，解除联锁	entriegele|entriegle|entriegelst|entriegelt|entriegelte|entriegeltest|entriegelten|entriegeltet|entriegel|entriegelnd|entriegelnde|entriegelnden|entriegelnder|entriegelndes|entriegelndem|entriegelter|entriegeltes|entriegeltem	
+verschachteln	-	编程	嵌套	verschachtele|verschachtle|verschachtelst|verschachtelt|verschachtelte|verschachteltest|verschachtelten|verschachteltet|verschachtel|verschachtelnd|verschachtelnde|verschachtelnden|verschachtelnder|verschachtelndes|verschachtelndem|verschachtelter|verschachteltes|verschachteltem	
+verlangsamen	-	物理	减慢	verlangsame|verlangsamst|verlangsamt|verlangsamest|verlangsamet|verlangsamte|verlangsamtest|verlangsamten|verlangsamtet|verlangsam|verlangsamend|verlangsamende|verlangsamenden|verlangsamender|verlangsamendes|verlangsamendem|verlangsamter|verlangsamtes|verlangsamtem	
+verkoppeln	-	电路理论	相互耦合	verkoppele|verkopple|verkoppelst|verkoppelt|verkoppelte|verkoppeltest|verkoppelten|verkoppeltet|verkoppel|verkoppelnd|verkoppelnde|verkoppelnden|verkoppelnder|verkoppelndes|verkoppelndem|verkoppelter|verkoppeltes|verkoppeltem	
+zerhacken	-	电力电子	斩波，切断成脉冲	zerhacke|zerhackst|zerhackt|zerhackest|zerhacket|zerhackte|zerhacktest|zerhackten|zerhacktet|zerhack|zerhackend|zerhackende|zerhackenden|zerhackender|zerhackendes|zerhackendem|zerhackter|zerhacktes|zerhacktem	
+umhüllen	-	材料科学	包覆，包围	umhülle|umhüllst|umhüllt|umhüllest|umhüllet|umhüllte|umhülltest|umhüllten|umhülltet|umhüll|umhüllend|umhüllende|umhüllenden|umhüllender|umhüllendes|umhüllendem|umhüllter|umhülltes|umhülltem	
+prellen	-	数字技术	（触点）抖动，弹跳	prelle|prellst|prellt|prellest|prellet|prellte|prelltest|prellten|prelltet|prell|prellend|prellende|prellenden|prellender|prellendes|prellendem|geprellt|geprellte|geprellten|geprellter|geprelltes|geprelltem	
+rastern	-	计算机技术	栅格化，按网格扫描	rastere|rastre|rasterst|rastert|rasterte|rastertest|rasterten|rastertet|raster|rasternd|rasternde|rasternden|rasternder|rasterndes|rasterndem|gerastert|gerasterte|gerasterten|gerasterter|gerastertes|gerastertem	
+haften	-	材料科学	附着；（法律上）负责	hafte|haftest|haftet|haftete|haftetest|hafteten|haftetet|haftend|haftende|haftenden|haftender|haftendes|haftendem|gehaftet|gehaftete|gehafteten|gehafteter|gehaftetes|gehaftetem	
+kippen	-	数字技术	翻转（触发器状态）；倾倒	kippe|kippst|kippt|kippest|kippet|kippte|kipptest|kippten|kipptet|kipp|kippend|kippende|kippenden|kippender|kippendes|kippendem|gekippt|gekippte|gekippten|gekippter|gekipptes|gekipptem	
+krümmen	-	数学	弯曲	krümme|krümmst|krümmt|krümmest|krümmet|krümmte|krümmtest|krümmten|krümmtet|krümm|krümmend|krümmende|krümmenden|krümmender|krümmendes|krümmendem|gekrümmt|gekrümmte|gekrümmten|gekrümmter|gekrümmtes|gekrümmtem	
+schwächen	-	信号处理	削弱	schwäche|schwächst|schwächt|schwächest|schwächet|schwächte|schwächtest|schwächten|schwächtet|schwäch|schwächend|schwächende|schwächenden|schwächender|schwächendes|schwächendem|geschwächt|geschwächte|geschwächten|geschwächter|geschwächtes|geschwächtem	
+tunneln	-	量子力学	隧穿；（网络）隧道传输	tunnele|tunnle|tunnelst|tunnelt|tunnelte|tunneltest|tunnelten|tunneltet|tunnel|tunnelnd|tunnelnde|tunnelnden|tunnelnder|tunnelndes|tunnelndem|getunnelt|getunnelte|getunnelten|getunnelter|getunneltes|getunneltem	
+entarten	-	量子力学	简并；退化	entarte|entartest|entartet|entartete|entartetest|entarteten|entartetet|entartend|entartende|entartenden|entartender|entartendes|entartendem|entarteter|entartetes|entartetem	
+entfalten	-	信号处理	解卷积；展开	entfalte|entfaltest|entfaltet|entfaltete|entfaltetest|entfalteten|entfaltetet|entfaltend|entfaltende|entfaltenden|entfaltender|entfaltendes|entfaltendem|entfalteter|entfaltetes|entfaltetem	
+bemaßen	-	工程力学	标注尺寸	bemaße|bemaßt|bemaßest|bemaßet|bemaßte|bemaßtest|bemaßten|bemaßtet|bemaß|bemaßend|bemaßende|bemaßenden|bemaßender|bemaßendes|bemaßendem|bemaßter|bemaßtes|bemaßtem	
+nacheilen	-	电路理论	滞后，相位落后	nacheile|nacheilst|nacheilt|nacheilest|nacheilet|nacheilte|nacheiltest|nacheilten|nacheiltet|eile nach|eilst nach|eilt nach|eilest nach|eilet nach|eilte nach|eiltest nach|eilten nach|eiltet nach|eilen nach|eil nach|nachzueilen|nacheilend|nacheilende|nacheilenden|nacheilender|nacheilendes|nacheilendem|nachgeeilt|nachgeeilte|nachgeeilten|nachgeeilter|nachgeeiltes|nachgeeiltem	
+voreilen	-	电路理论	超前，相位领先	voreile|voreilst|voreilt|voreilest|voreilet|voreilte|voreiltest|voreilten|voreiltet|eile vor|eilst vor|eilt vor|eilest vor|eilet vor|eilte vor|eiltest vor|eilten vor|eiltet vor|eilen vor|eil vor|vorzueilen|voreilend|voreilende|voreilenden|voreilender|voreilendes|voreilendem|vorgeeilt|vorgeeilte|vorgeeilten|vorgeeilter|vorgeeiltes|vorgeeiltem	
+abgreifen	-	电路理论	取出（抽头电压），从某点引出	abgreife|abgreifst|abgreift|abgreifest|abgreifet|abgriff|abgriffst|abgriffen|abgrifft|abgriffe|abgriffest|abgriffet|greife ab|greifst ab|greift ab|greifest ab|greifet ab|griff ab|griffst ab|griffen ab|grifft ab|griffe ab|griffest ab|griffet ab|greifen ab|greif ab|abzugreifen|abgreifend|abgreifende|abgreifenden|abgreifender|abgreifendes|abgreifendem|abgegriffen|abgegriffene|abgegriffenen|abgegriffener|abgegriffenes|abgegriffenem	
+ausschwingen	-	物理	振荡逐渐衰减至停止	ausschwinge|ausschwingst|ausschwingt|ausschwingest|ausschwinget|ausschwang|ausschwangst|ausschwangen|ausschwangt|ausschwänge|ausschwängest|ausschwängen|ausschwänget|schwinge aus|schwingst aus|schwingt aus|schwingest aus|schwinget aus|schwang aus|schwangst aus|schwangen aus|schwangt aus|schwänge aus|schwängest aus|schwängen aus|schwänget aus|schwingen aus|schwing aus|auszuschwingen|ausschwingend|ausschwingende|ausschwingenden|ausschwingender|ausschwingendes|ausschwingendem|ausgeschwungen|ausgeschwungene|ausgeschwungenen|ausgeschwungener|ausgeschwungenes|ausgeschwungenem	
+aufschwingen	-	控制工程	振荡幅度不断增大，起振	aufschwinge|aufschwingst|aufschwingt|aufschwingest|aufschwinget|aufschwang|aufschwangst|aufschwangen|aufschwangt|aufschwänge|aufschwängest|aufschwängen|aufschwänget|schwinge auf|schwingst auf|schwingt auf|schwingest auf|schwinget auf|schwang auf|schwangst auf|schwangen auf|schwangt auf|schwänge auf|schwängest auf|schwängen auf|schwänget auf|schwingen auf|schwing auf|aufzuschwingen|aufschwingend|aufschwingende|aufschwingenden|aufschwingender|aufschwingendes|aufschwingendem|aufgeschwungen|aufgeschwungene|aufgeschwungenen|aufgeschwungener|aufgeschwungenes|aufgeschwungenem	
+anlaufen	-	电能技术	启动，起动	anlaufe|anläufst|anläuft|anlauft|anlaufest|anlaufet|anlief|anliefst|anliefen|anlieft|anliefe|anliefest|anliefet|laufe an|läufst an|läuft an|lauft an|laufest an|laufet an|lief an|liefst an|liefen an|lieft an|liefe an|liefest an|liefet an|laufen an|lauf an|anzulaufen|anlaufend|anlaufende|anlaufenden|anlaufender|anlaufendes|anlaufendem|angelaufen|angelaufene|angelaufenen|angelaufener|angelaufenes|angelaufenem	
+auslaufen	-	电能技术	惯性停转；流出；到期	auslaufe|ausläufst|ausläuft|auslauft|auslaufest|auslaufet|auslief|ausliefst|ausliefen|auslieft|ausliefe|ausliefest|ausliefet|laufe aus|läufst aus|läuft aus|lauft aus|laufest aus|laufet aus|lief aus|liefst aus|liefen aus|lieft aus|liefe aus|liefest aus|liefet aus|laufen aus|lauf aus|auszulaufen|auslaufend|auslaufende|auslaufenden|auslaufender|auslaufendes|auslaufendem|ausgelaufen|ausgelaufene|ausgelaufenen|ausgelaufener|ausgelaufenes|ausgelaufenem	
+hochlaufen	-	电能技术	（电机）升速至运行转速，起动	hochlaufe|hochläufst|hochläuft|hochlauft|hochlaufest|hochlaufet|hochlief|hochliefst|hochliefen|hochlieft|hochliefe|hochliefest|hochliefet|laufe hoch|läufst hoch|läuft hoch|lauft hoch|laufest hoch|laufet hoch|lief hoch|liefst hoch|liefen hoch|lieft hoch|liefe hoch|liefest hoch|liefet hoch|laufen hoch|lauf hoch|hochzulaufen|hochlaufend|hochlaufende|hochlaufenden|hochlaufender|hochlaufendes|hochlaufendem|hochgelaufen|hochgelaufene|hochgelaufenen|hochgelaufener|hochgelaufenes|hochgelaufenem	
+hochfahren	-	计算机技术	启动（系统、设备）	hochfahre|hochfährst|hochfährt|hochfahrt|hochfahrest|hochfahret|hochfuhr|hochfuhrst|hochfuhren|hochfuhrt|hochführe|hochführest|hochführen|hochführet|fahre hoch|fährst hoch|fährt hoch|fahrt hoch|fahrest hoch|fahret hoch|fuhr hoch|fuhrst hoch|fuhren hoch|fuhrt hoch|führe hoch|führest hoch|führen hoch|führet hoch|fahren hoch|fahr hoch|hochzufahren|hochfahrend|hochfahrende|hochfahrenden|hochfahrender|hochfahrendes|hochfahrendem|hochgefahren|hochgefahrene|hochgefahrenen|hochgefahrener|hochgefahrenes|hochgefahrenem	
+herunterfahren	-	计算机技术	关闭（系统、设备）	herunterfahre|herunterfährst|herunterfährt|herunterfahrt|herunterfahrest|herunterfahret|herunterfuhr|herunterfuhrst|herunterfuhren|herunterfuhrt|herunterführe|herunterführest|herunterführen|herunterführet|fahre herunter|fährst herunter|fährt herunter|fahrt herunter|fahrest herunter|fahret herunter|fuhr herunter|fuhrst herunter|fuhren herunter|fuhrt herunter|führe herunter|führest herunter|führen herunter|führet herunter|fahren herunter|fahr herunter|herunterzufahren|herunterfahrend|herunterfahrende|herunterfahrenden|herunterfahrender|herunterfahrendes|herunterfahrendem|heruntergefahren|heruntergefahrene|heruntergefahrenen|heruntergefahrener|heruntergefahrenes|heruntergefahrenem	
+anfahren	-	电能技术	启动，起步；驶向	anfahre|anfährst|anfährt|anfahrt|anfahrest|anfahret|anfuhr|anfuhrst|anfuhren|anfuhrt|anführe|anführest|anführen|anführet|fahre an|fährst an|fährt an|fahrt an|fahrest an|fahret an|fuhr an|fuhrst an|fuhren an|fuhrt an|führe an|führest an|führen an|führet an|fahren an|fahr an|anzufahren|anfahrend|anfahrende|anfahrenden|anfahrender|anfahrendes|anfahrendem|angefahren|angefahrene|angefahrenen|angefahrener|angefahrenes|angefahrenem	
+anheben	-	信号处理	提升，抬高	anhebe|anhebst|anhebt|anhebest|anhebet|anhob|anhobst|anhoben|anhobt|anhöbe|anhöbest|anhöben|anhöbet|hebe an|hebst an|hebt an|hebest an|hebet an|hob an|hobst an|hoben an|hobt an|höbe an|höbest an|höben an|höbet an|heben an|heb an|anzuheben|anhebend|anhebende|anhebenden|anhebender|anhebendes|anhebendem|angehoben|angehobene|angehobenen|angehobener|angehobenes|angehobenem	
+absinken	-	物理	下降	absinke|absinkst|absinkt|absinkest|absinket|absank|absankst|absanken|absankt|absänke|absänkest|absänken|absänket|sinke ab|sinkst ab|sinkt ab|sinkest ab|sinket ab|sank ab|sankst ab|sanken ab|sankt ab|sänke ab|sänkest ab|sänken ab|sänket ab|sinken ab|sink ab|abzusinken|absinkend|absinkende|absinkenden|absinkender|absinkendes|absinkendem|abgesunken|abgesunkene|abgesunkenen|abgesunkener|abgesunkenes|abgesunkenem	
+abstoßen	-	电磁场	排斥	abstoße|abstößt|abstoßt|abstoßest|abstoßet|abstieß|abstießt|abstießen|abstieße|abstießest|abstießet|stoße ab|stößt ab|stoßt ab|stoßest ab|stoßet ab|stieß ab|stießt ab|stießen ab|stieße ab|stießest ab|stießet ab|stoßen ab|stoß ab|abzustoßen|abstoßend|abstoßende|abstoßenden|abstoßender|abstoßendes|abstoßendem|abgestoßen|abgestoßene|abgestoßenen|abgestoßener|abgestoßenes|abgestoßenem	
+ausmessen	-	测量技术	测定尺寸，仔细测定	ausmesse|ausmisst|ausmesst|ausmessest|ausmesset|ausmaß|ausmaßt|ausmaßen|ausmäße|ausmäßest|ausmäßen|ausmäßet|messe aus|misst aus|messt aus|messest aus|messet aus|maß aus|maßt aus|maßen aus|mäße aus|mäßest aus|mäßen aus|mäßet aus|messen aus|miss aus|auszumessen|ausmessend|ausmessende|ausmessenden|ausmessender|ausmessendes|ausmessendem|ausgemessen|ausgemessene|ausgemessenen|ausgemessener|ausgemessenes|ausgemessenem	
+einfrieren	-	物理	冻结；（程序）卡死	einfriere|einfrierst|einfriert|einfrierest|einfrieret|einfror|einfrorst|einfroren|einfrort|einfröre|einfrörest|einfrören|einfröret|friere ein|frierst ein|friert ein|frierest ein|frieret ein|fror ein|frorst ein|froren ein|frort ein|fröre ein|frörest ein|frören ein|fröret ein|frieren ein|frier ein|einzufrieren|einfrierend|einfrierende|einfrierenden|einfrierender|einfrierendes|einfrierendem|eingefroren|eingefrorene|eingefrorenen|eingefrorener|eingefrorenes|eingefrorenem	
+einfangen	-	半导体物理	俘获	einfange|einfängst|einfängt|einfangt|einfangest|einfanget|einfing|einfingst|einfingen|einfingt|einfinge|einfingest|einfinget|fange ein|fängst ein|fängt ein|fangt ein|fangest ein|fanget ein|fing ein|fingst ein|fingen ein|fingt ein|finge ein|fingest ein|finget ein|fangen ein|fang ein|einzufangen|einfangend|einfangende|einfangenden|einfangender|einfangendes|einfangendem|eingefangen|eingefangene|eingefangenen|eingefangener|eingefangenes|eingefangenem	
+abreißen	-	物理	断裂；（信号、电弧）中断	abreiße|abreißt|abreißest|abreißet|abriss|abrisst|abrissen|abrisse|abrissest|abrisset|reiße ab|reißt ab|reißest ab|reißet ab|riss ab|risst ab|rissen ab|risse ab|rissest ab|risset ab|reißen ab|reiß ab|abzureißen|abreißend|abreißende|abreißenden|abreißender|abreißendes|abreißendem|abgerissen|abgerissene|abgerissenen|abgerissener|abgerissenes|abgerissenem	
+rückspeisen	-	电能技术	回馈电能，把电能送回供电侧（如电网、直流母线）	rückspeise|rückspeist|rückspeisest|rückspeiset|rückspeiste|rückspeistest|rückspeisten|rückspeistet|rückspeis|rückzuspeisen|rückspeisend|rückspeisende|rückspeisenden|rückspeisender|rückspeisendes|rückspeisendem|rückgespeist|rückgespeiste|rückgespeisten|rückgespeister|rückgespeistes|rückgespeistem	
+aufintegrieren	-	分析	累积积分，逐步积分	aufintegriere|aufintegrierst|aufintegriert|aufintegrierest|aufintegrieret|aufintegrierte|aufintegriertest|aufintegrierten|aufintegriertet|integriere auf|integrierst auf|integriert auf|integrierest auf|integrieret auf|integrierte auf|integriertest auf|integrierten auf|integriertet auf|integrieren auf|integrier auf|aufzuintegrieren|aufintegrierend|aufintegrierende|aufintegrierenden|aufintegrierender|aufintegrierendes|aufintegrierendem|aufintegrierter|aufintegriertes|aufintegriertem	
+aufschalten	-	控制工程	加上，叠加接入（信号、扰动）	aufschalte|aufschaltest|aufschaltet|aufschaltete|aufschaltetest|aufschalteten|aufschaltetet|schalte auf|schaltest auf|schaltet auf|schaltete auf|schaltetest auf|schalteten auf|schaltetet auf|schalten auf|aufzuschalten|aufschaltend|aufschaltende|aufschaltenden|aufschaltender|aufschaltendes|aufschaltendem|aufgeschaltet|aufgeschaltete|aufgeschalteten|aufgeschalteter|aufgeschaltetes|aufgeschaltetem	
+auffrischen	-	计算机技术	刷新（DRAM）；更新	auffrische|auffrischst|auffrischt|auffrischest|auffrischet|auffrischte|auffrischtest|auffrischten|auffrischtet|frische auf|frischst auf|frischt auf|frischest auf|frischet auf|frischte auf|frischtest auf|frischten auf|frischtet auf|frischen auf|frisch auf|aufzufrischen|auffrischend|auffrischende|auffrischenden|auffrischender|auffrischendes|auffrischendem|aufgefrischt|aufgefrischte|aufgefrischten|aufgefrischter|aufgefrischtes|aufgefrischtem	
+auftrennen	-	电路理论	断开，切开	auftrenne|auftrennst|auftrennt|auftrennest|auftrennet|auftrennte|auftrenntest|auftrennten|auftrenntet|trenne auf|trennst auf|trennt auf|trennest auf|trennet auf|trennte auf|trenntest auf|trennten auf|trenntet auf|trennen auf|trenn auf|aufzutrennen|auftrennend|auftrennende|auftrennenden|auftrennender|auftrennendes|auftrennendem|aufgetrennt|aufgetrennte|aufgetrennten|aufgetrennter|aufgetrenntes|aufgetrenntem	
+abbremsen	-	工程力学	减速，制动	abbremse|abbremst|abbremsest|abbremset|abbremste|abbremstest|abbremsten|abbremstet|bremse ab|bremst ab|bremsest ab|bremset ab|bremste ab|bremstest ab|bremsten ab|bremstet ab|bremsen ab|brems ab|abzubremsen|abbremsend|abbremsende|abbremsenden|abbremsender|abbremsendes|abbremsendem|abgebremst|abgebremste|abgebremsten|abgebremster|abgebremstes|abgebremstem	
+abkoppeln	-	电路理论	解耦，断开耦合	abkoppele|abkopple|abkoppelst|abkoppelt|abkoppelte|abkoppeltest|abkoppelten|abkoppeltet|koppele ab|kopple ab|koppelst ab|koppelt ab|koppelte ab|koppeltest ab|koppelten ab|koppeltet ab|koppeln ab|koppel ab|abzukoppeln|abkoppelnd|abkoppelnde|abkoppelnden|abkoppelnder|abkoppelndes|abkoppelndem|abgekoppelt|abgekoppelte|abgekoppelten|abgekoppelter|abgekoppeltes|abgekoppeltem	
+abregeln	-	电能技术	限制出力，调低功率	abregele|abregle|abregelst|abregelt|abregelte|abregeltest|abregelten|abregeltet|regele ab|regle ab|regelst ab|regelt ab|regelte ab|regeltest ab|regelten ab|regeltet ab|regeln ab|regel ab|abzuregeln|abregelnd|abregelnde|abregelnden|abregelnder|abregelndes|abregelndem|abgeregelt|abgeregelte|abgeregelten|abgeregelter|abgeregeltes|abgeregeltem	
+abspalten	-	数学	分离出，析出（如线性因子）	abspalte|abspaltest|abspaltet|abspaltete|abspaltetest|abspalteten|abspaltetet|spalte ab|spaltest ab|spaltet ab|spaltete ab|spaltetest ab|spalteten ab|spaltetet ab|spalten ab|abzuspalten|abspaltend|abspaltende|abspaltenden|abspaltender|abspaltendes|abspaltendem|abgespaltet|abgespaltete|abgespalteten|abgespalteter|abgespaltetes|abgespaltetem|abgespalten|abgespaltene|abgespaltenen|abgespaltener|abgespaltenes|abgespaltenem	
+absaugen	-	半导体物理	抽走，吸走（载流子）	absauge|absaugst|absaugt|absaugest|absauget|absaugte|absaugtest|absaugten|absaugtet|sauge ab|saugst ab|saugt ab|saugest ab|sauget ab|saugte ab|saugtest ab|saugten ab|saugtet ab|saugen ab|saug ab|abzusaugen|absaugend|absaugende|absaugenden|absaugender|absaugendes|absaugendem|abgesaugt|abgesaugte|abgesaugten|abgesaugter|abgesaugtes|abgesaugtem	
+auslenken	-	物理	使偏离平衡位置，使偏转	auslenke|auslenkst|auslenkt|auslenkest|auslenket|auslenkte|auslenktest|auslenkten|auslenktet|lenke aus|lenkst aus|lenkt aus|lenkest aus|lenket aus|lenkte aus|lenktest aus|lenkten aus|lenktet aus|lenken aus|lenk aus|auszulenken|auslenkend|auslenkende|auslenkenden|auslenkender|auslenkendes|auslenkendem|ausgelenkt|ausgelenkte|ausgelenkten|ausgelenkter|ausgelenktes|ausgelenktem	
+einlagern	-	材料科学	嵌入，存入	einlagere|einlagre|einlagerst|einlagert|einlagerte|einlagertest|einlagerten|einlagertet|lagere ein|lagre ein|lagerst ein|lagert ein|lagerte ein|lagertest ein|lagerten ein|lagertet ein|lagern ein|lager ein|einzulagern|einlagernd|einlagernde|einlagernden|einlagernder|einlagerndes|einlagerndem|eingelagert|eingelagerte|eingelagerten|eingelagerter|eingelagertes|eingelagertem	
+einrasten	-	信号处理	锁定（锁相环）；卡入到位	einraste|einrastest|einrastet|einrastete|einrastetest|einrasteten|einrastetet|raste ein|rastest ein|rastet ein|rastete ein|rastetest ein|rasteten ein|rastetet ein|rasten ein|einzurasten|einrastend|einrastende|einrastenden|einrastender|einrastendes|einrastendem|eingerastet|eingerastete|eingerasteten|eingerasteter|eingerastetes|eingerastetem	
+einkapseln	-	编程	封装；密封	einkapsele|einkapsle|einkapselst|einkapselt|einkapselte|einkapseltest|einkapselten|einkapseltet|kapsele ein|kapsle ein|kapselst ein|kapselt ein|kapselte ein|kapseltest ein|kapselten ein|kapseltet ein|kapseln ein|kapsel ein|einzukapseln|einkapselnd|einkapselnde|einkapselnden|einkapselnder|einkapselndes|einkapselndem|eingekapselt|eingekapselte|eingekapselten|eingekapselter|eingekapseltes|eingekapseltem	
+eingrenzen	-	学术德语	缩小范围，限定	eingrenze|eingrenzt|eingrenzest|eingrenzet|eingrenzte|eingrenztest|eingrenzten|eingrenztet|grenze ein|grenzt ein|grenzest ein|grenzet ein|grenzte ein|grenztest ein|grenzten ein|grenztet ein|grenzen ein|grenz ein|einzugrenzen|eingrenzend|eingrenzende|eingrenzenden|eingrenzender|eingrenzendes|eingrenzendem|eingegrenzt|eingegrenzte|eingegrenzten|eingegrenzter|eingegrenztes|eingegrenztem	
+einschnüren	-	半导体物理	夹断，收缩（沟道）	einschnüre|einschnürst|einschnürt|einschnürest|einschnüret|einschnürte|einschnürtest|einschnürten|einschnürtet|schnüre ein|schnürst ein|schnürt ein|schnürest ein|schnüret ein|schnürte ein|schnürtest ein|schnürten ein|schnürtet ein|schnüren ein|schnür ein|einzuschnüren|einschnürend|einschnürende|einschnürenden|einschnürender|einschnürendes|einschnürendem|eingeschnürt|eingeschnürte|eingeschnürten|eingeschnürter|eingeschnürtes|eingeschnürtem	
+einstecken	-	电路与器件	插入	einstecke|einsteckst|einsteckt|einsteckest|einstecket|einsteckte|einstecktest|einsteckten|einstecktet|stecke ein|steckst ein|steckt ein|steckest ein|stecket ein|steckte ein|stecktest ein|steckten ein|stecktet ein|stecken ein|steck ein|einzustecken|einsteckend|einsteckende|einsteckenden|einsteckender|einsteckendes|einsteckendem|eingesteckt|eingesteckte|eingesteckten|eingesteckter|eingestecktes|eingestecktem	
+fortpflanzen	-	物理	传播（用作 sich fortpflanzen）；繁殖	fortpflanze|fortpflanzt|fortpflanzest|fortpflanzet|fortpflanzte|fortpflanztest|fortpflanzten|fortpflanztet|pflanze fort|pflanzt fort|pflanzest fort|pflanzet fort|pflanzte fort|pflanztest fort|pflanzten fort|pflanztet fort|pflanzen fort|pflanz fort|fortzupflanzen|fortpflanzend|fortpflanzende|fortpflanzenden|fortpflanzender|fortpflanzendes|fortpflanzendem|fortgepflanzt|fortgepflanzte|fortgepflanzten|fortgepflanzter|fortgepflanztes|fortgepflanztem	
+hochrechnen	-	概率论	推算，外推	hochrechne|hochrechnest|hochrechnet|hochrechnete|hochrechnetest|hochrechneten|hochrechnetet|rechne hoch|rechnest hoch|rechnet hoch|rechnete hoch|rechnetest hoch|rechneten hoch|rechnetet hoch|rechnen hoch|hochzurechnen|hochrechnend|hochrechnende|hochrechnenden|hochrechnender|hochrechnendes|hochrechnendem|hochgerechnet|hochgerechnete|hochgerechneten|hochgerechneter|hochgerechnetes|hochgerechnetem	
+hochskalieren	-	计算机技术	放大规模，向上扩展	hochskaliere|hochskalierst|hochskaliert|hochskalierest|hochskalieret|hochskalierte|hochskaliertest|hochskalierten|hochskaliertet|skaliere hoch|skalierst hoch|skaliert hoch|skalierest hoch|skalieret hoch|skalierte hoch|skaliertest hoch|skalierten hoch|skaliertet hoch|skalieren hoch|skalier hoch|hochzuskalieren|hochskalierend|hochskalierende|hochskalierenden|hochskalierender|hochskalierendes|hochskalierendem|hochskalierter|hochskaliertes|hochskaliertem	
+mitkoppeln	-	控制工程	施加正反馈	mitkoppele|mitkopple|mitkoppelst|mitkoppelt|mitkoppelte|mitkoppeltest|mitkoppelten|mitkoppeltet|koppele mit|kopple mit|koppelst mit|koppelt mit|koppelte mit|koppeltest mit|koppelten mit|koppeltet mit|koppeln mit|koppel mit|mitzukoppeln|mitkoppelnd|mitkoppelnde|mitkoppelnden|mitkoppelnder|mitkoppelndes|mitkoppelndem|mitgekoppelt|mitgekoppelte|mitgekoppelten|mitgekoppelter|mitgekoppeltes|mitgekoppeltem	
+rückführen	-	控制工程	反馈，引回	rückführe|rückführst|rückführt|rückführest|rückführet|rückführte|rückführtest|rückführten|rückführtet|rückführ|rückzuführen|rückführend|rückführende|rückführenden|rückführender|rückführendes|rückführendem|rückgeführt|rückgeführte|rückgeführten|rückgeführter|rückgeführtes|rückgeführtem	
+umrichten	-	电力电子	变流，变换（频率、电压）	umrichte|umrichtest|umrichtet|umrichtete|umrichtetest|umrichteten|umrichtetet|richte um|richtest um|richtet um|richtete um|richtetest um|richteten um|richtetet um|richten um|umzurichten|umrichtend|umrichtende|umrichtenden|umrichtender|umrichtendes|umrichtendem|umgerichtet|umgerichtete|umgerichteten|umgerichteter|umgerichtetes|umgerichtetem	
+umklappen	-	数学	翻折；翻转	umklappe|umklappst|umklappt|umklappest|umklappet|umklappte|umklapptest|umklappten|umklapptet|klappe um|klappst um|klappt um|klappest um|klappet um|klappte um|klapptest um|klappten um|klapptet um|klappen um|klapp um|umzuklappen|umklappend|umklappende|umklappenden|umklappender|umklappendes|umklappendem|umgeklappt|umgeklappte|umgeklappten|umgeklappter|umgeklapptes|umgeklapptem	
+ummagnetisieren	-	材料科学	反向磁化	ummagnetisiere|ummagnetisierst|ummagnetisiert|ummagnetisierest|ummagnetisieret|ummagnetisierte|ummagnetisiertest|ummagnetisierten|ummagnetisiertet|magnetisiere um|magnetisierst um|magnetisiert um|magnetisierest um|magnetisieret um|magnetisierte um|magnetisiertest um|magnetisierten um|magnetisiertet um|magnetisieren um|magnetisier um|umzumagnetisieren|ummagnetisierend|ummagnetisierende|ummagnetisierenden|ummagnetisierender|ummagnetisierendes|ummagnetisierendem|ummagnetisierter|ummagnetisiertes|ummagnetisiertem	
+vorheizen	-	物理	预热	vorheize|vorheizt|vorheizest|vorheizet|vorheizte|vorheiztest|vorheizten|vorheiztet|heize vor|heizt vor|heizest vor|heizet vor|heizte vor|heiztest vor|heizten vor|heiztet vor|heizen vor|heiz vor|vorzuheizen|vorheizend|vorheizende|vorheizenden|vorheizender|vorheizendes|vorheizendem|vorgeheizt|vorgeheizte|vorgeheizten|vorgeheizter|vorgeheiztes|vorgeheiztem	
+vormagnetisieren	-	材料科学	预磁化，直流偏磁	vormagnetisiere|vormagnetisierst|vormagnetisiert|vormagnetisierest|vormagnetisieret|vormagnetisierte|vormagnetisiertest|vormagnetisierten|vormagnetisiertet|magnetisiere vor|magnetisierst vor|magnetisiert vor|magnetisierest vor|magnetisieret vor|magnetisierte vor|magnetisiertest vor|magnetisierten vor|magnetisiertet vor|magnetisieren vor|magnetisier vor|vorzumagnetisieren|vormagnetisierend|vormagnetisierende|vormagnetisierenden|vormagnetisierender|vormagnetisierendes|vormagnetisierendem|vormagnetisierter|vormagnetisiertes|vormagnetisiertem	
+vorverarbeiten	-	信号处理	预处理	vorverarbeite|vorverarbeitest|vorverarbeitet|vorverarbeitete|vorverarbeitetest|vorverarbeiteten|vorverarbeitetet|verarbeite vor|verarbeitest vor|verarbeitet vor|verarbeitete vor|verarbeitetest vor|verarbeiteten vor|verarbeitetet vor|verarbeiten vor|vorzuverarbeiten|vorverarbeitend|vorverarbeitende|vorverarbeitenden|vorverarbeitender|vorverarbeitendes|vorverarbeitendem|vorverarbeiteter|vorverarbeitetes|vorverarbeitetem	
+vorverstärken	-	信号处理	前置放大	vorverstärke|vorverstärkst|vorverstärkt|vorverstärkest|vorverstärket|vorverstärkte|vorverstärktest|vorverstärkten|vorverstärktet|verstärke vor|verstärkst vor|verstärkt vor|verstärkest vor|verstärket vor|verstärkte vor|verstärktest vor|verstärkten vor|verstärktet vor|verstärken vor|verstärk vor|vorzuverstärken|vorverstärkend|vorverstärkende|vorverstärkenden|vorverstärkender|vorverstärkendes|vorverstärkendem|vorverstärkter|vorverstärktes|vorverstärktem	
+umwickeln	-	电能技术	缠绕，包绕	umwickele|umwickle|umwickelst|umwickelt|umwickelte|umwickeltest|umwickelten|umwickeltet|umwickel|umwickelnd|umwickelnde|umwickelnden|umwickelnder|umwickelndes|umwickelndem|umwickelter|umwickeltes|umwickeltem	
