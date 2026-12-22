@@ -2108,7 +2108,7 @@ symmetrisch	-	数学	对称的	symmetrische|symmetrischen|symmetrischer|symmetri
 antisymmetrisch	-	数学	反对称的	antisymmetrische|antisymmetrischen|antisymmetrischer|antisymmetrisches|antisymmetrischem	
 punktsymmetrisch	-	数学	中心对称的	punktsymmetrische|punktsymmetrischen|punktsymmetrischer|punktsymmetrisches|punktsymmetrischem	
 achsensymmetrisch	-	数学	轴对称的	achsensymmetrische|achsensymmetrischen|achsensymmetrischer|achsensymmetrisches|achsensymmetrischem	
-orthogonal	-	数学	正交的	orthogonale|orthogonalen|orthogonaler|orthogonales|orthogonalem	
+orthogonal	-	数学	正交的（zu）	orthogonale|orthogonalen|orthogonaler|orthogonales|orthogonalem	
 orthonormal	-	数学	标准正交的	orthonormale|orthonormalen|orthonormaler|orthonormales|orthonormalem	
 unitär	-	数学	酉的，幺正的	unitäre|unitären|unitärer|unitäres|unitärem	
 hermitesch	-	数学	厄米的，自共轭的	hermitesche|hermiteschen|hermitescher|hermitesches|hermiteschem	
@@ -2129,9 +2129,9 @@ rational	-	数学	有理的	rationale|rationalen|rationaler|rationales|rationale
 irrational	-	数学	无理的	irrationale|irrationalen|irrationaler|irrationales|irrationalem	
 konjugiert	-	数学	共轭的	konjugierte|konjugierten|konjugierter|konjugiertes|konjugiertem	
 transponiert	-	数学	转置的	transponierte|transponierten|transponierter|transponiertes|transponiertem	
-senkrecht	-	数学	垂直的	senkrechte|senkrechten|senkrechter|senkrechtes|senkrechtem	
+senkrecht	-	数学	垂直的（zu）	senkrechte|senkrechten|senkrechter|senkrechtes|senkrechtem	
 waagerecht	-	数学	水平的	waagerechte|waagerechten|waagerechter|waagerechtes|waagerechtem|waagrecht|waagrechte|waagrechten	
-parallel	-	数学	平行的；并行的，并联的	parallele|parallelen|paralleler|paralleles|parallelem	
+parallel	-	数学	平行的（zu）；并行的，并联的	parallele|parallelen|paralleler|paralleles|parallelem	
 ganzrational	-	数学	整式的，多项式的	ganzrationale|ganzrationalen|ganzrationaler|ganzrationales|ganzrationalem	
 gebrochenrational	-	数学	分式有理的	gebrochenrationale|gebrochenrationalen|gebrochenrationaler|gebrochenrationales|gebrochenrationalem	
 trigonometrisch	-	数学	三角的	trigonometrische|trigonometrischen|trigonometrischer|trigonometrisches|trigonometrischem	
@@ -2499,7 +2499,7 @@ thermische Oxidation	thermische Oxidationen	半导体物理	热氧化	thermische
 ohmscher Kontakt	ohmsche Kontakte	半导体物理	欧姆接触	ohmsche Kontakt|ohmschen Kontakt|ohmschem Kontakt|ohmschen Kontakts|ohmschen Kontaktes|ohmsche Kontakte|ohmschen Kontakten|ohmscher Kontakte|ohmschen Kontakte	der
 ermitteln	-	学术德语	求出，确定，测定	ermittle|ermittelst|ermittelt|ermittelte|ermitteltest|ermittelten|ermitteltet|ermittelnd|ermittelnde|ermittelnden|ermittelnder|ermittelndes|ermittelndem|ermittelter|ermitteltes|ermitteltem	
 herleiten	-	学术德语	推导。要求写出由已知条件得到结果的过程	herleite|herleitest|herleitet|herleitete|herleitetest|herleiteten|herleitetet|leitet her|leiten her|leitete her|leiteten her|herzuleiten|herleitend|herleitende|herleitenden|herleitender|herleitendes|herleitendem|hergeleitet|hergeleitete|hergeleiteten|hergeleiteter|hergeleitetes|hergeleitetem	
-ableiten	-	学术德语	推导，导出；求导	ableite|ableitest|ableitet|ableitete|ableitetest|ableiteten|ableitetet|leitet ab|leiten ab|leitete ab|leiteten ab|abzuleiten|ableitend|ableitende|ableitenden|ableitender|ableitendes|ableitendem|abgeleitet|abgeleitete|abgeleiteten|abgeleiteter|abgeleitetes|abgeleitetem	
+ableiten	-	学术德语	推导，导出（aus）；求导（nach：对……）	ableite|ableitest|ableitet|ableitete|ableitetest|ableiteten|ableitetet|leitet ab|leiten ab|leitete ab|leiteten ab|abzuleiten|ableitend|ableitende|ableitenden|ableitender|ableitendes|ableitendem|abgeleitet|abgeleitete|abgeleiteten|abgeleiteter|abgeleitetes|abgeleitetem	
 nachweisen	-	学术德语	证明，验证；检测出	nachweise|nachweist|nachwies|nachwiest|nachwiesen|nachweisest|nachweiset|nachwiese|nachwiesest|nachwieset|weist nach|weisen nach|wies nach|wiesen nach|nachzuweisen|nachweisend|nachweisende|nachweisenden|nachweisender|nachweisendes|nachweisendem|nachgewiesen|nachgewiesene|nachgewiesenen|nachgewiesener|nachgewiesenes|nachgewiesenem	
 beweisen	-	学术德语	证明。要求给出严格的数学论证	beweise|beweist|bewies|bewiest|bewiesen|beweisest|beweiset|bewiese|bewiesest|bewieset|beweisend|beweisende|beweisenden|beweisender|beweisendes|beweisendem|bewiesene|bewiesenen|bewiesener|bewiesenes|bewiesenem	
 erläutern	-	学术德语	解释，阐明	erläutere|erläuterst|erläutert|erläuterte|erläutertest|erläuterten|erläutertet|erläuternd|erläuternde|erläuternden|erläuternder|erläuterndes|erläuterndem|erläuterter|erläutertes|erläutertem	
@@ -2527,14 +2527,14 @@ entsprechen	-	学术德语	相当于，对应于；符合（支配第三格）	e
 hervorrufen	-	学术德语	引起，导致	hervorrufe|hervorrufst|hervorruft|hervorrief|hervorriefst|hervorriefen|hervorrieft|hervorrufest|hervorrufet|hervorriefe|hervorriefest|hervorriefet|ruft hervor|rufen hervor|rief hervor|riefen hervor|hervorzurufen|hervorrufend|hervorrufende|hervorrufenden|hervorrufender|hervorrufendes|hervorrufendem|hervorgerufen|hervorgerufene|hervorgerufenen|hervorgerufener|hervorgerufenes|hervorgerufenem	
 ergeben	-	学术德语	得出，结果为；sich ergeben 得到，产生	ergebe|ergibst|ergibt|ergebt|ergab|ergabst|ergaben|ergabt|ergebest|ergebet|ergäbe|ergäbest|ergäben|ergäbet|ergib|ergebend|ergebende|ergebenden|ergebender|ergebendes|ergebendem|ergebene|ergebenen|ergebener|ergebenes|ergebenem	
 folgern	-	学术德语	推断，得出结论	folgere|folgerst|folgert|folgerte|folgertest|folgerten|folgertet|folgernd|folgernde|folgernden|folgernder|folgerndes|folgerndem|gefolgert|gefolgerte|gefolgerten|gefolgerter|gefolgertes|gefolgertem	
-einsetzen	-	学术德语	代入；使用，投入	einsetze|einsetzt|einsetzte|einsetztest|einsetzten|einsetztet|einsetzest|einsetzet|setzt ein|setzen ein|setzte ein|setzten ein|einzusetzen|einsetzend|einsetzende|einsetzenden|einsetzender|einsetzendes|einsetzendem|eingesetzt|eingesetzte|eingesetzten|eingesetzter|eingesetztes|eingesetztem	
+einsetzen	-	学术德语	代入（in）；使用，投入	einsetze|einsetzt|einsetzte|einsetztest|einsetzten|einsetztet|einsetzest|einsetzet|setzt ein|setzen ein|setzte ein|setzten ein|einzusetzen|einsetzend|einsetzende|einsetzenden|einsetzender|einsetzendes|einsetzendem|eingesetzt|eingesetzte|eingesetzten|eingesetzter|eingesetztes|eingesetztem	
 umformen	-	学术德语	变形，改写（式子）	umforme|umformst|umformt|umformte|umformtest|umformten|umformtet|umformest|umformet|formt um|formen um|formte um|formten um|umzuformen|umformend|umformende|umformenden|umformender|umformendes|umformendem|umgeformt|umgeformte|umgeformten|umgeformter|umgeformtes|umgeformtem	
 auflösen	-	学术德语	解出（nach … 对……求解）；分辨；消除	auflöse|auflöst|auflöste|auflöstest|auflösten|auflöstet|auflösest|auflöset|löst auf|lösen auf|löste auf|lösten auf|aufzulösen|auflösend|auflösende|auflösenden|auflösender|auflösendes|auflösendem|aufgelöst|aufgelöste|aufgelösten|aufgelöster|aufgelöstes|aufgelöstem	
 lösen	-	学术德语	求解，解答；松开，溶解	löse|löst|löste|löstest|lösten|löstet|lösest|löset|lösend|lösende|lösenden|lösender|lösendes|lösendem|gelöst|gelöste|gelösten|gelöster|gelöstes|gelöstem	
 überführen	-	学术德语	转化为，变换成	überführe|überführst|überführt|überführte|überführtest|überführten|überführtet|überführest|überführet|überführend|überführende|überführenden|überführender|überführendes|überführendem|überführter|überführtes|überführtem	
-umwandeln	-	学术德语	转换，变换	umwandle|umwandelst|umwandelt|umwandelte|umwandeltest|umwandelten|umwandeltet|wandelt um|wandeln um|wandelte um|wandelten um|umzuwandeln|umwandelnd|umwandelnde|umwandelnden|umwandelnder|umwandelndes|umwandelndem|umgewandelt|umgewandelte|umgewandelten|umgewandelter|umgewandeltes|umgewandeltem	
-umrechnen	-	学术德语	换算	umrechne|umrechnest|umrechnet|umrechnete|umrechnetest|umrechneten|umrechnetet|rechnet um|rechnen um|rechnete um|rechneten um|umzurechnen|umrechnend|umrechnende|umrechnenden|umrechnender|umrechnendes|umrechnendem|umgerechnet|umgerechnete|umgerechneten|umgerechneter|umgerechnetes|umgerechnetem	
-umstellen	-	学术德语	移项，变形；调整	umstelle|umstellst|umstellt|umstellte|umstelltest|umstellten|umstelltet|umstellest|umstellet|stellt um|stellen um|stellte um|stellten um|umzustellen|umstellend|umstellende|umstellenden|umstellender|umstellendes|umstellendem|umgestellt|umgestellte|umgestellten|umgestellter|umgestelltes|umgestelltem	
+umwandeln	-	学术德语	转换，变换（in）	umwandle|umwandelst|umwandelt|umwandelte|umwandeltest|umwandelten|umwandeltet|wandelt um|wandeln um|wandelte um|wandelten um|umzuwandeln|umwandelnd|umwandelnde|umwandelnden|umwandelnder|umwandelndes|umwandelndem|umgewandelt|umgewandelte|umgewandelten|umgewandelter|umgewandeltes|umgewandeltem	
+umrechnen	-	学术德语	换算（in）	umrechne|umrechnest|umrechnet|umrechnete|umrechnetest|umrechneten|umrechnetet|rechnet um|rechnen um|rechnete um|rechneten um|umzurechnen|umrechnend|umrechnende|umrechnenden|umrechnender|umrechnendes|umrechnendem|umgerechnet|umgerechnete|umgerechneten|umgerechneter|umgerechnetes|umgerechnetem	
+umstellen	-	学术德语	移项，变形（nach：解出……）；调整	umstelle|umstellst|umstellt|umstellte|umstelltest|umstellten|umstelltet|umstellest|umstellet|stellt um|stellen um|stellte um|stellten um|umzustellen|umstellend|umstellende|umstellenden|umstellender|umstellendes|umstellendem|umgestellt|umgestellte|umgestellten|umgestellter|umgestelltes|umgestelltem	
 nennen	-	学术德语	写出，列举；称为	nenne|nennst|nennt|nannte|nanntest|nannten|nanntet|nennest|nennet|nennend|nennende|nennenden|nennender|nennendes|nennendem|genannt|genannte|genannten|genannter|genanntes|genanntem	
 aufstellen	-	学术德语	列出，建立（方程）	aufstelle|aufstellst|aufstellt|aufstellte|aufstelltest|aufstellten|aufstelltet|aufstellest|aufstellet|stellt auf|stellen auf|stellte auf|stellten auf|aufzustellen|aufstellend|aufstellende|aufstellenden|aufstellender|aufstellendes|aufstellendem|aufgestellt|aufgestellte|aufgestellten|aufgestellter|aufgestelltes|aufgestelltem	
 aufschreiben	-	学术德语	写下，写出	aufschreibe|aufschreibst|aufschreibt|aufschrieb|aufschriebst|aufschrieben|aufschriebt|aufschreibest|aufschreibet|aufschriebe|aufschriebest|aufschriebet|schreibt auf|schreiben auf|schrieb auf|schrieben auf|aufzuschreiben|aufschreibend|aufschreibende|aufschreibenden|aufschreibender|aufschreibendes|aufschreibendem|aufgeschrieben|aufgeschriebene|aufgeschriebenen|aufgeschriebener|aufgeschriebenes|aufgeschriebenem	
@@ -2542,9 +2542,9 @@ hinschreiben	-	学术德语	写出	hinschreibe|hinschreibst|hinschreibt|hinschri
 eintragen	-	学术德语	填入，登记	eintrage|einträgst|einträgt|eintragt|eintrug|eintrugst|eintrugen|eintrugt|eintragest|eintraget|eintrüge|eintrügest|eintrügen|eintrüget|trägt ein|tragen ein|trug ein|trugen ein|einzutragen|eintragend|eintragende|eintragenden|eintragender|eintragendes|eintragendem|eingetragen|eingetragene|eingetragenen|eingetragener|eingetragenes|eingetragenem	
 ausfüllen	-	学术德语	填写	ausfülle|ausfüllst|ausfüllt|ausfüllte|ausfülltest|ausfüllten|ausfülltet|ausfüllest|ausfüllet|füllt aus|füllen aus|füllte aus|füllten aus|auszufüllen|ausfüllend|ausfüllende|ausfüllenden|ausfüllender|ausfüllendes|ausfüllendem|ausgefüllt|ausgefüllte|ausgefüllten|ausgefüllter|ausgefülltes|ausgefülltem	
 ankreuzen	-	学术德语	打叉勾选	ankreuze|ankreuzt|ankreuzte|ankreuztest|ankreuzten|ankreuztet|ankreuzest|ankreuzet|kreuzt an|kreuzen an|kreuzte an|kreuzten an|anzukreuzen|ankreuzend|ankreuzende|ankreuzenden|ankreuzender|ankreuzendes|ankreuzendem|angekreuzt|angekreuzte|angekreuzten|angekreuzter|angekreuztes|angekreuztem	
-zuordnen	-	学术德语	对应，归类，分配给	zuordne|zuordnest|zuordnet|zuordnete|zuordnetest|zuordneten|zuordnetet|ordnet zu|ordnen zu|ordnete zu|ordneten zu|zuzuordnen|zuordnend|zuordnende|zuordnenden|zuordnender|zuordnendes|zuordnendem|zugeordnet|zugeordnete|zugeordneten|zugeordneter|zugeordnetes|zugeordnetem	
-unterscheiden	-	学术德语	区分；sich unterscheiden 不同	unterscheide|unterscheidest|unterscheidet|unterschied|unterschiedest|unterschieden|unterschiedet|unterschiede|unterscheidend|unterscheidende|unterscheidenden|unterscheidender|unterscheidendes|unterscheidendem|unterschiedene|unterschiedenen|unterschiedener|unterschiedenes|unterschiedenem	
-vergleichen	-	学术德语	比较	vergleiche|vergleichst|vergleicht|verglich|verglichst|verglichen|verglicht|vergleichest|vergleichet|vergliche|verglichest|verglichet|vergleichend|vergleichende|vergleichenden|vergleichender|vergleichendes|vergleichendem|verglichene|verglichenen|verglichener|verglichenes|verglichenem	
+zuordnen	-	学术德语	对应，归类，分配给（+ 第三格）	zuordne|zuordnest|zuordnet|zuordnete|zuordnetest|zuordneten|zuordnetet|ordnet zu|ordnen zu|ordnete zu|ordneten zu|zuzuordnen|zuordnend|zuordnende|zuordnenden|zuordnender|zuordnendes|zuordnendem|zugeordnet|zugeordnete|zugeordneten|zugeordneter|zugeordnetes|zugeordnetem	
+unterscheiden	-	学术德语	区分；sich unterscheiden：不同（von 与……，durch 在于……）	unterscheide|unterscheidest|unterscheidet|unterschied|unterschiedest|unterschieden|unterschiedet|unterschiede|unterscheidend|unterscheidende|unterscheidenden|unterscheidender|unterscheidendes|unterscheidendem|unterschiedene|unterschiedenen|unterschiedener|unterschiedenes|unterschiedenem	
+vergleichen	-	学术德语	比较（mit）	vergleiche|vergleichst|vergleicht|verglich|verglichst|verglichen|verglicht|vergleichest|vergleichet|vergliche|verglichest|verglichet|vergleichend|vergleichende|vergleichenden|vergleichender|vergleichendes|vergleichendem|verglichene|verglichenen|verglichener|verglichenes|verglichenem	
 beurteilen	-	学术德语	判断，评价	beurteile|beurteilst|beurteilt|beurteilte|beurteiltest|beurteilten|beurteiltet|beurteilest|beurteilet|beurteilend|beurteilende|beurteilenden|beurteilender|beurteilendes|beurteilendem|beurteilter|beurteiltes|beurteiltem	
 bewerten	-	学术德语	评价，评估；评分	bewerte|bewertest|bewertet|bewertete|bewertetest|bewerteten|bewertetet|bewertend|bewertende|bewertenden|bewertender|bewertendes|bewertendem|bewerteter|bewertetes|bewertetem	
 diskutieren	-	学术德语	讨论	diskutiere|diskutierst|diskutiert|diskutierte|diskutiertest|diskutierten|diskutiertet|diskutierest|diskutieret|diskutierend|diskutierende|diskutierenden|diskutierender|diskutierendes|diskutierendem|diskutierter|diskutiertes|diskutiertem	
@@ -2555,7 +2555,7 @@ formulieren	-	学术德语	表述，写出	formuliere|formulierst|formuliert|for
 definieren	-	学术德语	定义	definiere|definierst|definiert|definierte|definiertest|definierten|definiertet|definierest|definieret|definierend|definierende|definierenden|definierender|definierendes|definierendem|definierter|definiertes|definiertem	
 verwenden	-	学术德语	使用	verwende|verwendest|verwendet|verwendete|verwendetest|verwendeten|verwendetet|verwendend|verwendende|verwendenden|verwendender|verwendendes|verwendendem|verwandt|verwandte|verwandten|verwandter|verwandtes|verwandtem|verwendeter|verwendetes|verwendetem	
 benutzen	-	学术德语	使用	benutze|benutzt|benutzte|benutztest|benutzten|benutztet|benutzest|benutzet|benutzend|benutzende|benutzenden|benutzender|benutzendes|benutzendem|benutzter|benutztes|benutztem	
-anwenden	-	学术德语	应用，运用	anwende|anwendest|anwendet|anwendete|anwendetest|anwendeten|anwendetet|wendet an|wenden an|wendete an|wendeten an|anzuwenden|anwendend|anwendende|anwendenden|anwendender|anwendendes|anwendendem|angewandt|angewandte|angewandten|angewandter|angewandtes|angewandtem|angewendet|angewendete|angewendeten|angewendeter|angewendetes|angewendetem	
+anwenden	-	学术德语	应用，运用（auf）	anwende|anwendest|anwendet|anwendete|anwendetest|anwendeten|anwendetet|wendet an|wenden an|wendete an|wendeten an|anzuwenden|anwendend|anwendende|anwendenden|anwendender|anwendendes|anwendendem|angewandt|angewandte|angewandten|angewandter|angewandtes|angewandtem|angewendet|angewendete|angewendeten|angewendeter|angewendetes|angewendetem	
 nutzen	-	学术德语	利用，使用	nutze|nutzt|nutzte|nutztest|nutzten|nutztet|nutzest|nutzet|nutzend|nutzende|nutzenden|nutzender|nutzendes|nutzendem|genutzt|genutzte|genutzten|genutzter|genutztes|genutztem	
 ausnutzen	-	学术德语	利用	ausnutze|ausnutzt|ausnutzte|ausnutztest|ausnutzten|ausnutztet|ausnutzest|ausnutzet|nutzt aus|nutzen aus|nutzte aus|nutzten aus|auszunutzen|ausnutzend|ausnutzende|ausnutzenden|ausnutzender|ausnutzendes|ausnutzendem|ausgenutzt|ausgenutzte|ausgenutzten|ausgenutzter|ausgenutztes|ausgenutztem	
 berücksichtigen	-	学术德语	考虑到，计入	berücksichtige|berücksichtigst|berücksichtigt|berücksichtigte|berücksichtigtest|berücksichtigten|berücksichtigtet|berücksichtigest|berücksichtiget|berücksichtigend|berücksichtigende|berücksichtigenden|berücksichtigender|berücksichtigendes|berücksichtigendem|berücksichtigter|berücksichtigtes|berücksichtigtem	
@@ -2576,7 +2576,7 @@ verursachen	-	学术德语	引起，导致	verursache|verursachst|verursacht|ver
 auftreten	-	学术德语	出现，发生	auftrete|auftrittst|auftritt|auftretet|auftrat|auftratest|auftraten|auftratet|auftretest|aufträte|aufträtest|aufträten|aufträtet|tritt auf|treten auf|trat auf|traten auf|aufzutreten|auftretend|auftretende|auftretenden|auftretender|auftretendes|auftretendem|aufgetreten	
 entstehen	-	学术德语	产生，形成	entstehe|entstehst|entsteht|entstand|entstandest|entstanden|entstandet|entstehest|entstehet|entstünde|entstündest|entstünden|entstündet|entstehend|entstehende|entstehenden|entstehender|entstehendes|entstehendem	
 folgen	-	学术德语	由……得出，随之而来；跟随（支配第三格）	folge|folgst|folgt|folgte|folgtest|folgten|folgtet|folgest|folget|folgend|folgende|folgenden|folgender|folgendes|folgendem|gefolgt	
-schließen	-	学术德语	推断，得出结论；闭合，关闭	schließe|schließt|schloss|schlosst|schlossen|schließest|schließet|schlösse|schlössest|schlössen|schlösset|schließend|schließende|schließenden|schließender|schließendes|schließendem|geschlossen|geschlossene|geschlossenen|geschlossener|geschlossenes|geschlossenem	
+schließen	-	学术德语	推断，得出结论（aus）；闭合，关闭	schließe|schließt|schloss|schlosst|schlossen|schließest|schließet|schlösse|schlössest|schlössen|schlösset|schließend|schließende|schließenden|schließender|schließendes|schließendem|geschlossen|geschlossene|geschlossenen|geschlossener|geschlossenes|geschlossenem	
 bestehen	-	学术德语	由……组成（aus）；存在；通过（考试）	bestehe|bestehst|besteht|bestand|bestandest|bestanden|bestandet|bestehest|bestehet|bestünde|bestündest|bestünden|bestündet|bestehend|bestehende|bestehenden|bestehender|bestehendes|bestehendem	
 existieren	-	学术德语	存在	existiere|existierst|existiert|existierte|existiertest|existierten|existiertet|existierest|existieret|existierend|existierende|existierenden|existierender|existierendes|existierendem	
 enthalten	-	学术德语	包含，含有	enthalte|enthältst|enthält|enthaltet|enthielt|enthieltest|enthielten|enthieltet|enthaltest|enthielte|enthaltend|enthaltende|enthaltenden|enthaltender|enthaltendes|enthaltendem|enthaltene|enthaltenen|enthaltener|enthaltenes|enthaltenem	
@@ -2589,17 +2589,17 @@ ausreichen	-	学术德语	足够	ausreiche|ausreichst|ausreicht|ausreichte|ausre
 verletzen	-	学术德语	违反；损伤	verletze|verletzt|verletzte|verletztest|verletzten|verletztet|verletzest|verletzet|verletzend|verletzende|verletzenden|verletzender|verletzendes|verletzendem|verletzter|verletztes|verletztem	
 erhalten	-	学术德语	得到；保持，守恒	erhalte|erhältst|erhält|erhaltet|erhielt|erhieltest|erhielten|erhieltet|erhaltest|erhielte|erhaltend|erhaltende|erhaltenden|erhaltender|erhaltendes|erhaltendem|erhaltene|erhaltenen|erhaltener|erhaltenes|erhaltenem	
 gewinnen	-	学术德语	获得，得到	gewinne|gewinnst|gewinnt|gewann|gewannst|gewannen|gewannt|gewinnest|gewinnet|gewönne|gewönnst|gewönnen|gewönnt|gewinnend|gewinnende|gewinnenden|gewinnender|gewinnendes|gewinnendem|gewonnen|gewonnene|gewonnenen|gewonnener|gewonnenes|gewonnenem	
-ersetzen	-	学术德语	替换，代替	ersetze|ersetzt|ersetzte|ersetztest|ersetzten|ersetztet|ersetzest|ersetzet|ersetzend|ersetzende|ersetzenden|ersetzender|ersetzendes|ersetzendem|ersetzter|ersetztes|ersetztem	
+ersetzen	-	学术德语	替换，代替（durch：用……）	ersetze|ersetzt|ersetzte|ersetztest|ersetzten|ersetztet|ersetzest|ersetzet|ersetzend|ersetzende|ersetzenden|ersetzender|ersetzendes|ersetzendem|ersetzter|ersetztes|ersetztem	
 vertauschen	-	学术德语	交换，对调	vertausche|vertauschst|vertauscht|vertauschte|vertauschtest|vertauschten|vertauschtet|vertauschest|vertauschet|vertauschend|vertauschende|vertauschenden|vertauschender|vertauschendes|vertauschendem|vertauschter|vertauschtes|vertauschtem	
 austauschen	-	学术德语	更换，交换	austausche|austauschst|austauscht|austauschte|austauschtest|austauschten|austauschtet|austauschest|austauschet|tauscht aus|tauschen aus|tauschte aus|tauschten aus|auszutauschen|austauschend|austauschende|austauschenden|austauschender|austauschendes|austauschendem|ausgetauscht|ausgetauschte|ausgetauschten|ausgetauschter|ausgetauschtes|ausgetauschtem	
 einführen	-	学术德语	引入，引进	einführe|einführst|einführt|einführte|einführtest|einführten|einführtet|einführest|einführet|führt ein|führen ein|führte ein|führten ein|einzuführen|einführend|einführende|einführenden|einführender|einführendes|einführendem|eingeführt|eingeführte|eingeführten|eingeführter|eingeführtes|eingeführtem	
 hinzufügen	-	学术德语	添加，加上	hinzufüge|hinzufügst|hinzufügt|hinzufügte|hinzufügtest|hinzufügten|hinzufügtet|hinzufügest|hinzufüget|zufügt hin|zufügen hin|zufügte hin|zufügten hin|hinzuzufügen|hinzufügend|hinzufügende|hinzufügenden|hinzufügender|hinzufügendes|hinzufügendem|hinzugefügt|hinzugefügte|hinzugefügten|hinzugefügter|hinzugefügtes|hinzugefügtem	
 entfernen	-	学术德语	去掉，移除	entferne|entfernst|entfernt|entfernte|entferntest|entfernten|entferntet|entfernest|entfernet|entfernend|entfernende|entfernenden|entfernender|entfernendes|entfernendem|entfernter|entferntes|entferntem	
 weglassen	-	学术德语	省略，去掉	weglasse|weglässt|weglasst|wegließ|wegließt|wegließen|weglassest|weglasset|wegließe|wegließest|wegließet|lässt weg|lassen weg|ließ weg|ließen weg|wegzulassen|weglassend|weglassende|weglassenden|weglassender|weglassendes|weglassendem|weggelassen|weggelassene|weggelassenen|weggelassener|weggelassenes|weggelassenem	
-addieren	-	学术德语	相加，加上	addiere|addierst|addiert|addierte|addiertest|addierten|addiertet|addierest|addieret|addierend|addierende|addierenden|addierender|addierendes|addierendem|addierter|addiertes|addiertem	
-subtrahieren	-	学术德语	减去	subtrahiere|subtrahierst|subtrahiert|subtrahierte|subtrahiertest|subtrahierten|subtrahiertet|subtrahierest|subtrahieret|subtrahierend|subtrahierende|subtrahierenden|subtrahierender|subtrahierendes|subtrahierendem|subtrahierter|subtrahiertes|subtrahiertem	
-multiplizieren	-	学术德语	相乘，乘以	multipliziere|multiplizierst|multipliziert|multiplizierest|multiplizieret|multiplizierte|multipliziertest|multiplizierten|multipliziertet|multiplizierend|multiplizierende|multiplizierenden|multiplizierender|multiplizierendes|multiplizierendem|multiplizierter|multipliziertes|multipliziertem	
-dividieren	-	学术德语	除以	dividiere|dividierst|dividiert|dividierest|dividieret|dividierte|dividiertest|dividierten|dividiertet|dividierend|dividierende|dividierenden|dividierender|dividierendes|dividierendem|dividierter|dividiertes|dividiertem	
+addieren	-	学术德语	相加，加上（zu）	addiere|addierst|addiert|addierte|addiertest|addierten|addiertet|addierest|addieret|addierend|addierende|addierenden|addierender|addierendes|addierendem|addierter|addiertes|addiertem	
+subtrahieren	-	学术德语	减去（von：从……中）	subtrahiere|subtrahierst|subtrahiert|subtrahierte|subtrahiertest|subtrahierten|subtrahiertet|subtrahierest|subtrahieret|subtrahierend|subtrahierende|subtrahierenden|subtrahierender|subtrahierendes|subtrahierendem|subtrahierter|subtrahiertes|subtrahiertem	
+multiplizieren	-	学术德语	相乘，乘以（mit）	multipliziere|multiplizierst|multipliziert|multiplizierest|multiplizieret|multiplizierte|multipliziertest|multiplizierten|multipliziertet|multiplizierend|multiplizierende|multiplizierenden|multiplizierender|multiplizierendes|multiplizierendem|multiplizierter|multipliziertes|multipliziertem	
+dividieren	-	学术德语	除以（durch）	dividiere|dividierst|dividiert|dividierest|dividieret|dividierte|dividiertest|dividierten|dividiertet|dividierend|dividierende|dividierenden|dividierender|dividierendes|dividierendem|dividierter|dividiertes|dividiertem	
 ausmultiplizieren	-	学术德语	展开，去括号相乘	ausmultipliziere|ausmultiplizierst|ausmultipliziert|ausmultiplizierest|ausmultiplizieret|ausmultiplizierte|ausmultipliziertest|ausmultiplizierten|ausmultipliziertet|multipliziert aus|multiplizieren aus|multiplizierte aus|multiplizierten aus|auszumultiplizieren|ausmultiplizierend|ausmultiplizierende|ausmultiplizierenden|ausmultiplizierender|ausmultiplizierendes|ausmultiplizierendem|ausmultiplizierter|ausmultipliziertes|ausmultipliziertem	
 ausklammern	-	学术德语	提取公因式	ausklammere|ausklammerst|ausklammert|ausklammerte|ausklammertest|ausklammerten|ausklammertet|klammert aus|klammern aus|klammerte aus|klammerten aus|auszuklammern|ausklammernd|ausklammernde|ausklammernden|ausklammernder|ausklammerndes|ausklammerndem|ausgeklammert|ausgeklammerte|ausgeklammerten|ausgeklammerter|ausgeklammertes|ausgeklammertem	
 kürzen	-	学术德语	约分；缩短	kürze|kürzt|kürzte|kürztest|kürzten|kürztet|kürzest|kürzet|kürzend|kürzende|kürzenden|kürzender|kürzendes|kürzendem|gekürzt|gekürzte|gekürzten|gekürzter|gekürztes|gekürztem	
@@ -2609,28 +2609,28 @@ quadrieren	-	学术德语	平方	quadriere|quadrierst|quadriert|quadrierte|quadr
 potenzieren	-	学术德语	乘方	potenziere|potenzierst|potenziert|potenzierte|potenziertest|potenzierten|potenziertet|potenzierest|potenzieret|potenzierend|potenzierende|potenzierenden|potenzierender|potenzierendes|potenzierendem|potenzierter|potenziertes|potenziertem	
 substituieren	-	学术德语	代换，换元	substituiere|substituierst|substituiert|substituierte|substituiertest|substituierten|substituiertet|substituierest|substituieret|substituierend|substituierende|substituierenden|substituierender|substituierendes|substituierendem|substituierter|substituiertes|substituiertem	
 differenzieren	-	学术德语	求导，微分；区分	differenziere|differenzierst|differenziert|differenzierte|differenziertest|differenzierten|differenziertet|differenzierest|differenzieret|differenzierend|differenzierende|differenzierenden|differenzierender|differenzierendes|differenzierendem|differenzierter|differenziertes|differenziertem	
-integrieren	-	学术德语	积分；集成	integriere|integrierst|integriert|integrierte|integriertest|integrierten|integriertet|integrierest|integrieret|integrierend|integrierende|integrierenden|integrierender|integrierendes|integrierendem|integrierter|integriertes|integriertem	
+integrieren	-	学术德语	积分（über：在……上，nach：对……）；集成	integriere|integrierst|integriert|integrierte|integriertest|integrierten|integriertet|integrierest|integrieret|integrierend|integrierende|integrierenden|integrierender|integrierendes|integrierendem|integrierter|integriertes|integriertem	
 transformieren	-	学术德语	变换	transformiere|transformierst|transformiert|transformierte|transformiertest|transformierten|transformiertet|transformierest|transformieret|transformierend|transformierende|transformierenden|transformierender|transformierendes|transformierendem|transformierter|transformiertes|transformiertem	
 invertieren	-	学术德语	取反；求逆	invertiere|invertierst|invertiert|invertierest|invertieret|invertierte|invertiertest|invertierten|invertiertet|invertierend|invertierende|invertierenden|invertierender|invertierendes|invertierendem|invertierter|invertiertes|invertiertem	
 transponieren	-	学术德语	转置	transponiere|transponierst|transponiert|transponierte|transponiertest|transponierten|transponiertet|transponierest|transponieret|transponierend|transponierende|transponierenden|transponierender|transponierendes|transponierendem|transponierter|transponiertes|transponiertem	
 diagonalisieren	-	学术德语	对角化	diagonalisiere|diagonalisierst|diagonalisiert|diagonalisierest|diagonalisieret|diagonalisierte|diagonalisiertest|diagonalisierten|diagonalisiertet|diagonalisierend|diagonalisierende|diagonalisierenden|diagonalisierender|diagonalisierendes|diagonalisierendem|diagonalisierter|diagonalisiertes|diagonalisiertem	
-normieren	-	学术德语	归一化，规范化；标准化	normiere|normierst|normiert|normierte|normiertest|normierten|normiertet|normierest|normieret|normierend|normierende|normierenden|normierender|normierendes|normierendem|normierter|normiertes|normiertem	
+normieren	-	学术德语	归一化（auf），规范化；标准化	normiere|normierst|normiert|normierte|normiertest|normierten|normiertet|normierest|normieret|normierend|normierende|normierenden|normierender|normierendes|normierendem|normierter|normiertes|normiertem	
 normalisieren	-	学术德语	归一化，规格化	normalisiere|normalisierst|normalisiert|normalisierte|normalisiertest|normalisierten|normalisiertet|normalisierest|normalisieret|normalisierend|normalisierende|normalisierenden|normalisierender|normalisierendes|normalisierendem|normalisierter|normalisiertes|normalisiertem	
 approximieren	-	学术德语	逼近，近似	approximiere|approximierst|approximiert|approximierest|approximieret|approximierte|approximiertest|approximierten|approximiertet|approximierend|approximierende|approximierenden|approximierender|approximierendes|approximierendem|approximierter|approximiertes|approximiertem	
 annähern	-	学术德语	近似，使接近	annähere|annäherst|annähert|annäherte|annähertest|annäherten|annähertet|nähert an|nähern an|näherte an|näherten an|anzunähern|annähernd|annähernde|annähernden|annähernder|annäherndes|annäherndem|angenähert|angenäherte|angenäherten|angenäherter|angenähertes|angenähertem	
 linearisieren	-	学术德语	线性化	linearisiere|linearisierst|linearisiert|linearisierest|linearisieret|linearisierte|linearisiertest|linearisierten|linearisiertet|linearisierend|linearisierende|linearisierenden|linearisierender|linearisierendes|linearisierendem|linearisierter|linearisiertes|linearisiertem	
-konvergieren	-	学术德语	收敛	konvergiere|konvergierst|konvergiert|konvergierest|konvergieret|konvergierte|konvergiertest|konvergierten|konvergiertet|konvergierend|konvergierende|konvergierenden|konvergierender|konvergierendes|konvergierendem	
+konvergieren	-	学术德语	收敛（gegen：到……）	konvergiere|konvergierst|konvergiert|konvergierest|konvergieret|konvergierte|konvergiertest|konvergierten|konvergiertet|konvergierend|konvergierende|konvergierenden|konvergierender|konvergierendes|konvergierendem	
 divergieren	-	学术德语	发散	divergiere|divergierst|divergiert|divergierest|divergieret|divergierte|divergiertest|divergierten|divergiertet|divergierend|divergierende|divergierenden|divergierender|divergierendes|divergierendem	
 minimieren	-	学术德语	最小化，化到最简	minimiere|minimierst|minimiert|minimierte|minimiertest|minimierten|minimiertet|minimierest|minimieret|minimierend|minimierende|minimierenden|minimierender|minimierendes|minimierendem|minimierter|minimiertes|minimiertem	
 maximieren	-	学术德语	最大化	maximiere|maximierst|maximiert|maximierte|maximiertest|maximierten|maximiertet|maximierest|maximieret|maximierend|maximierende|maximierenden|maximierender|maximierendes|maximierendem|maximierter|maximiertes|maximiertem	
 optimieren	-	学术德语	优化	optimiere|optimierst|optimiert|optimierte|optimiertest|optimierten|optimiertet|optimierest|optimieret|optimierend|optimierende|optimierenden|optimierender|optimierendes|optimierendem|optimierter|optimiertes|optimiertem	
 reduzieren	-	学术德语	减少，化简，归约	reduziere|reduzierst|reduziert|reduzierte|reduziertest|reduzierten|reduziertet|reduzierest|reduzieret|reduzierend|reduzierende|reduzierenden|reduzierender|reduzierendes|reduzierendem|reduzierter|reduziertes|reduziertem	
-zerlegen	-	学术德语	分解	zerlege|zerlegst|zerlegt|zerlegte|zerlegtest|zerlegten|zerlegtet|zerlegest|zerleget|zerlegend|zerlegende|zerlegenden|zerlegender|zerlegendes|zerlegendem|zerlegter|zerlegtes|zerlegtem	
-aufteilen	-	学术德语	划分，分配	aufteile|aufteilst|aufteilt|aufteilte|aufteiltest|aufteilten|aufteiltet|aufteilest|aufteilet|teilt auf|teilen auf|teilte auf|teilten auf|aufzuteilen|aufteilend|aufteilende|aufteilenden|aufteilender|aufteilendes|aufteilendem|aufgeteilt|aufgeteilte|aufgeteilten|aufgeteilter|aufgeteiltes|aufgeteiltem	
+zerlegen	-	学术德语	分解（in）	zerlege|zerlegst|zerlegt|zerlegte|zerlegtest|zerlegten|zerlegtet|zerlegest|zerleget|zerlegend|zerlegende|zerlegenden|zerlegender|zerlegendes|zerlegendem|zerlegter|zerlegtes|zerlegtem	
+aufteilen	-	学术德语	划分（in），分配（auf）	aufteile|aufteilst|aufteilt|aufteilte|aufteiltest|aufteilten|aufteiltet|aufteilest|aufteilet|teilt auf|teilen auf|teilte auf|teilten auf|aufzuteilen|aufteilend|aufteilende|aufteilenden|aufteilender|aufteilendes|aufteilendem|aufgeteilt|aufgeteilte|aufgeteilten|aufgeteilter|aufgeteiltes|aufgeteiltem	
 aufspalten	-	学术德语	拆分	aufspalte|aufspaltest|aufspaltet|aufspaltete|aufspaltetest|aufspalteten|aufspaltetet|spaltet auf|spalten auf|spaltete auf|spalteten auf|aufzuspalten|aufspaltend|aufspaltende|aufspaltenden|aufspaltender|aufspaltendes|aufspaltendem|aufgespalten|aufgespaltene|aufgespaltenen|aufgespaltener|aufgespaltenes|aufgespaltenem	
 eliminieren	-	学术德语	消去，消除	eliminiere|eliminierst|eliminiert|eliminierte|eliminiertest|eliminierten|eliminiertet|eliminierest|eliminieret|eliminierend|eliminierende|eliminierenden|eliminierender|eliminierendes|eliminierendem|eliminierter|eliminiertes|eliminiertem	
 verknüpfen	-	学术德语	连接，结合；作运算	verknüpfe|verknüpfst|verknüpft|verknüpfte|verknüpftest|verknüpften|verknüpftet|verknüpfest|verknüpfet|verknüpfend|verknüpfende|verknüpfenden|verknüpfender|verknüpfendes|verknüpfendem|verknüpfter|verknüpftes|verknüpftem	
-verbinden	-	学术德语	连接	verbinde|verbindest|verbindet|verband|verbandest|verbanden|verbandet|verbände|verbändest|verbänden|verbändet|verbindend|verbindende|verbindenden|verbindender|verbindendes|verbindendem|verbunden|verbundene|verbundenen|verbundener|verbundenes|verbundenem	
+verbinden	-	学术德语	连接（mit）	verbinde|verbindest|verbindet|verband|verbandest|verbanden|verbandet|verbände|verbändest|verbänden|verbändet|verbindend|verbindende|verbindenden|verbindender|verbindendes|verbindendem|verbunden|verbundene|verbundenen|verbundener|verbundenes|verbundenem	
 verschalten	-	学术德语	（按某种方式）连接电路元件	verschalte|verschaltest|verschaltet|verschaltete|verschaltetest|verschalteten|verschaltetet|verschaltend|verschaltende|verschaltenden|verschaltender|verschaltendes|verschaltendem|verschalteter|verschaltetes|verschaltetem	
 zusammenschalten	-	学术德语	互连，连接在一起	zusammenschalte|zusammenschaltest|zusammenschaltet|zusammenschaltete|zusammenschaltetest|zusammenschalteten|zusammenschaltetet|schaltet zusammen|schalten zusammen|schaltete zusammen|schalteten zusammen|zusammenschaltend|zusammenschaltende|zusammenschaltenden|zusammenschaltender|zusammenschaltendes|zusammenschaltendem|zusammengeschaltet|zusammenzuschalten|zusammengeschaltete|zusammengeschalteten|zusammengeschalteter|zusammengeschaltetes|zusammengeschaltetem	
 beschalten	-	学术德语	给……接上外部电路	beschalte|beschaltest|beschaltet|beschaltete|beschaltetest|beschalteten|beschaltetet|beschaltend|beschaltende|beschaltenden|beschaltender|beschaltendes|beschaltendem|beschalteter|beschaltetes|beschaltetem	
@@ -2657,7 +2657,7 @@ aufnehmen	-	学术德语	吸收，消耗；记录，拍摄	aufnehme|aufnimmst|au
 liefern	-	学术德语	提供，给出	liefere|lieferst|liefert|lieferte|liefertest|lieferten|liefertet|liefernd|liefernde|liefernden|liefernder|lieferndes|lieferndem|geliefert|gelieferte|gelieferten|gelieferter|geliefertes|geliefertem	
 erzeugen	-	学术德语	产生，生成；张成（空间）	erzeuge|erzeugst|erzeugt|erzeugte|erzeugtest|erzeugten|erzeugtet|erzeugest|erzeuget|erzeugend|erzeugende|erzeugenden|erzeugender|erzeugendes|erzeugendem|erzeugter|erzeugtes|erzeugtem	
 umsetzen	-	学术德语	实现；转换	umsetze|umsetzt|umsetzte|umsetztest|umsetzten|umsetztet|umsetzest|umsetzet|setzt um|setzen um|setzte um|setzten um|umzusetzen|umsetzend|umsetzende|umsetzenden|umsetzender|umsetzendes|umsetzendem|umgesetzt|umgesetzte|umgesetzten|umgesetzter|umgesetztes|umgesetztem	
-übertragen	-	学术德语	传输；转移，套用	übertrage|überträgst|überträgt|übertragt|übertrug|übertrugst|übertrugen|übertrugt|übertragest|übertraget|übertrüge|übertrügest|übertrügen|übertrüget|übertragend|übertragende|übertragenden|übertragender|übertragendes|übertragendem|übertragene|übertragenen|übertragener|übertragenes|übertragenem	
+übertragen	-	学术德语	传输；转移，套用（auf）	übertrage|überträgst|überträgt|übertragt|übertrug|übertrugst|übertrugen|übertrugt|übertragest|übertraget|übertrüge|übertrügest|übertrügen|übertrüget|übertragend|übertragende|übertragenden|übertragender|übertragendes|übertragendem|übertragene|übertragenen|übertragener|übertragenes|übertragenem	
 messen	-	学术德语	测量	messe|misst|messt|maß|maßt|maßen|messest|messet|mäße|mäßest|mäßen|mäßet|miss|messend|messende|messenden|messender|messendes|messendem|gemessen|gemessene|gemessenen|gemessener|gemessenes|gemessenem	
 ablesen	-	学术德语	读取，读出（图、仪表）	ablese|abliest|ablest|ablas|ablast|ablasen|ablesest|ableset|abläse|abläsest|abläsen|abläset|liest ab|lesen ab|las ab|lasen ab|abzulesen|ablesend|ablesende|ablesenden|ablesender|ablesendes|ablesendem|abgelesen|abgelesene|abgelesenen|abgelesener|abgelesenes|abgelesenem	
 steigen	-	学术德语	上升，增大	steige|steigst|steigt|stieg|stiegst|stiegen|stiegt|steigest|steiget|stiege|stiegest|stieget|steigend|steigende|steigenden|steigender|steigendes|steigendem|gestiegen|gestiegene|gestiegenen|gestiegener|gestiegenes|gestiegenem	
@@ -2680,7 +2680,7 @@ schneiden	-	学术德语	相交；切割	schneide|schneidest|schneidet|schnitt|s
 berühren	-	学术德语	相切；接触	berühre|berührst|berührt|berührte|berührtest|berührten|berührtet|berührest|berühret|berührend|berührende|berührenden|berührender|berührendes|berührendem|berührter|berührtes|berührtem	
 begrenzen	-	学术德语	限制，界定	begrenze|begrenzt|begrenzte|begrenztest|begrenzten|begrenztet|begrenzest|begrenzet|begrenzend|begrenzende|begrenzenden|begrenzender|begrenzendes|begrenzendem|begrenzter|begrenztes|begrenztem	
 einschränken	-	学术德语	限制	einschränke|einschränkst|einschränkt|einschränkte|einschränktest|einschränkten|einschränktet|einschränkest|einschränket|schränkt ein|schränken ein|schränkte ein|schränkten ein|einzuschränken|einschränkend|einschränkende|einschränkenden|einschränkender|einschränkendes|einschränkendem|eingeschränkt|eingeschränkte|eingeschränkten|eingeschränkter|eingeschränktes|eingeschränktem	
-beschränken	-	学术德语	限制，使有界	beschränke|beschränkst|beschränkt|beschränkte|beschränktest|beschränkten|beschränktet|beschränkest|beschränket|beschränkend|beschränkende|beschränkenden|beschränkender|beschränkendes|beschränkendem|beschränkter|beschränktes|beschränktem	
+beschränken	-	学术德语	限制（auf），使有界	beschränke|beschränkst|beschränkt|beschränkte|beschränktest|beschränkten|beschränktet|beschränkest|beschränket|beschränkend|beschränkende|beschränkenden|beschränkender|beschränkendes|beschränkendem|beschränkter|beschränktes|beschränktem	
 vermeiden	-	学术德语	避免	vermeide|vermeidest|vermeidet|vermied|vermiedest|vermieden|vermiedet|vermiede|vermeidend|vermeidende|vermeidenden|vermeidender|vermeidendes|vermeidendem|vermiedene|vermiedenen|vermiedener|vermiedenes|vermiedenem	
 verhindern	-	学术德语	防止，阻止	verhindere|verhinderst|verhindert|verhinderte|verhindertest|verhinderten|verhindertet|verhindernd|verhindernde|verhindernden|verhindernder|verhinderndes|verhinderndem|verhinderter|verhindertes|verhindertem	
 ermöglichen	-	学术德语	使……成为可能	ermögliche|ermöglichst|ermöglicht|ermöglichte|ermöglichtest|ermöglichten|ermöglichtet|ermöglichest|ermöglichet|ermöglichend|ermöglichende|ermöglichenden|ermöglichender|ermöglichendes|ermöglichendem|ermöglichter|ermöglichtes|ermöglichtem	
@@ -2712,8 +2712,8 @@ nummerieren	-	学术德语	编号	nummeriere|nummerierst|nummeriert|nummerierte|
 ordnen	-	学术德语	排序，整理	ordne|ordnest|ordnet|ordnete|ordnetest|ordneten|ordnetet|ordnend|ordnende|ordnenden|ordnender|ordnendes|ordnendem|geordnet|geordnete|geordneten|geordneter|geordnetes|geordnetem	
 sortieren	-	学术德语	排序	sortiere|sortierst|sortiert|sortierte|sortiertest|sortierten|sortiertet|sortierest|sortieret|sortierend|sortierende|sortierenden|sortierender|sortierendes|sortierendem|sortierter|sortiertes|sortiertem	
 anordnen	-	学术德语	排列，布置	anordne|anordnest|anordnet|anordnete|anordnetest|anordneten|anordnetet|ordnet an|ordnen an|ordnete an|ordneten an|anzuordnen|anordnend|anordnende|anordnenden|anordnender|anordnendes|anordnendem|angeordnet|angeordnete|angeordneten|angeordneter|angeordnetes|angeordnetem	
-übereinstimmen	-	学术德语	一致，相符	übereinstimme|übereinstimmst|übereinstimmt|übereinstimmte|übereinstimmtest|übereinstimmten|übereinstimmtet|übereinstimmest|übereinstimmet|stimmt überein|stimmen überein|stimmte überein|stimmten überein|übereinstimmend|übereinstimmende|übereinstimmenden|übereinstimmender|übereinstimmendes|übereinstimmendem|übereingestimmt|übereinzustimmen	
-abweichen	-	学术德语	偏离，不同于	abweiche|abweichst|abweicht|abwich|abwichst|abwichen|abwicht|abweichest|abweichet|abwiche|abwichest|abwichet|weicht ab|weichen ab|wich ab|wichen ab|abzuweichen|abweichend|abweichende|abweichenden|abweichender|abweichendes|abweichendem|abgewichen	
+übereinstimmen	-	学术德语	一致，相符（mit）	übereinstimme|übereinstimmst|übereinstimmt|übereinstimmte|übereinstimmtest|übereinstimmten|übereinstimmtet|übereinstimmest|übereinstimmet|stimmt überein|stimmen überein|stimmte überein|stimmten überein|übereinstimmend|übereinstimmende|übereinstimmenden|übereinstimmender|übereinstimmendes|übereinstimmendem|übereingestimmt|übereinzustimmen	
+abweichen	-	学术德语	偏离，不同于（von）	abweiche|abweichst|abweicht|abwich|abwichst|abwichen|abwicht|abweichest|abweichet|abwiche|abwichest|abwichet|weicht ab|weichen ab|wich ab|wichen ab|abzuweichen|abweichend|abweichende|abweichenden|abweichender|abweichendes|abweichendem|abgewichen	
 verallgemeinern	-	学术德语	推广，一般化	verallgemeinere|verallgemeinerst|verallgemeinert|verallgemeinerte|verallgemeinertest|verallgemeinerten|verallgemeinertet|verallgemeinernd|verallgemeinernde|verallgemeinernden|verallgemeinernder|verallgemeinerndes|verallgemeinerndem|verallgemeinerter|verallgemeinertes|verallgemeinertem	
 beziehen	-	学术德语	以……为参照；sich beziehen 涉及，与……有关（auf）	beziehe|beziehst|bezieht|bezog|bezogst|bezogen|bezogt|beziehest|beziehet|bezöge|bezögest|bezögen|bezöget|beziehend|beziehende|beziehenden|beziehender|beziehendes|beziehendem|bezogene|bezogenen|bezogener|bezogenes|bezogenem	
 basieren	-	学术德语	基于（auf）	basiere|basierst|basiert|basierte|basiertest|basierten|basiertet|basierest|basieret|basierend|basierende|basierenden|basierender|basierendes|basierendem	
@@ -2769,7 +2769,7 @@ aufheben	-	学术德语	抵消，消除；取消	aufhebe|aufhebst|aufhebt|aufhob
 kompensieren	-	学术德语	补偿，抵消	kompensiere|kompensierst|kompensiert|kompensierte|kompensiertest|kompensierten|kompensiertet|kompensierest|kompensieret|kompensierend|kompensierende|kompensierenden|kompensierender|kompensierendes|kompensierendem|kompensierter|kompensiertes|kompensiertem	
 ausgleichen	-	学术德语	平衡，补偿	ausgleiche|ausgleichst|ausgleicht|ausglich|ausglichst|ausglichen|ausglicht|ausgleichest|ausgleichet|ausgliche|ausglichest|ausglichet|gleicht aus|gleichen aus|glich aus|glichen aus|auszugleichen|ausgleichend|ausgleichende|ausgleichenden|ausgleichender|ausgleichendes|ausgleichendem|ausgeglichen|ausgeglichene|ausgeglichenen|ausgeglichener|ausgeglichenes|ausgeglichenem	
 auseinandersetzen	-	学术德语	探讨，钻研（sich mit etwas）	auseinandersetze|auseinandersetzt|auseinandersetzte|auseinandersetztest|auseinandersetzten|auseinandersetztet|auseinandersetzest|auseinandersetzet|auseinandersetzend|auseinandersetzende|auseinandersetzenden|auseinandersetzender|auseinandersetzendes|auseinandersetzendem|auseinandergesetzt	
-zurückführen	-	学术德语	归结为，归因于；反馈	zurückführe|zurückführst|zurückführt|zurückführte|zurückführtest|zurückführten|zurückführtet|zurückführest|zurückführet|führt zurück|führen zurück|führte zurück|führten zurück|zurückzuführen|zurückführend|zurückführende|zurückführenden|zurückführender|zurückführendes|zurückführendem|zurückgeführt|zurückgeführte|zurückgeführten|zurückgeführter|zurückgeführtes|zurückgeführtem	
+zurückführen	-	学术德语	归结为，归因于（auf）；反馈	zurückführe|zurückführst|zurückführt|zurückführte|zurückführtest|zurückführten|zurückführtet|zurückführest|zurückführet|führt zurück|führen zurück|führte zurück|führten zurück|zurückzuführen|zurückführend|zurückführende|zurückführenden|zurückführender|zurückführendes|zurückführendem|zurückgeführt|zurückgeführte|zurückgeführten|zurückgeführter|zurückgeführtes|zurückgeführtem	
 heranziehen	-	学术德语	援引，使用（作为依据）	heranziehe|heranziehst|heranzieht|heranzog|heranzogst|heranzogen|heranzogt|heranziehest|heranziehet|heranzöge|heranzögest|heranzögen|heranzöget|zieht heran|ziehen heran|zog heran|zogen heran|heranziehend|heranziehende|heranziehenden|heranziehender|heranziehendes|heranziehendem|herangezogen|heranzuziehen|herangezogene|herangezogenen|herangezogener|herangezogenes|herangezogenem	
 einhalten	-	学术德语	遵守，满足（限制条件）	einhalte|einhältst|einhält|einhaltet|einhielt|einhieltest|einhielten|einhieltet|einhaltest|einhielte|hält ein|halten ein|hielt ein|hielten ein|einzuhalten|einhaltend|einhaltende|einhaltenden|einhaltender|einhaltendes|einhaltendem|eingehalten|eingehaltene|eingehaltenen|eingehaltener|eingehaltenes|eingehaltenem	
 überschreiten	-	学术德语	超过	überschreite|überschreitest|überschreitet|überschritt|überschrittest|überschritten|überschrittet|überschritte|überschreitend|überschreitende|überschreitenden|überschreitender|überschreitendes|überschreitendem|überschrittene|überschrittenen|überschrittener|überschrittenes|überschrittenem	
@@ -2791,7 +2791,7 @@ trennen	-	学术德语	分开，分离，断开	trenne|trennst|trennt|trennte|tr
 bilden	-	学术德语	构成，形成；求（导数、和等）	bilde|bildest|bildet|bildete|bildetest|bildeten|bildetet|bildend|bildende|bildenden|bildender|bildendes|bildendem|gebildet|gebildete|gebildeten|gebildeter|gebildetes|gebildetem	
 festsetzen	-	学术德语	规定，设定	festsetze|festsetzt|festsetzte|festsetztest|festsetzten|festsetztet|festsetzest|festsetzet|festzusetzen|festsetzend|festsetzende|festsetzenden|festsetzender|festsetzendes|festsetzendem|festgesetzt|festgesetzte|festgesetzten|festgesetzter|festgesetztes|festgesetztem	
 setzen	-	学术德语	令，设置；放置	setze|setzt|setzte|setztest|setzten|setztet|setzest|setzet|setzend|setzende|setzenden|setzender|setzendes|setzendem|gesetzt|gesetzte|gesetzten|gesetzter|gesetztes|gesetztem	
-entnehmen	-	学术德语	从……中取出，由（图表）得知	entnehme|entnimmst|entnimmt|entnehmt|entnahm|entnahmst|entnahmen|entnahmt|entnehmest|entnehmet|entnähme|entnähmest|entnähmen|entnähmet|entnimm|entnehmend|entnehmende|entnehmenden|entnehmender|entnehmendes|entnehmendem|entnommen|entnommene|entnommenen|entnommener|entnommenes|entnommenem	
+entnehmen	-	学术德语	从……中取出，由（图表）得知（+ 第三格）	entnehme|entnimmst|entnimmt|entnehmt|entnahm|entnahmst|entnahmen|entnahmt|entnehmest|entnehmet|entnähme|entnähmest|entnähmen|entnähmet|entnimm|entnehmend|entnehmende|entnehmenden|entnehmender|entnehmendes|entnehmendem|entnommen|entnommene|entnommenen|entnommener|entnommenes|entnommenem	
 hinweisen	-	学术德语	指出，提示（auf）	hinweise|hinweist|hinwies|hinwiest|hinwiesen|hinweisest|hinweiset|hinwiese|hinwiesest|hinwieset|weist hin|weisen hin|wies hin|wiesen hin|hinzuweisen|hinweisend|hinweisende|hinweisenden|hinweisender|hinweisendes|hinweisendem|hingewiesen|hingewiesene|hingewiesenen|hingewiesener|hingewiesenes|hingewiesenem	
 erreichen	-	学术德语	达到	erreiche|erreichst|erreicht|erreichte|erreichtest|erreichten|erreichtet|erreichest|erreichet|erreichend|erreichende|erreichenden|erreichender|erreichendes|erreichendem|erreichter|erreichtes|erreichtem	
 notieren	-	学术德语	记下，写下	notiere|notierst|notiert|notierte|notiertest|notierten|notiertet|notierest|notieret|notierend|notierende|notierenden|notierender|notierendes|notierendem|notierter|notiertes|notiertem	
@@ -2825,7 +2825,7 @@ ungefähr	-	学术德语	大约的，大致的	ungefähre|ungefähren|ungefähre
 identisch	-	学术德语	相同的，恒等的	identische|identischen|identischer|identisches|identischem	
 gleich	-	学术德语	相同的，相等的	gleiche|gleichen|gleicher|gleiches|gleichem	
 gleichwertig	-	学术德语	等价的，等值的	gleichwertige|gleichwertigen|gleichwertiger|gleichwertiges|gleichwertigem	
-äquivalent	-	学术德语	等价的，等效的	äquivalente|äquivalenten|äquivalenter|äquivalentes|äquivalentem	
+äquivalent	-	学术德语	等价的，等效的（zu）	äquivalente|äquivalenten|äquivalenter|äquivalentes|äquivalentem	
 ähnlich	-	学术德语	相似的，类似的	ähnliche|ähnlichen|ähnlicher|ähnliches|ähnlichem|ähnlichere|ähnlicheren|ähnlicherer|ähnlicheres|ähnlicherem|ähnlichsten|ähnlichste|ähnlichster|ähnlichstes|ähnlichstem	
 unterschiedlich	-	学术德语	不同的	unterschiedliche|unterschiedlichen|unterschiedlicher|unterschiedliches|unterschiedlichem	
 verschieden	-	学术德语	不同的，互异的	verschiedene|verschiedenen|verschiedener|verschiedenes|verschiedenem	
@@ -2847,7 +2847,7 @@ abstrakt	-	学术德语	抽象的	abstrakte|abstrakten|abstrakter|abstraktes|abs
 wesentlich	-	学术德语	本质的，主要的；显著地（副词）	wesentliche|wesentlichen|wesentlicher|wesentliches|wesentlichem	
 vernachlässigbar	-	学术德语	可忽略的	vernachlässigbare|vernachlässigbaren|vernachlässigbarer|vernachlässigbares|vernachlässigbarem	
 relevant	-	学术德语	相关的，重要的	relevante|relevanten|relevanter|relevantes|relevantem	
-unabhängig	-	学术德语	独立的，无关的	unabhängige|unabhängigen|unabhängiger|unabhängiges|unabhängigem	
+unabhängig	-	学术德语	独立的，无关的（von）	unabhängige|unabhängigen|unabhängiger|unabhängiges|unabhängigem	
 abhängig	-	学术德语	相关的，依赖的（von）	abhängige|abhängigen|abhängiger|abhängiges|abhängigem	
 zeitabhängig	-	学术德语	随时间变化的，与时间有关的	zeitabhängige|zeitabhängigen|zeitabhängiger|zeitabhängiges|zeitabhängigem	
 zeitunabhängig	-	学术德语	与时间无关的	zeitunabhängige|zeitunabhängigen|zeitunabhängiger|zeitunabhängiges|zeitunabhängigem	
@@ -4359,17 +4359,17 @@ einbauen	-	课程基础词汇	安装，嵌入	einbaue|einbaust|einbaut|einbaute|
 kombinieren	-	课程基础词汇	组合	kombiniere|kombinierst|kombiniert|kombinierte|kombiniertest|kombinierten|kombiniertet|kombinierest|kombinieret|kombinierend|kombinierende|kombinierenden|kombinierender|kombinierendes|kombinierendem|kombinierter|kombiniertes|kombiniertem	
 kontrollieren	-	课程基础词汇	检查，控制	kontrolliere|kontrollierst|kontrolliert|kontrollierte|kontrolliertest|kontrollierten|kontrolliertet|kontrollierest|kontrollieret|kontrollierend|kontrollierende|kontrollierenden|kontrollierender|kontrollierendes|kontrollierendem|kontrollierter|kontrolliertes|kontrolliertem	
 korrigieren	-	课程基础词汇	改正	korrigiere|korrigierst|korrigiert|korrigierte|korrigiertest|korrigierten|korrigiertet|korrigierest|korrigieret|korrigierend|korrigierende|korrigierenden|korrigierender|korrigierendes|korrigierendem|korrigierter|korrigiertes|korrigiertem	
-reagieren	-	课程基础词汇	反应，响应	reagiere|reagierst|reagiert|reagierte|reagiertest|reagierten|reagiertet|reagierest|reagieret|reagierend|reagierende|reagierenden|reagierender|reagierendes|reagierendem|reagierter|reagiertes|reagiertem	
+reagieren	-	课程基础词汇	反应，响应（auf）	reagiere|reagierst|reagiert|reagierte|reagiertest|reagierten|reagiertet|reagierest|reagieret|reagierend|reagierende|reagierenden|reagierender|reagierendes|reagierendem|reagierter|reagiertes|reagiertem	
 sammeln	-	课程基础词汇	收集	sammle|sammelst|sammelt|sammelte|sammeltest|sammelten|sammeltet|sammelnd|sammelnde|sammelnden|sammelnder|sammelndes|sammelndem|gesammelt|gesammelte|gesammelten|gesammelter|gesammeltes|gesammeltem	
 schützen	-	课程基础词汇	保护	schütze|schützt|schützte|schütztest|schützten|schütztet|schützest|schützet|schützend|schützende|schützenden|schützender|schützendes|schützendem|geschützt|geschützte|geschützten|geschützter|geschütztes|geschütztem	
 verzögern	-	课程基础词汇	延迟；使减速	verzögere|verzögerst|verzögert|verzögerte|verzögertest|verzögerten|verzögertet|verzögernd|verzögernde|verzögernden|verzögernder|verzögerndes|verzögerndem|verzögerter|verzögertes|verzögertem	
 verarbeiten	-	课程基础词汇	处理；加工	verarbeite|verarbeitest|verarbeitet|verarbeitete|verarbeitetest|verarbeiteten|verarbeitetet|verarbeitend|verarbeitende|verarbeitenden|verarbeitender|verarbeitendes|verarbeitendem|verarbeiteter|verarbeitetes|verarbeitetem	
 verteilen	-	课程基础词汇	分布，分配	verteile|verteilst|verteilt|verteilte|verteiltest|verteilten|verteiltet|verteilest|verteilet|verteilend|verteilende|verteilenden|verteilender|verteilendes|verteilendem|verteilter|verteiltes|verteiltem	
-wirken	-	课程基础词汇	作用，起作用	wirke|wirkst|wirkt|wirkte|wirktest|wirkten|wirktet|wirkest|wirket|wirkend|wirkende|wirkenden|wirkender|wirkendes|wirkendem|gewirkt|gewirkte|gewirkten|gewirkter|gewirktes|gewirktem	
-teilen	-	课程基础词汇	除；分割	teile|teilst|teilt|teilte|teiltest|teilten|teiltet|teilest|teilet|teilend|teilende|teilenden|teilender|teilendes|teilendem|geteilt|geteilte|geteilten|geteilter|geteiltes|geteiltem	
-gehören	-	课程基础词汇	属于	gehöre|gehörst|gehört|gehörte|gehörtest|gehörten|gehörtet|gehörest|gehöret|gehörend|gehörende|gehörenden|gehörender|gehörendes|gehörendem	
+wirken	-	课程基础词汇	作用（auf），起作用	wirke|wirkst|wirkt|wirkte|wirktest|wirkten|wirktet|wirkest|wirket|wirkend|wirkende|wirkenden|wirkender|wirkendes|wirkendem|gewirkt|gewirkte|gewirkten|gewirkter|gewirktes|gewirktem	
+teilen	-	课程基础词汇	除（durch）；分割	teile|teilst|teilt|teilte|teiltest|teilten|teiltet|teilest|teilet|teilend|teilende|teilenden|teilender|teilendes|teilendem|geteilt|geteilte|geteilten|geteilter|geteiltes|geteiltem	
+gehören	-	课程基础词汇	属于（zu）	gehöre|gehörst|gehört|gehörte|gehörtest|gehörten|gehörtet|gehörest|gehöret|gehörend|gehörende|gehörenden|gehörender|gehörendes|gehörendem	
 bleiben	-	课程基础词汇	保持，仍为	bleibe|bleibst|bleibt|blieb|bliebst|blieben|bliebt|bleibest|bleibet|bliebe|bliebest|bliebet|bleibend|bleibende|bleibenden|bleibender|bleibendes|bleibendem|geblieben	
-nähern	-	课程基础词汇	sich nähern 趋近，接近	nähere|näherst|nähert|näherte|nähertest|näherten|nähertet|nähernd|nähernde|nähernden|nähernder|näherndes|näherndem|genähert|genäherte|genäherten|genäherter|genähertes|genähertem	
+nähern	-	课程基础词汇	sich nähern：趋近，接近（+ 第三格）	nähere|näherst|nähert|näherte|nähertest|näherten|nähertet|nähernd|nähernde|nähernden|nähernder|näherndes|näherndem|genähert|genäherte|genäherten|genäherter|genähertes|genähertem	
 richtig	-	课程基础词汇	正确的	richtige|richtigen|richtiger|richtiges|richtigem	
 falsch	-	课程基础词汇	错误的	falsche|falschen|falscher|falsches|falschem	
 wahr	-	课程基础词汇	真的	wahre|wahren|wahrer|wahres|wahrem	
@@ -9130,7 +9130,7 @@ aktivieren	-	计算机技术	激活，启用	aktiviere|aktivierst|aktiviert|akti
 aktualisieren	-	计算机技术	更新	aktualisiere|aktualisierst|aktualisiert|aktualisierest|aktualisieret|aktualisierte|aktualisiertest|aktualisierten|aktualisiertet|aktualisierend|aktualisierende|aktualisierenden|aktualisierender|aktualisierendes|aktualisierendem|aktualisierter|aktualisiertes|aktualisiertem|aktualisier	
 anfordern	-	计算机技术	请求，申请	anfordere|anforderst|anfordert|anforderte|anfordertest|anforderten|anfordertet|fordere an|forderst an|fordert an|forderte an|fordertest an|forderten an|fordertet an|fordern an|anzufordern|anfordernd|anfordernde|anfordernden|anfordernder|anforderndes|anforderndem|angefordert|angeforderte|angeforderten|angeforderter|angefordertes|angefordertem|forder an	
 anmelden	-	课程基础词汇	报名，注册；登录	anmelde|anmeldest|anmeldet|anmeldete|anmeldetest|anmeldeten|anmeldetet|melde an|meldest an|meldet an|meldete an|meldetest an|meldeten an|meldetet an|melden an|anzumelden|anmeldend|anmeldende|anmeldenden|anmeldender|anmeldendes|anmeldendem|angemeldet|angemeldete|angemeldeten|angemeldeter|angemeldetes|angemeldetem	
-anpassen	-	电路理论	使适应，调整；使匹配（阻抗）	anpasse|anpasst|anpassest|anpasset|anpasste|anpasstest|anpassten|anpasstet|passe an|passt an|passest an|passet an|passte an|passtest an|passten an|passtet an|passen an|anzupassen|anpassend|anpassende|anpassenden|anpassender|anpassendes|anpassendem|angepasst|angepasste|angepassten|angepasster|angepasstes|angepasstem|pass an	
+anpassen	-	电路理论	使适应（an），调整；使匹配（阻抗）	anpasse|anpasst|anpassest|anpasset|anpasste|anpasstest|anpassten|anpasstet|passe an|passt an|passest an|passet an|passte an|passtest an|passten an|passtet an|passen an|anzupassen|anpassend|anpassende|anpassenden|anpassender|anpassendes|anpassendem|angepasst|angepasste|angepassten|angepasster|angepasstes|angepasstem|pass an	
 aufheizen	-	物理	加热升温	aufheize|aufheizt|aufheizest|aufheizet|aufheizte|aufheiztest|aufheizten|aufheiztet|heize auf|heizt auf|heizest auf|heizet auf|heizte auf|heiztest auf|heizten auf|heiztet auf|heizen auf|aufzuheizen|aufheizend|aufheizende|aufheizenden|aufheizender|aufheizendes|aufheizendem|aufgeheizt|aufgeheizte|aufgeheizten|aufgeheizter|aufgeheiztes|aufgeheiztem|heiz auf	
 ausrichten	-	物理	对准，使定向排列	ausrichte|ausrichtest|ausrichtet|ausrichtete|ausrichtetest|ausrichteten|ausrichtetet|richte aus|richtest aus|richtet aus|richtete aus|richtetest aus|richteten aus|richtetet aus|richten aus|auszurichten|ausrichtend|ausrichtende|ausrichtenden|ausrichtender|ausrichtendes|ausrichtendem|ausgerichtet|ausgerichtete|ausgerichteten|ausgerichteter|ausgerichtetes|ausgerichtetem	
 automatisieren	-	自动化	使自动化	automatisiere|automatisierst|automatisiert|automatisierest|automatisieret|automatisierte|automatisiertest|automatisierten|automatisiertet|automatisierend|automatisierende|automatisierenden|automatisierender|automatisierendes|automatisierendem|automatisierter|automatisiertes|automatisiertem|automatisier	
@@ -9322,7 +9322,7 @@ ausbreiten	-	物理	sich ausbreiten：传播，扩展	ausbreite|ausbreitest|ausb
 ausdehnen	-	物理	使膨胀；扩展	ausdehne|ausdehnst|ausdehnt|ausdehnest|ausdehnet|ausdehnte|ausdehntest|ausdehnten|ausdehntet|dehne aus|dehnst aus|dehnt aus|dehnest aus|dehnet aus|dehnte aus|dehntest aus|dehnten aus|dehntet aus|dehnen aus|auszudehnen|ausdehnend|ausdehnende|ausdehnenden|ausdehnender|ausdehnendes|ausdehnendem|ausgedehnt|ausgedehnte|ausgedehnten|ausgedehnter|ausgedehntes|ausgedehntem|dehn aus	
 auskoppeln	-	高频技术	耦合输出，引出	auskoppele|auskoppelst|auskoppelt|auskoppelte|auskoppeltest|auskoppelten|auskoppeltet|koppele aus|koppelst aus|koppelt aus|koppelte aus|koppeltest aus|koppelten aus|koppeltet aus|koppeln aus|auszukoppeln|auskoppelnd|auskoppelnde|auskoppelnden|auskoppelnder|auskoppelndes|auskoppelndem|ausgekoppelt|ausgekoppelte|ausgekoppelten|ausgekoppelter|ausgekoppeltes|ausgekoppeltem|koppel aus|auskopple|kopple aus	
 ausüben	-	物理	施加（力、影响）	ausübe|ausübst|ausübt|ausübest|ausübet|ausübte|ausübtest|ausübten|ausübtet|übe aus|übst aus|übt aus|übest aus|übet aus|übte aus|übtest aus|übten aus|übtet aus|üben aus|auszuüben|ausübend|ausübende|ausübenden|ausübender|ausübendes|ausübendem|ausgeübt|ausgeübte|ausgeübten|ausgeübter|ausgeübtes|ausgeübtem|üb aus	
-auswirken	-	学术德语	sich auswirken：产生影响	auswirke|auswirkst|auswirkt|auswirkest|auswirket|auswirkte|auswirktest|auswirkten|auswirktet|wirke aus|wirkst aus|wirkt aus|wirkest aus|wirket aus|wirkte aus|wirktest aus|wirkten aus|wirktet aus|wirken aus|auszuwirken|auswirkend|auswirkende|auswirkenden|auswirkender|auswirkendes|auswirkendem|ausgewirkt|ausgewirkte|ausgewirkten|ausgewirkter|ausgewirktes|ausgewirktem|wirk aus	
+auswirken	-	学术德语	sich auswirken：产生影响（auf）	auswirke|auswirkst|auswirkt|auswirkest|auswirket|auswirkte|auswirktest|auswirkten|auswirktet|wirke aus|wirkst aus|wirkt aus|wirkest aus|wirket aus|wirkte aus|wirktest aus|wirkten aus|wirktet aus|wirken aus|auszuwirken|auswirkend|auswirkende|auswirkenden|auswirkender|auswirkendes|auswirkendem|ausgewirkt|ausgewirkte|ausgewirkten|ausgewirkter|ausgewirktes|ausgewirktem|wirk aus	
 bearbeiten	-	学术德语	处理；完成（题目）；加工	bearbeite|bearbeitest|bearbeitet|bearbeitete|bearbeitetest|bearbeiteten|bearbeitetet|bearbeitend|bearbeitende|bearbeitenden|bearbeitender|bearbeitendes|bearbeitendem|bearbeiteter|bearbeitetes|bearbeitetem	
 behandeln	-	学术德语	处理；讨论，讲授	behandele|behandelst|behandelt|behandelte|behandeltest|behandelten|behandeltet|behandelnd|behandelnde|behandelnden|behandelnder|behandelndes|behandelndem|behandelter|behandeltes|behandeltem|behandel|behandle	
 belegen	-	课程基础词汇	占用；选修（课程）；证实	belege|belegst|belegt|belegest|beleget|belegte|belegtest|belegten|belegtet|belegend|belegende|belegenden|belegender|belegendes|belegendem|belegter|belegtes|belegtem|beleg	
@@ -9330,7 +9330,7 @@ bemerken	-	学术德语	注意到；指出	bemerke|bemerkst|bemerkt|bemerkest|be
 blockieren	-	计算机技术	阻塞；使截止	blockiere|blockierst|blockiert|blockierest|blockieret|blockierte|blockiertest|blockierten|blockiertet|blockierend|blockierende|blockierenden|blockierender|blockierendes|blockierendem|blockierter|blockiertes|blockiertem|blockier	
 differieren	-	学术德语	相差，有差异	differiere|differierst|differiert|differierest|differieret|differierte|differiertest|differierten|differiertet|differierend|differierende|differierenden|differierender|differierendes|differierendem|differierter|differiertes|differiertem|differier	
 einleiten	-	学术德语	引入，导入；启动（过程）	einleite|einleitest|einleitet|einleitete|einleitetest|einleiteten|einleitetet|leite ein|leitest ein|leitet ein|leitete ein|leitetest ein|leiteten ein|leitetet ein|leiten ein|einzuleiten|einleitend|einleitende|einleitenden|einleitender|einleitendes|einleitendem|eingeleitet|eingeleitete|eingeleiteten|eingeleiteter|eingeleitetes|eingeleitetem	
-einwirken	-	物理	作用于	einwirke|einwirkst|einwirkt|einwirkest|einwirket|einwirkte|einwirktest|einwirkten|einwirktet|wirke ein|wirkst ein|wirkt ein|wirkest ein|wirket ein|wirkte ein|wirktest ein|wirkten ein|wirktet ein|wirken ein|einzuwirken|einwirkend|einwirkende|einwirkenden|einwirkender|einwirkendes|einwirkendem|eingewirkt|eingewirkte|eingewirkten|eingewirkter|eingewirktes|eingewirktem|wirk ein	
+einwirken	-	物理	作用于（auf）	einwirke|einwirkst|einwirkt|einwirkest|einwirket|einwirkte|einwirktest|einwirkten|einwirktet|wirke ein|wirkst ein|wirkt ein|wirkest ein|wirket ein|wirkte ein|wirktest ein|wirkten ein|wirktet ein|wirken ein|einzuwirken|einwirkend|einwirkende|einwirkenden|einwirkender|einwirkendes|einwirkendem|eingewirkt|eingewirkte|eingewirkten|eingewirkter|eingewirktes|eingewirktem|wirk ein	
 erzielen	-	学术德语	取得，达到（结果）	erziele|erzielst|erzielt|erzielest|erzielet|erzielte|erzieltest|erzielten|erzieltet|erzielend|erzielende|erzielenden|erzielender|erzielendes|erzielendem|erzielter|erzieltes|erzieltem|erziel	
 fehlen	-	学术德语	缺少，缺失	fehle|fehlst|fehlt|fehlest|fehlet|fehlte|fehltest|fehlten|fehltet|fehlend|fehlende|fehlenden|fehlender|fehlendes|fehlendem|gefehlt|gefehlte|gefehlten|gefehlter|gefehltes|gefehltem|fehl	
 führen	-	学术德语	引导，承载（电流）；führen zu：导致	führe|führst|führt|führest|führet|führte|führtest|führten|führtet|führend|führende|führenden|führender|führendes|führendem|geführt|geführte|geführten|geführter|geführtes|geführtem|führ	
@@ -9382,7 +9382,7 @@ eingreifen	-	控制工程	介入，干预；啮合	eingreife|eingreifst|eingreif
 einschließen	-	学术德语	包围；包含	einschließe|einschließt|einschließest|einschließet|einschloss|einschlossen|einschlosst|einschlösse|einschlössest|einschlössen|einschlösset|schließe ein|schließt ein|schließest ein|schließet ein|schloss ein|schlossen ein|schlosst ein|schlösse ein|schlössest ein|schlössen ein|schlösset ein|schließen ein|einzuschließen|einschließend|einschließende|einschließenden|einschließender|einschließendes|einschließendem|eingeschlossen|eingeschlossene|eingeschlossenen|eingeschlossener|eingeschlossenes|eingeschlossenem|schließ ein|einschlossest|schlossest ein	
 eintreffen	-	学术德语	到达	eintreffe|eintriffst|eintrifft|eintreffest|eintreffet|eintraf|eintrafst|eintrafen|eintraft|einträfe|einträfest|einträfen|einträfet|eintrefft|treffe ein|triffst ein|trifft ein|treffest ein|treffet ein|traf ein|trafst ein|trafen ein|traft ein|träfe ein|träfest ein|träfen ein|träfet ein|treffen ein|trefft ein|einzutreffen|eintreffend|eintreffende|eintreffenden|eintreffender|eintreffendes|eintreffendem|eingetroffen|eingetroffene|eingetroffenen|eingetroffener|eingetroffenes|eingetroffenem|triff ein	
 treffen	-	学术德语	击中，入射到；作出（决定、假设）	treffe|triffst|trifft|treffest|treffet|traf|trafst|trafen|traft|träfe|träfest|träfen|träfet|trefft|treffend|treffende|treffenden|treffender|treffendes|treffendem|getroffen|getroffene|getroffenen|getroffener|getroffenes|getroffenem|triff	
-beitragen	-	学术德语	有助于，作出贡献	beitrage|beiträgst|beiträgt|beitragest|beitraget|beitrug|beitrugst|beitrugen|beitrugt|beitrüge|beitrügest|beitrügen|beitrüget|beitragt|trage bei|trägst bei|trägt bei|tragest bei|traget bei|trug bei|trugst bei|trugen bei|trugt bei|trüge bei|trügest bei|trügen bei|trüget bei|tragen bei|tragt bei|beizutragen|beitragend|beitragende|beitragenden|beitragender|beitragendes|beitragendem|beigetragen|beigetragene|beigetragenen|beigetragener|beigetragenes|beigetragenem|trag bei	
+beitragen	-	学术德语	有助于，作出贡献（zu）	beitrage|beiträgst|beiträgt|beitragest|beitraget|beitrug|beitrugst|beitrugen|beitrugt|beitrüge|beitrügest|beitrügen|beitrüget|beitragt|trage bei|trägst bei|trägt bei|tragest bei|traget bei|trug bei|trugst bei|trugen bei|trugt bei|trüge bei|trügest bei|trügen bei|trüget bei|tragen bei|tragt bei|beizutragen|beitragend|beitragende|beitragenden|beitragender|beitragendes|beitragendem|beigetragen|beigetragene|beigetragenen|beigetragener|beigetragenes|beigetragenem|trag bei	
 befinden	-	学术德语	sich befinden：处于，位于	befinde|befindest|befindet|befand|befandst|befanden|befände|befändest|befänden|befändet|befindend|befindende|befindenden|befindender|befindendes|befindendem|befunden|befundene|befundenen|befundener|befundenes|befundenem|befind|befandet	
 entfallen	-	学术德语	略去，不存在；entfallen auf：分摊到，落在……上	entfalle|entfällst|entfällt|entfallest|entfallet|entfiel|entfielst|entfielen|entfielt|entfiele|entfielest|entfielet|entfallt|entfallend|entfallende|entfallenden|entfallender|entfallendes|entfallendem|entfallene|entfallenen|entfallener|entfallenes|entfallenem|entfall	
 entscheiden	-	学术德语	决定，判定	entscheide|entscheidest|entscheidet|entschied|entschiedst|entschieden|entschiede|entschiedest|entschiedet|entscheidend|entscheidende|entscheidenden|entscheidender|entscheidendes|entscheidendem|entschiedene|entschiedenen|entschiedener|entschiedenes|entschiedenem|entscheid	
@@ -10517,7 +10517,7 @@ radizieren	-	学术德语	开方，求根	radiziere|radizierst|radiziert|radizie
 negieren	-	学术德语	逻辑取反，求否定，取相反数	negiere|negierst|negiert|negierest|negieret|negierte|negiertest|negierten|negiertet|negierend|negierende|negierenden|negierender|negierendes|negierendem|negierter|negiertes|negiertem|negier	
 konjugieren	-	学术德语	取复共轭	konjugiere|konjugierst|konjugiert|konjugierest|konjugieret|konjugierte|konjugiertest|konjugierten|konjugiertet|konjugierend|konjugierende|konjugierenden|konjugierender|konjugierendes|konjugierendem|konjugierter|konjugiertes|konjugiertem|konjugier	
 aufspannen	-	学术德语	张成（空间）	aufspanne|aufspannst|aufspannt|aufspannest|aufspannet|aufspannte|aufspanntest|aufspannten|aufspanntet|spanne auf|spannst auf|spannt auf|spannest auf|spannet auf|spannte auf|spanntest auf|spannten auf|spanntet auf|spannen auf|aufzuspannen|aufspannend|aufspannende|aufspannenden|aufspannender|aufspannendes|aufspannendem|aufgespannt|aufgespannte|aufgespannten|aufgespannter|aufgespanntes|aufgespanntem|spann auf	
-streben	-	学术德语	趋于，趋向	strebe|strebst|strebt|strebest|strebet|strebte|strebtest|strebten|strebtet|strebend|strebende|strebenden|strebender|strebendes|strebendem|gestrebt|gestrebte|gestrebten|gestrebter|gestrebtes|gestrebtem|streb	
+streben	-	学术德语	趋于，趋向（gegen）	strebe|strebst|strebt|strebest|strebet|strebte|strebtest|strebten|strebtet|strebend|strebende|strebenden|strebender|strebendes|strebendem|gestrebt|gestrebte|gestrebten|gestrebter|gestrebtes|gestrebtem|streb	
 überdecken	-	学术德语	覆盖	überdecke|überdeckst|überdeckt|überdeckest|überdecket|überdeckte|überdecktest|überdeckten|überdecktet|überdeckend|überdeckende|überdeckenden|überdeckender|überdeckendes|überdeckendem|überdeckter|überdecktes|überdecktem|überdeck	
 fallen	-	学术德语	下降，递减；落入	falle|fällst|fällt|fallest|fallet|fiel|fielst|fielen|fielt|fiele|fielest|fielet|fallt|fallend|fallende|fallenden|fallender|fallendes|fallendem|gefallen|gefallene|gefallenen|gefallener|gefallenes|gefallenem|fall	
 schwanken	-	学术德语	波动，起伏变化	schwanke|schwankst|schwankt|schwankest|schwanket|schwankte|schwanktest|schwankten|schwanktet|schwankend|schwankende|schwankenden|schwankender|schwankendes|schwankendem|geschwankt|geschwankte|geschwankten|geschwankter|geschwanktes|geschwanktem|schwank	
@@ -10534,10 +10534,10 @@ beibehalten	-	学术德语	保持不变，保留	beibehalte|beibehältst|beibeh�
 verbieten	-	学术德语	禁止，不允许	verbiete|verbietest|verbietet|verbot|verbotst|verboten|verböte|verbötest|verböten|verbötet|verbietend|verbietende|verbietenden|verbietender|verbietendes|verbietendem|verbotene|verbotenen|verbotener|verbotenes|verbotenem|verbiet|verbotet	
 dominieren	-	学术德语	占主导地位，起支配作用	dominiere|dominierst|dominiert|dominierest|dominieret|dominierte|dominiertest|dominierten|dominiertet|dominierend|dominierende|dominierenden|dominierender|dominierendes|dominierendem|dominierter|dominiertes|dominiertem|dominier	
 lassen	-	学术德语	让，使；sich … lassen：可以被……	lasse|lässt|lassest|lasset|ließ|ließen|ließt|ließe|ließest|ließet|lasst|lassend|lassende|lassenden|lassender|lassendes|lassendem|gelassen|gelassene|gelassenen|gelassener|gelassenes|gelassenem|lass	
-dienen	-	学术德语	用作，用于	diene|dienst|dient|dienest|dienet|diente|dientest|dienten|dientet|dienend|dienende|dienenden|dienender|dienendes|dienendem|gedient|gediente|gedienten|gedienter|gedientes|gedientem|dien	
+dienen	-	学术德语	用作（als），用于（zu）	diene|dienst|dient|dienest|dienet|diente|dientest|dienten|dientet|dienend|dienende|dienenden|dienender|dienendes|dienendem|gedient|gediente|gedienten|gedienter|gedientes|gedientem|dien	
 erfolgen	-	学术德语	进行，发生	erfolge|erfolgst|erfolgt|erfolgest|erfolget|erfolgte|erfolgtest|erfolgten|erfolgtet|erfolgend|erfolgende|erfolgenden|erfolgender|erfolgendes|erfolgendem|erfolgter|erfolgtes|erfolgtem|erfolg	
 vornehmen	-	学术德语	进行，实施	vornehme|vornimmst|vornimmt|vornehmest|vornehmet|vornahm|vornahmst|vornahmen|vornahmt|vornähme|vornähmest|vornähmen|vornähmet|vornehmt|nehme vor|nimmst vor|nimmt vor|nehmest vor|nehmet vor|nahm vor|nahmst vor|nahmen vor|nahmt vor|nähme vor|nähmest vor|nähmen vor|nähmet vor|nehmen vor|nehmt vor|vorzunehmen|vornehmend|vornehmende|vornehmenden|vornehmender|vornehmendes|vornehmendem|vorgenommen|vorgenommene|vorgenommenen|vorgenommener|vorgenommenes|vorgenommenem|nimm vor	
-ausgehen	-	学术德语	从……出发；假定	ausgehe|ausgehst|ausgeht|ausgehest|ausgehet|ausging|ausgingst|ausgingen|ausgingt|ausginge|ausgingest|ausginget|gehe aus|gehst aus|geht aus|gehest aus|gehet aus|ging aus|gingst aus|gingen aus|gingt aus|ginge aus|gingest aus|ginget aus|gehen aus|auszugehen|ausgehend|ausgehende|ausgehenden|ausgehender|ausgehendes|ausgehendem|ausgegangen|ausgegangene|ausgegangenen|ausgegangener|ausgegangenes|ausgegangenem|geh aus	
+ausgehen	-	学术德语	从……出发；假定（von）	ausgehe|ausgehst|ausgeht|ausgehest|ausgehet|ausging|ausgingst|ausgingen|ausgingt|ausginge|ausgingest|ausginget|gehe aus|gehst aus|geht aus|gehest aus|gehet aus|ging aus|gingst aus|gingen aus|gingt aus|ginge aus|gingest aus|ginget aus|gehen aus|auszugehen|ausgehend|ausgehende|ausgehenden|ausgehender|ausgehendes|ausgehendem|ausgegangen|ausgegangene|ausgegangenen|ausgegangener|ausgegangenes|ausgegangenem|geh aus	
 bereitstellen	-	学术德语	提供，备好	bereitstelle|bereitstellst|bereitstellt|bereitstellest|bereitstellet|bereitstellte|bereitstelltest|bereitstellten|bereitstelltet|stelle bereit|stellst bereit|stellt bereit|stellest bereit|stellet bereit|stellte bereit|stelltest bereit|stellten bereit|stelltet bereit|stellen bereit|bereitzustellen|bereitstellend|bereitstellende|bereitstellenden|bereitstellender|bereitstellendes|bereitstellendem|bereitgestellt|bereitgestellte|bereitgestellten|bereitgestellter|bereitgestelltes|bereitgestelltem|stell bereit	
 gehorchen	-	学术德语	服从，遵守（定律）	gehorche|gehorchst|gehorcht|gehorchest|gehorchet|gehorchte|gehorchtest|gehorchten|gehorchtet|gehorchend|gehorchende|gehorchenden|gehorchender|gehorchendes|gehorchendem|gehorchter|gehorchtes|gehorchtem|gehorch	
 unterliegen	-	学术德语	受……支配，受……约束（接第三格）	unterliege|unterliegst|unterliegt|unterliegest|unterlieget|unterlag|unterlagst|unterlagen|unterlagt|unterläge|unterlägest|unterlägen|unterläget|unterliegend|unterliegende|unterliegenden|unterliegender|unterliegendes|unterliegendem|unterlegen|unterlegene|unterlegenen|unterlegener|unterlegenes|unterlegenem|unterlieg	
@@ -14040,7 +14040,7 @@ einlöten	-	微电子	焊入	einlöte|einlötest|einlötet|einlötete|einlötete
 einrichten	-	课程与技术	设置，建立，布置	einrichte|einrichtest|einrichtet|einrichtete|einrichtetest|einrichteten|einrichtetet|richte ein|richtest ein|richtet ein|richtete ein|richtetest ein|richteten ein|richtetet ein|richten ein|einzurichten|einrichtend|einrichtende|einrichtenden|einrichtender|einrichtendes|einrichtendem|eingerichtet|eingerichtete|eingerichteten|eingerichteter|eingerichtetes|eingerichtetem	
 einschieben	-	数字技术	插入，移入	einschiebe|einschiebst|einschiebt|einschiebest|einschiebet|einschob|einschobst|einschoben|einschobt|einschöbe|einschöbest|einschöben|einschöbet|schiebe ein|schiebst ein|schiebt ein|schiebest ein|schiebet ein|schob ein|schobst ein|schoben ein|schobt ein|schöbe ein|schöbest ein|schöben ein|schöbet ein|schieben ein|schieb ein|einzuschieben|einschiebend|einschiebende|einschiebenden|einschiebender|einschiebendes|einschiebendem|eingeschoben|eingeschobene|eingeschobenen|eingeschobener|eingeschobenes|eingeschobenem	
 einspritzen	-	物理	喷入，注入	einspritze|einspritzt|einspritzest|einspritzet|einspritzte|einspritztest|einspritzten|einspritztet|spritze ein|spritzt ein|spritzest ein|spritzet ein|spritzte ein|spritztest ein|spritzten ein|spritztet ein|spritzen ein|spritz ein|einzuspritzen|einspritzend|einspritzende|einspritzenden|einspritzender|einspritzendes|einspritzendem|eingespritzt|eingespritzte|eingespritzten|eingespritzter|eingespritztes|eingespritztem	
-einteilen	-	学术德语	划分，分类	einteile|einteilst|einteilt|einteilest|einteilet|einteilte|einteiltest|einteilten|einteiltet|teile ein|teilst ein|teilt ein|teilest ein|teilet ein|teilte ein|teiltest ein|teilten ein|teiltet ein|teilen ein|teil ein|einzuteilen|einteilend|einteilende|einteilenden|einteilender|einteilendes|einteilendem|eingeteilt|eingeteilte|eingeteilten|eingeteilter|eingeteiltes|eingeteiltem	
+einteilen	-	学术德语	划分，分类（in）	einteile|einteilst|einteilt|einteilest|einteilet|einteilte|einteiltest|einteilten|einteiltet|teile ein|teilst ein|teilt ein|teilest ein|teilet ein|teilte ein|teiltest ein|teilten ein|teiltet ein|teilen ein|teil ein|einzuteilen|einteilend|einteilende|einteilenden|einteilender|einteilendes|einteilendem|eingeteilt|eingeteilte|eingeteilten|eingeteilter|eingeteiltes|eingeteiltem	
 entgegenwirken	-	学术德语	抵消，对抗（+ 第三格）	entgegenwirke|entgegenwirkst|entgegenwirkt|entgegenwirkest|entgegenwirket|entgegenwirkte|entgegenwirktest|entgegenwirkten|entgegenwirktet|wirke entgegen|wirkst entgegen|wirkt entgegen|wirkest entgegen|wirket entgegen|wirkte entgegen|wirktest entgegen|wirkten entgegen|wirktet entgegen|wirken entgegen|wirk entgegen|entgegenzuwirken|entgegenwirkend|entgegenwirkende|entgegenwirkenden|entgegenwirkender|entgegenwirkendes|entgegenwirkendem|entgegengewirkt|entgegengewirkte|entgegengewirkten|entgegengewirkter|entgegengewirktes|entgegengewirktem	
 entleeren	-	物理	清空，排空	entleere|entleerst|entleert|entleerest|entleeret|entleerte|entleertest|entleerten|entleertet|entleer|entleerend|entleerende|entleerenden|entleerender|entleerendes|entleerendem|entleerter|entleertes|entleertem	
 fixieren	-	课程与技术	固定，确定下来	fixiere|fixierst|fixiert|fixierest|fixieret|fixierte|fixiertest|fixierten|fixiertet|fixierend|fixierende|fixierenden|fixierender|fixierendes|fixierendem|fixierter|fixiertes|fixiertem	
@@ -15326,3 +15326,372 @@ schlecht	-	学术德语	差的，不好的	schlechte|schlechten|schlechter|schle
 ja	-	学术德语	是；（语气词）毕竟		
 nein	-	学术德语	不，不是		
 bitte	-	学术德语	请		
+isomorph	-	数学	同构的（zu）	isomorphe|isomorphen|isomorpher|isomorphes|isomorphem	
+fähig	-	学术德语	有能力的（zu 能够……）	fähige|fähigen|fähiger|fähiges|fähigem|fähigere|fähigeren|fähigerer|fähigeres|fähigerem|fähigste|fähigsten|fähigster|fähigstes|fähigstem	
+bereit	-	学术德语	准备好的；愿意的	bereite|bereiten|bereiter|bereites|bereitem	
+angewiesen	-	学术德语	依赖于，离不开（auf）	angewiesene|angewiesenen|angewiesener|angewiesenes|angewiesenem	
+maßgebend	-	学术德语	起决定作用的	maßgebende|maßgebenden|maßgebender|maßgebendes|maßgebendem	
+tiefgreifend	-	学术德语	深刻的，根本性的	tiefgreifende|tiefgreifenden|tiefgreifender|tiefgreifendes|tiefgreifendem	
+weitreichend	-	学术德语	影响深远的	weitreichende|weitreichenden|weitreichender|weitreichendes|weitreichendem	
+weitgehend	-	学术德语	很大程度上（的）	weitgehende|weitgehenden|weitgehender|weitgehendes|weitgehendem	
+lückenlos	-	学术德语	没有缺漏的，完整的	lückenlose|lückenlosen|lückenloser|lückenloses|lückenlosem	
+unzureichend	-	学术德语	不充分的，不够的	unzureichende|unzureichenden|unzureichender|unzureichendes|unzureichendem	
+mangelhaft	-	学术德语	有缺陷的；（成绩）不及格	mangelhafte|mangelhaften|mangelhafter|mangelhaftes|mangelhaftem	
+ungenügend	-	学术德语	不足的；（成绩）不及格	ungenügende|ungenügenden|ungenügender|ungenügendes|ungenügendem	
+befriedigend	-	学术德语	令人满意的；（成绩）中等	befriedigende|befriedigenden|befriedigender|befriedigendes|befriedigendem	
+hervorragend	-	学术德语	出色的	hervorragende|hervorragenden|hervorragender|hervorragendes|hervorragendem	
+rechtzeitig	-	学术德语	及时的	rechtzeitige|rechtzeitigen|rechtzeitiger|rechtzeitiges|rechtzeitigem	
+verspätet	-	学术德语	迟到的，延误的	verspätete|verspäteten|verspäteter|verspätetes|verspätetem	
+fristgerecht	-	学术德语	按期的	fristgerechte|fristgerechten|fristgerechter|fristgerechtes|fristgerechtem	
+nachträglich	-	学术德语	事后的，后来补的	nachträgliche|nachträglichen|nachträglicher|nachträgliches|nachträglichem	
+vorzeitig	-	学术德语	提前的	vorzeitige|vorzeitigen|vorzeitiger|vorzeitiges|vorzeitigem	
+dauernd	-	学术德语	持续的，不断的	dauernde|dauernden|dauernder|dauerndes|dauerndem	
+ständig	-	学术德语	持续的，经常的	ständige|ständigen|ständiger|ständiges|ständigem	
+durchgehend	-	学术德语	连续不断的，贯穿的	durchgehende|durchgehenden|durchgehender|durchgehendes|durchgehendem	
+lückenhaft	-	学术德语	有缺漏的，不完整的	lückenhafte|lückenhaften|lückenhafter|lückenhaftes|lückenhaftem	
+mehrmalig	-	学术德语	多次的	mehrmalige|mehrmaligen|mehrmaliger|mehrmaliges|mehrmaligem	
+reibungslos	-	工程力学	无摩擦的；顺利的	reibungslose|reibungslosen|reibungsloser|reibungsloses|reibungslosem	
+realistisch	-	学术德语	符合实际的	realistische|realistischen|realistischer|realistisches|realistischem|realistischere|realistischeren|realistischerer|realistischeres|realistischerem|realistischeste|realistischesten|realistischester|realistischestes|realistischestem	
+zeichnerisch	-	学术德语	作图的，用图解法的	zeichnerische|zeichnerischen|zeichnerischer|zeichnerisches|zeichnerischem	
+schriftlich	-	学术德语	书面的，笔试的	schriftliche|schriftlichen|schriftlicher|schriftliches|schriftlichem	
+mündlich	-	学术德语	口头的，口试的	mündliche|mündlichen|mündlicher|mündliches|mündlichem	
+tabellarisch	-	学术德语	用表格形式的	tabellarische|tabellarischen|tabellarischer|tabellarisches|tabellarischem	
+intuitiv	-	学术德语	直觉的，直观的	intuitive|intuitiven|intuitiver|intuitives|intuitivem|intuitivere|intuitiveren|intuitiverer|intuitiveres|intuitiverem|intuitivste|intuitivsten|intuitivster|intuitivstes|intuitivstem	
+präzise	-	学术德语	精确的，准确的	präzisen|präziser|präzises|präzisem|präzisere|präziseren|präziserer|präziseres|präziserem|präziseste|präzisesten|präzisester|präzisestes|präzisestem	
+unpräzise	-	学术德语	不精确的	unpräzisen|unpräziser|unpräzises|unpräzisem	
+grob	-	学术德语	粗略的；粗的	grobe|groben|grober|grobes|grobem|gröber|gröbere|gröberen|gröberer|gröberes|gröberem|gröbste|gröbsten|gröbster|gröbstes|gröbstem	
+fein	-	学术德语	细的，精细的	feine|feinen|feiner|feines|feinem|feinere|feineren|feinerer|feineres|feinerem|feinste|feinsten|feinster|feinstes|feinstem	
+detailliert	-	学术德语	详细的	detaillierte|detaillierten|detaillierter|detailliertes|detailliertem|detailliertere|detaillierteren|detaillierterer|detaillierteres|detaillierterem|detaillierteste|detailliertesten|detailliertester|detailliertestes|detailliertestem	
+zweideutig	-	学术德语	有歧义的	zweideutige|zweideutigen|zweideutiger|zweideutiges|zweideutigem	
+missverständlich	-	学术德语	容易误解的	missverständliche|missverständlichen|missverständlicher|missverständliches|missverständlichem	
+unverständlich	-	学术德语	难以理解的	unverständliche|unverständlichen|unverständlicher|unverständliches|unverständlichem	
+zeitaufwendig	-	学术德语	费时的	zeitaufwendige|zeitaufwendigen|zeitaufwendiger|zeitaufwendiges|zeitaufwendigem|zeitaufwendigere|zeitaufwendigeren|zeitaufwendigerer|zeitaufwendigeres|zeitaufwendigerem|zeitaufwendigste|zeitaufwendigsten|zeitaufwendigster|zeitaufwendigstes|zeitaufwendigstem	
+speicherintensiv	-	计算机技术	占用大量内存的	speicherintensive|speicherintensiven|speicherintensiver|speicherintensives|speicherintensivem	
+echt	-	数学	真的（echte Teilmenge：真子集）	echte|echten|echter|echtes|echtem	
+unecht	-	数学	假的（unechter Bruch：假分数）	unechte|unechten|unechter|unechtes|unechtem	
+tensoriell	-	数学	张量的	tensorielle|tensoriellen|tensorieller|tensorielles|tensoriellem	
+quartisch	-	数学	四次的	quartische|quartischen|quartischer|quartisches|quartischem	
+biquadratisch	-	数学	双二次的，只含偶次项的四次（方程）	biquadratische|biquadratischen|biquadratischer|biquadratisches|biquadratischem	
+zylinderförmig	-	数学	圆柱形的	zylinderförmige|zylinderförmigen|zylinderförmiger|zylinderförmiges|zylinderförmigem	
+kegelförmig	-	数学	圆锥形的	kegelförmige|kegelförmigen|kegelförmiger|kegelförmiges|kegelförmigem	
+würfelförmig	-	数学	立方体形的	würfelförmige|würfelförmigen|würfelförmiger|würfelförmiges|würfelförmigem	
+quaderförmig	-	数学	长方体形的	quaderförmige|quaderförmigen|quaderförmiger|quaderförmiges|quaderförmigem	
+plattenförmig	-	电磁场	平板形的	plattenförmige|plattenförmigen|plattenförmiger|plattenförmiges|plattenförmigem	
+sternförmig	-	电路理论	星形的	sternförmige|sternförmigen|sternförmiger|sternförmiges|sternförmigem	
+stufenförmig	-	信号处理	阶梯形的	stufenförmige|stufenförmigen|stufenförmiger|stufenförmiges|stufenförmigem	
+rampenförmig	-	信号处理	斜坡形的	rampenförmige|rampenförmigen|rampenförmiger|rampenförmiges|rampenförmigem	
+schraubenförmig	-	数学	螺旋形的	schraubenförmige|schraubenförmigen|schraubenförmiger|schraubenförmiges|schraubenförmigem	
+punktförmig	-	电磁场	点状的	punktförmige|punktförmigen|punktförmiger|punktförmiges|punktförmigem	
+linienförmig	-	电磁场	线状的	linienförmige|linienförmigen|linienförmiger|linienförmiges|linienförmigem	
+Aufenthaltswahrscheinlichkeitsdichte	Aufenthaltswahrscheinlichkeitsdichten	量子力学	（粒子的）位置概率密度		die
+Wahrscheinlichkeitsamplitude	Wahrscheinlichkeitsamplituden	量子力学	概率幅		die
+Wahrscheinlichkeitsstrom	Wahrscheinlichkeitsströme	量子力学	概率流	Wahrscheinlichkeitsstroms|Wahrscheinlichkeitsstromes|Wahrscheinlichkeitsströmen	der
+Wahrscheinlichkeitsstromdichte	Wahrscheinlichkeitsstromdichten	量子力学	概率流密度		die
+Normierungsbedingung	Normierungsbedingungen	量子力学	归一化条件		die
+Normierungskonstante	Normierungskonstanten	量子力学	归一化常数		die
+Leiteroperator	Leiteroperatoren	量子力学	阶梯算符，升降算符	Leiteroperators	der
+Erzeugungsoperator	Erzeugungsoperatoren	量子力学	产生算符	Erzeugungsoperators	der
+Vernichtungsoperator	Vernichtungsoperatoren	量子力学	湮灭算符	Vernichtungsoperators	der
+Dichteoperator	Dichteoperatoren	量子力学	密度算符	Dichteoperators	der
+Anregungszustand	Anregungszustände	量子力学	激发态	Anregungszustandes|Anregungszustands|Anregungszuständen	der
+Entartungsgrad	Entartungsgrade	量子力学	简并度	Entartungsgrads|Entartungsgrades|Entartungsgraden	der
+Potentialwall	Potentialwälle	量子力学	势垒	Potentialwalles|Potentialwalls|Potentialwällen|Potenzialwall|Potenzialwalls|Potenzialwälle|Potenzialwällen	der
+Potentialkasten	Potentialkästen	量子力学	势箱，无限深势阱	Potentialkastens|Potenzialkasten|Potenzialkastens|Potenzialkästen	der
+Tunnelbarriere	Tunnelbarrieren	量子力学	隧穿势垒		die
+Unschärfe	Unschärfen	量子力学	不确定度；（图像）模糊		die
+Messprozess	Messprozesse	量子力学	测量过程	Messprozesses|Messprozessen	der
+Kollaps	Kollapse	量子力学	（波函数）坍缩	Kollapses|Kollapsen	der
+Zustandsfunktion	Zustandsfunktionen	量子力学	态函数；（热力学）状态函数		die
+Spinzustand	Spinzustände	量子力学	自旋态	Spinzustandes|Spinzustands|Spinzuständen	der
+Gesamtdrehimpuls	Gesamtdrehimpulse	量子力学	总角动量	Gesamtdrehimpulses|Gesamtdrehimpulsen	der
+Magnetquantenzahl	Magnetquantenzahlen	量子力学	磁量子数		die
+Elektronenschale	Elektronenschalen	物理	电子壳层		die
+Kernladung	Kernladungen	物理	核电荷		die
+Ausschließungsprinzip	Ausschließungsprinzipien	量子力学	不相容原理	Ausschließungsprinzipe|Ausschließungsprinzips|Ausschließungsprinzipen	das
+Wellenzahlvektor	Wellenzahlvektoren	量子力学	波矢	Wellenzahlvektors	der
+Fermion	Fermionen	量子力学	费米子，自旋为半整数	Fermions	das
+Boson	Bosonen	量子力学	玻色子，自旋为整数	Bosons	das
+Bose-Einstein-Verteilung	Bose-Einstein-Verteilungen	量子力学	玻色-爱因斯坦分布		die
+Maxwell-Boltzmann-Verteilung	Maxwell-Boltzmann-Verteilungen	物理	麦克斯韦-玻尔兹曼分布		die
+Besetzungszahl	Besetzungszahlen	量子力学	占据数		die
+Übergangsrate	Übergangsraten	量子力学	跃迁速率		die
+Störungsrechnung	Störungsrechnungen	量子力学	微扰计算，微扰论		die
+Störoperator	Störoperatoren	量子力学	微扰算符	Störoperators	der
+Näherungsverfahren	Näherungsverfahren	数值数学	近似方法	Näherungsverfahrens	das
+Variationsverfahren	Variationsverfahren	量子力学	变分法	Variationsverfahrens	das
+Absorptionslinie	Absorptionslinien	光子学	吸收谱线		die
+Emissionslinie	Emissionslinien	光子学	发射谱线		die
+Blochwelle	Blochwellen	固体物理	布洛赫波	Bloch-Welle|Bloch-Wellen	die
+Quasiimpuls	Quasiimpulse	固体物理	准动量，晶体动量	Quasiimpulses|Quasiimpulsen	der
+Quanteninterferenz	Quanteninterferenzen	量子力学	量子干涉		die
+Quantenalgorithmus	Quantenalgorithmen	量子力学	量子算法		der
+Quantisierungsbedingung	Quantisierungsbedingungen	量子力学	量子化条件		die
+Randwert	Randwerte	分析	边界值	Randwertes|Randwerts|Randwerten	der
+Teilchendichte	Teilchendichten	物理	粒子数密度		die
+Streuzustand	Streuzustände	量子力学	散射态	Streuzustandes|Streuzustands|Streuzuständen	der
+Streuquerschnitt	Streuquerschnitte	物理	散射截面	Streuquerschnittes|Streuquerschnitts|Streuquerschnitten	der
+Transmissionskoeffizient	Transmissionskoeffizienten	量子力学	透射系数		der
+Transmissionswahrscheinlichkeit	Transmissionswahrscheinlichkeiten	量子力学	透射概率		die
+Reflexionswahrscheinlichkeit	Reflexionswahrscheinlichkeiten	量子力学	反射概率		die
+Anfangsnäherung	Anfangsnäherungen	数值数学	初始近似值		die
+Iterationsmatrix	Iterationsmatrizen	数值数学	迭代矩阵	Iterationsmatrizes|Iterationsmatrices	die
+Iterationszahl	Iterationszahlen	数值数学	迭代次数		die
+Kontraktionskonstante	Kontraktionskonstanten	数值数学	压缩常数		die
+Nullstellenverfahren	Nullstellenverfahren	数值数学	求根方法	Nullstellenverfahrens	das
+Konvergenzrate	Konvergenzraten	数值数学	收敛速率		die
+Konvergenzanalyse	Konvergenzanalysen	数值数学	收敛性分析		die
+Konsistenzordnung	Konsistenzordnungen	数值数学	相容阶		die
+Stabilitätsfunktion	Stabilitätsfunktionen	数值数学	稳定函数		die
+Stabilitätsbereich	Stabilitätsbereiche	数值数学	稳定区域	Stabilitätsbereichs|Stabilitätsbereichen	der
+Diskretisierungsschritt	Diskretisierungsschritte	数值数学	离散化步骤	Diskretisierungsschritts|Diskretisierungsschrittes|Diskretisierungsschritten	der
+Abschneidefehler	Abschneidefehler	数值数学	截断误差	Abschneidefehlers|Abschneidefehlern	der
+Rundungsfehleranalyse	Rundungsfehleranalysen	数值数学	舍入误差分析		die
+Maschinenzahl	Maschinenzahlen	数值数学	机器数，计算机可精确表示的数		die
+Stellenauslöschung	Stellenauslöschungen	数值数学	有效位相消，两个相近数相减时丢失有效数字		die
+Konditionierung	Konditionierungen	数值数学	条件，问题对输入误差的敏感程度		die
+Vorkonditionierung	Vorkonditionierungen	数值数学	预处理		die
+Residuenvektor	Residuenvektoren	数值数学	残差向量	Residuenvektors	der
+Interpolationsfehler	Interpolationsfehler	数值数学	插值误差	Interpolationsfehlers|Interpolationsfehlern	der
+Interpolationsaufgabe	Interpolationsaufgaben	数值数学	插值问题		die
+Splinefunktion	Splinefunktionen	数值数学	样条函数		die
+Quadraturgewicht	Quadraturgewichte	数值数学	求积权重	Quadraturgewichtes|Quadraturgewichts|Quadraturgewichten	das
+Ausgleichsproblem	Ausgleichsprobleme	数值数学	最小二乘拟合问题	Ausgleichsproblems|Ausgleichsproblemen	das
+Pivotsuche	Pivotsuchen	数值数学	选主元		die
+Spaltenpivotsuche	Spaltenpivotsuchen	数值数学	列主元选取		die
+Jacobi-Verfahren	Jacobi-Verfahren	数值数学	雅可比迭代法	Jacobi-Verfahrens|Jacobiverfahren|Jacobiverfahrens	das
+Gauß-Seidel-Verfahren	Gauß-Seidel-Verfahren	数值数学	高斯-赛德尔迭代法	Gauß-Seidel-Verfahrens	das
+Relaxationsverfahren	Relaxationsverfahren	数值数学	松弛法	Relaxationsverfahrens	das
+Relaxationsparameter	Relaxationsparameter	数值数学	松弛参数	Relaxationsparameters|Relaxationsparametern	der
+Relaxationsfaktor	Relaxationsfaktoren	数值数学	松弛因子	Relaxationsfaktors	der
+Krylov-Unterraum	Krylov-Unterräume	数值数学	克雷洛夫子空间	Krylov-Unterraums|Krylov-Unterraumes|Krylov-Unterräumen|Krylow-Unterraum|Krylov-Raum	der
+Eigenwertverfahren	Eigenwertverfahren	数值数学	特征值算法	Eigenwertverfahrens	das
+Finite-Differenzen-Verfahren	Finite-Differenzen-Verfahren	数值数学	有限差分法	Finite-Differenzen-Verfahrens	das
+Gitterweite	Gitterweiten	数值数学	网格间距		die
+Maschenweite	Maschenweiten	数值数学	网格尺寸		die
+Vernetzung	Vernetzungen	数值数学	网格划分；联网；（材料）交联		die
+Knotenvariable	Knotenvariablen	数值数学	节点变量		die
+Steifigkeitsmatrix	Steifigkeitsmatrizen	数值数学	刚度矩阵	Steifigkeitsmatrizes|Steifigkeitsmatrices	die
+Massenmatrix	Massenmatrizen	数值数学	质量矩阵	Massenmatrizes|Massenmatrices	die
+Vorwärtsdifferenz	Vorwärtsdifferenzen	数值数学	向前差分		die
+Rückwärtsdifferenz	Rückwärtsdifferenzen	数值数学	向后差分		die
+Zeitschritt	Zeitschritte	数值数学	时间步	Zeitschritts|Zeitschrittes|Zeitschritten	der
+Zeitschrittweite	Zeitschrittweiten	数值数学	时间步长		die
+Fehlerordnung	Fehlerordnungen	数值数学	误差阶		die
+Rechengenauigkeit	Rechengenauigkeiten	数值数学	计算精度		die
+Abstiegsverfahren	Abstiegsverfahren	数值数学	下降法	Abstiegsverfahrens	das
+Straffunktion	Straffunktionen	数值数学	罚函数		die
+Sattelpunktproblem	Sattelpunktprobleme	数值数学	鞍点问题	Sattelpunktproblems|Sattelpunktproblemen	das
+Dualproblem	Dualprobleme	数值数学	对偶问题	Dualproblems|Dualproblemen	das
+Dualitätslücke	Dualitätslücken	数值数学	对偶间隙		die
+Bandmatrix	Bandmatrizen	线性代数	带状矩阵	Bandmatrizes|Bandmatrices	die
+Tridiagonalmatrix	Tridiagonalmatrizen	线性代数	三对角矩阵	Tridiagonalmatrizes|Tridiagonalmatrices	die
+Merkmalsauswahl	Merkmalsauswahlen	机器学习	特征选择		die
+Merkmalsreduktion	Merkmalsreduktionen	机器学习	特征降维		die
+Stützvektormaschine	Stützvektormaschinen	机器学习	支持向量机（SVM）		die
+Trennebene	Trennebenen	机器学习	分隔平面		die
+Regressionsmodell	Regressionsmodelle	机器学习	回归模型	Regressionsmodells|Regressionsmodellen	das
+Datenaufbereitung	Datenaufbereitungen	机器学习	数据整理		die
+Datenvorverarbeitung	Datenvorverarbeitungen	机器学习	数据预处理		die
+Datenerweiterung	Datenerweiterungen	机器学习	数据增强		die
+Datenaugmentierung	Datenaugmentierungen	机器学习	数据增强		die
+Datenreihe	Datenreihen	测量技术	数据序列		die
+Zielgröße	Zielgrößen	机器学习	目标量		die
+Zielwert	Zielwerte	机器学习	目标值	Zielwertes|Zielwerts|Zielwerten	der
+Zielvariable	Zielvariablen	机器学习	目标变量		die
+Vorhersagefehler	Vorhersagefehler	机器学习	预测误差	Vorhersagefehlers|Vorhersagefehlern	der
+Vorhersagewert	Vorhersagewerte	机器学习	预测值	Vorhersagewertes|Vorhersagewerts|Vorhersagewerten	der
+Prognose	Prognosen	概率论	预测		die
+Klassenzugehörigkeit	Klassenzugehörigkeiten	机器学习	所属类别		die
+Klassenlabel	Klassenlabels	机器学习	类别标签		das
+Klassifikationsfehler	Klassifikationsfehler	机器学习	分类错误，分类误差	Klassifikationsfehlers|Klassifikationsfehlern	der
+Klassifizierer	Klassifizierer	机器学习	分类器	Klassifizierers|Klassifizierern	der
+Fehlklassifikation	Fehlklassifikationen	机器学习	错误分类		die
+Fehlklassifikationsrate	Fehlklassifikationsraten	机器学习	错误分类率		die
+Falsch-Positiv-Rate	Falsch-Positiv-Raten	机器学习	假阳性率		die
+Spezifität	Spezifitäten	概率论	特异度，真阴性率		die
+Modellkomplexität	-	机器学习	模型复杂度		die
+Modellauswahl	Modellauswahlen	机器学习	模型选择		die
+Modellparameter	Modellparameter	机器学习	模型参数	Modellparameters|Modellparametern	der
+Verzerrungs-Varianz-Dilemma	Verzerrungs-Varianz-Dilemmata	机器学习	偏差-方差权衡	Verzerrungs-Varianz-Dilemmas	das
+Neuronenschicht	Neuronenschichten	机器学习	神经元层		die
+Mehrschichtperzeptron	Mehrschichtperzeptronen	机器学习	多层感知机（MLP）	Mehrschichtperzeptrons	das
+Netztiefe	Netztiefen	机器学习	网络深度，层数		die
+Faltungsmatrix	Faltungsmatrizen	机器学习	卷积矩阵，卷积核	Faltungsmatrizes|Faltungsmatrices	die
+Merkmalskarte	Merkmalskarten	机器学习	特征图		die
+Schrittlänge	Schrittlängen	机器学习	步幅（卷积）		die
+Normalisierungsschicht	Normalisierungsschichten	机器学习	归一化层		die
+Aufmerksamkeit	Aufmerksamkeiten	机器学习	注意力；注意		die
+Einbettungsvektor	Einbettungsvektoren	机器学习	嵌入向量	Einbettungsvektors	der
+Textverarbeitung	Textverarbeitungen	计算机技术	文字处理		die
+Bildklassifikation	Bildklassifikationen	机器学习	图像分类		die
+Transferlernen	-	机器学习	迁移学习	Transferlernens	das
+Trainingslauf	Trainingsläufe	机器学习	一次训练	Trainingslaufs|Trainingslaufes|Trainingsläufen	der
+Trainingszeit	Trainingszeiten	机器学习	训练时间		die
+Generalisierungsfähigkeit	Generalisierungsfähigkeiten	机器学习	泛化能力		die
+Testfehler	Testfehler	机器学习	测试误差	Testfehlers|Testfehlern	der
+Momentterm	Momentterme	机器学习	动量项	Momentterms|Momenttermen	der
+Lernregel	Lernregeln	机器学习	学习规则		die
+Wertfunktion	Wertfunktionen	机器学习	价值函数		die
+Zustandsübergangswahrscheinlichkeit	Zustandsübergangswahrscheinlichkeiten	概率论	状态转移概率		die
+Entscheidungsprozess	Entscheidungsprozesse	机器学习	决策过程	Entscheidungsprozesses|Entscheidungsprozessen	der
+Informationsgewinn	Informationsgewinne	机器学习	信息增益	Informationsgewinnes|Informationsgewinns|Informationsgewinnen	der
+Wahrscheinlichkeitsmodell	Wahrscheinlichkeitsmodelle	概率论	概率模型	Wahrscheinlichkeitsmodells|Wahrscheinlichkeitsmodellen	das
+Bayes-Klassifikator	Bayes-Klassifikatoren	机器学习	贝叶斯分类器	Bayes-Klassifikators	der
+Randwahrscheinlichkeit	Randwahrscheinlichkeiten	概率论	边缘概率		die
+Beantwortung	Beantwortungen	学术德语	回答，解答		die
+Bemessung	Bemessungen	电能技术	尺寸设计，额定值的确定		die
+Abstimmung	Abstimmungen	高频技术	调谐；协调		die
+Umstellung	Umstellungen	数学	移项，变形；转换		die
+Verfeinerung	Verfeinerungen	数值数学	细化，改进		die
+Vergröberung	Vergröberungen	数值数学	粗化		die
+Verschlechterung	Verschlechterungen	学术德语	变差，恶化		die
+Einschätzung	Einschätzungen	学术德语	估计，评价		die
+Gegenüberstellung	Gegenüberstellungen	学术德语	对比，对照		die
+Einordnung	Einordnungen	学术德语	归类		die
+Lagebeziehung	Lagebeziehungen	线性代数	位置关系（如直线与平面）		die
+Bezugsgröße	Bezugsgrößen	物理	参考量，基准量		die
+Ausgangslage	Ausgangslagen	学术德语	初始情况		die
+Zwischenzustand	Zwischenzustände	数字技术	中间状态	Zwischenzustandes|Zwischenzustands|Zwischenzuständen	der
+Extremfall	Extremfälle	学术德语	极端情况	Extremfalls|Extremfalles|Extremfällen	der
+Idealfall	Idealfälle	学术德语	理想情况	Idealfalls|Idealfalles|Idealfällen	der
+Störfall	Störfälle	电能技术	故障，事故	Störfalls|Störfalles|Störfällen	der
+Zweifelsfall	Zweifelsfälle	学术德语	有疑问的情况；im Zweifelsfall：拿不准时	Zweifelsfalls|Zweifelsfalles|Zweifelsfällen	der
+Anwendungsgebiet	Anwendungsgebiete	学术德语	应用领域	Anwendungsgebiets|Anwendungsgebietes|Anwendungsgebieten	das
+Einsatzgebiet	Einsatzgebiete	学术德语	应用领域，使用场合	Einsatzgebiets|Einsatzgebietes|Einsatzgebieten	das
+Einsatzbereich	Einsatzbereiche	学术德语	应用范围	Einsatzbereichs|Einsatzbereichen	der
+Einsatzmöglichkeit	Einsatzmöglichkeiten	学术德语	可能的用途		die
+Funktionsprinzip	Funktionsprinzipien	学术德语	工作原理	Funktionsprinzipe|Funktionsprinzips|Funktionsprinzipen	das
+Wirkungsweise	Wirkungsweisen	学术德语	作用方式，工作原理		die
+Wirkprinzip	Wirkprinzipien	学术德语	作用原理	Wirkprinzipe|Wirkprinzips|Wirkprinzipen	das
+Arbeitsweise	Arbeitsweisen	学术德语	工作方式		die
+Betriebsweise	Betriebsweisen	电能技术	运行方式		die
+Zimmertemperatur	Zimmertemperaturen	物理	室温		die
+Einflussfaktor	Einflussfaktoren	学术德语	影响因素	Einflussfaktors	der
+Tiefstwert	Tiefstwerte	学术德语	最低值	Tiefstwertes|Tiefstwerts|Tiefstwerten	der
+Mindestabstand	Mindestabstände	电能技术	最小间距	Mindestabstands|Mindestabstandes|Mindestabständen	der
+Zahlenbeispiel	Zahlenbeispiele	学术德语	数值例子	Zahlenbeispieles|Zahlenbeispiels|Zahlenbeispielen	das
+Flüchtigkeitsfehler	Flüchtigkeitsfehler	学术德语	粗心造成的错误	Flüchtigkeitsfehlers|Flüchtigkeitsfehlern	der
+Denkfehler	Denkfehler	学术德语	思路错误	Denkfehlers|Denkfehlern	der
+Schreibfehler	Schreibfehler	学术德语	笔误	Schreibfehlers|Schreibfehlern	der
+Einheitenfehler	Einheitenfehler	学术德语	单位错误	Einheitenfehlers|Einheitenfehlern	der
+Einheitenprobe	Einheitenproben	学术德语	单位检验，用单位检查公式是否正确		die
+Dimensionsanalyse	Dimensionsanalysen	物理	量纲分析		die
+Plausibilitätskontrolle	Plausibilitätskontrollen	学术德语	合理性检查，检查结果是否合理		die
+Plausibilitätsprüfung	Plausibilitätsprüfungen	学术德语	合理性检查		die
+Stichpunkt	Stichpunkte	学术德语	要点	Stichpunktes|Stichpunkts|Stichpunkten	der
+Stichwort	Stichwörter	学术德语	关键词，词条；要点（复数 Stichworte）	Stichworts|Stichwortes|Stichworte|Stichwörtern|Stichworten	das
+Lückentext	Lückentexte	学术德语	填空题	Lückentextes|Lückentexts|Lückentexten	der
+Rechenaufgabe	Rechenaufgaben	学术德语	计算题		die
+Beweisaufgabe	Beweisaufgaben	学术德语	证明题		die
+Bonusaufgabe	Bonusaufgaben	学术德语	附加题，加分题		die
+Bonuspunkt	Bonuspunkte	学术德语	加分	Bonuspunktes|Bonuspunkts|Bonuspunkten	der
+Notenskala	Notenskalen	学术德语	评分等级（德国大学 1,0 最好，4,0 及格）	Notenskalas	die
+Durchschnittsnote	Durchschnittsnoten	学术德语	平均成绩		die
+Prüfungsergebnis	Prüfungsergebnisse	学术德语	考试成绩	Prüfungsergebnisses|Prüfungsergebnissen	das
+Prüfungseinsicht	Prüfungseinsichten	学术德语	查卷		die
+Prüfungsphase	Prüfungsphasen	学术德语	考试周，考试阶段		die
+Prüfungsamt	Prüfungsämter	学术德语	考试办公室	Prüfungsamtes|Prüfungsamts|Prüfungsämtern	das
+Prüfer	Prüfer	学术德语	考官；检验员	Prüfers|Prüfern	der
+Aufsicht	Aufsichten	学术德语	监考；监督		die
+Aufsichtsperson	Aufsichtspersonen	学术德语	监考人员		die
+Klausurbogen	Klausurbogen	学术德语	考卷，答题纸	Klausurbögen|Klausurbogens	der
+Angabenblatt	Angabenblätter	学术德语	题目卷	Angabenblatts|Angabenblattes|Angabenblättern	das
+Vorlesungsskript	Vorlesungsskripte	学术德语	讲义	Vorlesungsskripten|Vorlesungsskripts|Vorlesungsskriptes	das
+Semesterferien	-	学术德语	学期假期（复数）		
+Lerngruppe	Lerngruppen	学术德语	学习小组		die
+Übungsgruppe	Übungsgruppen	学术德语	习题课小组		die
+Tutor	Tutoren	学术德语	助教，辅导员	Tutors	der
+Professor	Professoren	学术德语	教授	Professors	der
+Kommilitone	Kommilitonen	学术德语	（大学）同学		der
+Studienplan	Studienpläne	学术德语	教学计划	Studienplans|Studienplanes|Studienplänen	der
+Regelstudienzeit	Regelstudienzeiten	学术德语	标准学制年限		die
+Krankmeldung	Krankmeldungen	学术德语	病假通知		die
+Drittversuch	Drittversuche	学术德语	第三次考试机会，通常是最后一次	Drittversuches|Drittversuchs|Drittversuchen	der
+bemühen	-	学术德语	sich bemühen：努力（um）	bemühe|bemühst|bemüht|bemühest|bemühet|bemühte|bemühtest|bemühten|bemühtet|bemüh|bemühend|bemühende|bemühenden|bemühender|bemühendes|bemühendem|bemühter|bemühtes|bemühtem	
+kümmern	-	学术德语	sich kümmern：负责，处理（um）	kümmere|kümmre|kümmerst|kümmert|kümmerte|kümmertest|kümmerten|kümmertet|kümmer|kümmernd|kümmernde|kümmernden|kümmernder|kümmerndes|kümmerndem|gekümmert|gekümmerte|gekümmerten|gekümmerter|gekümmertes|gekümmertem	
+sorgen	-	学术德语	sorgen für：保证，使得	sorge|sorgst|sorgt|sorgest|sorget|sorgte|sorgtest|sorgten|sorgtet|sorg|sorgend|sorgende|sorgenden|sorgender|sorgendes|sorgendem|gesorgt|gesorgte|gesorgten|gesorgter|gesorgtes|gesorgtem	
+beschäftigen	-	学术德语	sich beschäftigen：研究，从事（mit）	beschäftige|beschäftigst|beschäftigt|beschäftigest|beschäftiget|beschäftigte|beschäftigtest|beschäftigten|beschäftigtet|beschäftig|beschäftigend|beschäftigende|beschäftigenden|beschäftigender|beschäftigendes|beschäftigendem|beschäftigter|beschäftigtes|beschäftigtem	
+beteiligen	-	学术德语	sich beteiligen：参与（an）	beteilige|beteiligst|beteiligt|beteiligest|beteiliget|beteiligte|beteiligtest|beteiligten|beteiligtet|beteilig|beteiligend|beteiligende|beteiligenden|beteiligender|beteiligendes|beteiligendem|beteiligter|beteiligtes|beteiligtem	
+durchrechnen	-	学术德语	从头到尾算一遍	durchrechne|durchrechnest|durchrechnet|durchrechnete|durchrechnetest|durchrechneten|durchrechnetet|rechne durch|rechnest durch|rechnet durch|rechnete durch|rechnetest durch|rechneten durch|rechnetet durch|rechnen durch|durchzurechnen|durchrechnend|durchrechnende|durchrechnenden|durchrechnender|durchrechnendes|durchrechnendem|durchgerechnet|durchgerechnete|durchgerechneten|durchgerechneter|durchgerechnetes|durchgerechnetem	
+vorrechnen	-	学术德语	（在黑板上）演算给大家看	vorrechne|vorrechnest|vorrechnet|vorrechnete|vorrechnetest|vorrechneten|vorrechnetet|rechne vor|rechnest vor|rechnet vor|rechnete vor|rechnetest vor|rechneten vor|rechnetet vor|rechnen vor|vorzurechnen|vorrechnend|vorrechnende|vorrechnenden|vorrechnender|vorrechnendes|vorrechnendem|vorgerechnet|vorgerechnete|vorgerechneten|vorgerechneter|vorgerechnetes|vorgerechnetem	
+einschätzen	-	学术德语	估计，评价	einschätze|einschätzt|einschätzest|einschätzet|einschätzte|einschätztest|einschätzten|einschätztet|schätze ein|schätzt ein|schätzest ein|schätzet ein|schätzte ein|schätztest ein|schätzten ein|schätztet ein|schätzen ein|schätz ein|einzuschätzen|einschätzend|einschätzende|einschätzenden|einschätzender|einschätzendes|einschätzendem|eingeschätzt|eingeschätzte|eingeschätzten|eingeschätzter|eingeschätztes|eingeschätztem	
+urteilen	-	学术德语	判断	urteile|urteilst|urteilt|urteilest|urteilet|urteilte|urteiltest|urteilten|urteiltet|urteilend|urteilende|urteilenden|urteilender|urteilendes|urteilendem|geurteilt|geurteilte|geurteilten|geurteilter|geurteiltes|geurteiltem	
+vermitteln	-	学术德语	传授（知识）；居中传递	vermittele|vermittle|vermittelst|vermittelt|vermittelte|vermitteltest|vermittelten|vermitteltet|vermittel|vermittelnd|vermittelnde|vermittelnden|vermittelnder|vermittelndes|vermittelndem|vermittelter|vermitteltes|vermitteltem	
+unternehmen	-	学术德语	采取（行动），着手做	unternehme|unternimmst|unternimmt|unternehmt|unternehmest|unternehmet|unternahm|unternahmst|unternahmen|unternahmt|unternähme|unternähmest|unternähmen|unternähmet|unternimm|unternehmend|unternehmende|unternehmenden|unternehmender|unternehmendes|unternehmendem|unternommen|unternommene|unternommenen|unternommener|unternommenes|unternommenem	
+wahrnehmen	-	学术德语	察觉，感知；利用（机会）	wahrnehme|wahrnimmst|wahrnimmt|wahrnehmt|wahrnehmest|wahrnehmet|wahrnahm|wahrnahmst|wahrnahmen|wahrnahmt|wahrnähme|wahrnähmest|wahrnähmen|wahrnähmet|nehme wahr|nimmst wahr|nimmt wahr|nehmt wahr|nehmest wahr|nehmet wahr|nahm wahr|nahmst wahr|nahmen wahr|nahmt wahr|nähme wahr|nähmest wahr|nähmen wahr|nähmet wahr|nehmen wahr|nimm wahr|wahrzunehmen|wahrnehmend|wahrnehmende|wahrnehmenden|wahrnehmender|wahrnehmendes|wahrnehmendem|wahrgenommen|wahrgenommene|wahrgenommenen|wahrgenommener|wahrgenommenes|wahrgenommenem	
+hinnehmen	-	学术德语	接受，容忍	hinnehme|hinnimmst|hinnimmt|hinnehmt|hinnehmest|hinnehmet|hinnahm|hinnahmst|hinnahmen|hinnahmt|hinnähme|hinnähmest|hinnähmen|hinnähmet|nehme hin|nimmst hin|nimmt hin|nehmt hin|nehmest hin|nehmet hin|nahm hin|nahmst hin|nahmen hin|nahmt hin|nähme hin|nähmest hin|nähmen hin|nähmet hin|nehmen hin|nimm hin|hinzunehmen|hinnehmend|hinnehmende|hinnehmenden|hinnehmender|hinnehmendes|hinnehmendem|hingenommen|hingenommene|hingenommenen|hingenommener|hingenommenes|hingenommenem	
+einnehmen	-	学术德语	取（某个值、状态）；占据	einnehme|einnimmst|einnimmt|einnehmt|einnehmest|einnehmet|einnahm|einnahmst|einnahmen|einnahmt|einnähme|einnähmest|einnähmen|einnähmet|nehme ein|nimmst ein|nimmt ein|nehmt ein|nehmest ein|nehmet ein|nahm ein|nahmst ein|nahmen ein|nahmt ein|nähme ein|nähmest ein|nähmen ein|nähmet ein|nehmen ein|nimm ein|einzunehmen|einnehmend|einnehmende|einnehmenden|einnehmender|einnehmendes|einnehmendem|eingenommen|eingenommene|eingenommenen|eingenommener|eingenommenes|eingenommenem	
+mitnehmen	-	学术德语	带走，带上	mitnehme|mitnimmst|mitnimmt|mitnehmt|mitnehmest|mitnehmet|mitnahm|mitnahmst|mitnahmen|mitnahmt|mitnähme|mitnähmest|mitnähmen|mitnähmet|nehme mit|nimmst mit|nimmt mit|nehmt mit|nehmest mit|nehmet mit|nahm mit|nahmst mit|nahmen mit|nahmt mit|nähme mit|nähmest mit|nähmen mit|nähmet mit|nehmen mit|nimm mit|mitzunehmen|mitnehmend|mitnehmende|mitnehmenden|mitnehmender|mitnehmendes|mitnehmendem|mitgenommen|mitgenommene|mitgenommenen|mitgenommener|mitgenommenes|mitgenommenem	
+teilnehmen	-	学术德语	参加（an）	teilnehme|teilnimmst|teilnimmt|teilnehmt|teilnehmest|teilnehmet|teilnahm|teilnahmst|teilnahmen|teilnahmt|teilnähme|teilnähmest|teilnähmen|teilnähmet|nehme teil|nimmst teil|nimmt teil|nehmt teil|nehmest teil|nehmet teil|nahm teil|nahmst teil|nahmen teil|nahmt teil|nähme teil|nähmest teil|nähmen teil|nähmet teil|nehmen teil|nimm teil|teilzunehmen|teilnehmend|teilnehmende|teilnehmenden|teilnehmender|teilnehmendes|teilnehmendem|teilgenommen|teilgenommene|teilgenommenen|teilgenommener|teilgenommenes|teilgenommenem	
+zusammenbauen	-	课程与技术	组装	zusammenbaue|zusammenbaust|zusammenbaut|zusammenbauest|zusammenbauet|zusammenbaute|zusammenbautest|zusammenbauten|zusammenbautet|baue zusammen|baust zusammen|baut zusammen|bauest zusammen|bauet zusammen|baute zusammen|bautest zusammen|bauten zusammen|bautet zusammen|bauen zusammen|bau zusammen|zusammenzubauen|zusammenbauend|zusammenbauende|zusammenbauenden|zusammenbauender|zusammenbauendes|zusammenbauendem|zusammengebaut|zusammengebaute|zusammengebauten|zusammengebauter|zusammengebautes|zusammengebautem	
+anfertigen	-	学术德语	制作，画出（草图）	anfertige|anfertigst|anfertigt|anfertigest|anfertiget|anfertigte|anfertigtest|anfertigten|anfertigtet|fertige an|fertigst an|fertigt an|fertigest an|fertiget an|fertigte an|fertigtest an|fertigten an|fertigtet an|fertigen an|fertig an|anzufertigen|anfertigend|anfertigende|anfertigenden|anfertigender|anfertigendes|anfertigendem|angefertigt|angefertigte|angefertigten|angefertigter|angefertigtes|angefertigtem	
+freilassen	-	学术德语	留空，不填	freilasse|freilässt|freilasst|freilassest|freilasset|freiließ|freiließt|freiließen|freiließe|freiließest|freiließet|lasse frei|lässt frei|lasst frei|lassest frei|lasset frei|ließ frei|ließt frei|ließen frei|ließe frei|ließest frei|ließet frei|lassen frei|lass frei|freizulassen|freilassend|freilassende|freilassenden|freilassender|freilassendes|freilassendem|freigelassen|freigelassene|freigelassenen|freigelassener|freigelassenes|freigelassenem	
+irren	-	学术德语	sich irren：弄错	irre|irrst|irrt|irrest|irret|irrte|irrtest|irrten|irrtet|irr|irrend|irrende|irrenden|irrender|irrendes|irrendem|geirrt|geirrte|geirrten|geirrter|geirrtes|geirrtem	
+täuschen	-	学术德语	欺骗，（考试）作弊；sich täuschen：弄错	täusche|täuschst|täuscht|täuschest|täuschet|täuschte|täuschtest|täuschten|täuschtet|täusch|täuschend|täuschende|täuschenden|täuschender|täuschendes|täuschendem|getäuscht|getäuschte|getäuschten|getäuschter|getäuschtes|getäuschtem	
+missverstehen	-	学术德语	误解	missverstehe|missverstehst|missversteht|missverstehest|missverstehet|missverstand|missverstandst|missverstanden|missverstandet|missverstände|missverständest|missverständen|missverständet|missversteh|missverstehend|missverstehende|missverstehenden|missverstehender|missverstehendes|missverstehendem|missverstandene|missverstandenen|missverstandener|missverstandenes|missverstandenem|misszuverstehen	
+übersehen	-	学术德语	忽略，没看到	übersehe|übersiehst|übersieht|überseht|übersehest|übersehet|übersah|übersahst|übersahen|übersaht|übersähe|übersähest|übersähen|übersähet|übersieh|übersehend|übersehende|übersehenden|übersehender|übersehendes|übersehendem|übersehene|übersehenen|übersehener|übersehenes|übersehenem	
+erinnern	-	学术德语	提醒，使想起（an）；sich erinnern：记得	erinnere|erinnre|erinnerst|erinnert|erinnerte|erinnertest|erinnerten|erinnertet|erinner|erinnernd|erinnernde|erinnernden|erinnernder|erinnerndes|erinnerndem|erinnerter|erinnertes|erinnertem	
+auffallen	-	学术德语	引人注意	auffalle|auffällst|auffällt|auffallt|auffallest|auffallet|auffiel|auffielst|auffielen|auffielt|auffiele|auffielest|auffielet|falle auf|fällst auf|fällt auf|fallt auf|fallest auf|fallet auf|fiel auf|fielst auf|fielen auf|fielt auf|fiele auf|fielest auf|fielet auf|fallen auf|fall auf|aufzufallen|auffallend|auffallende|auffallenden|auffallender|auffallendes|auffallendem|aufgefallen|aufgefallene|aufgefallenen|aufgefallener|aufgefallenes|aufgefallenem	
+darlegen	-	学术德语	阐述，说明	darlege|darlegst|darlegt|darlegest|darleget|darlegte|darlegtest|darlegten|darlegtet|lege dar|legst dar|legt dar|legest dar|leget dar|legte dar|legtest dar|legten dar|legtet dar|legen dar|leg dar|darzulegen|darlegend|darlegende|darlegenden|darlegender|darlegendes|darlegendem|dargelegt|dargelegte|dargelegten|dargelegter|dargelegtes|dargelegtem	
+erörtern	-	学术德语	讨论，论述（考试中要写出正反两方面）	erörtere|erörtre|erörterst|erörtert|erörterte|erörtertest|erörterten|erörtertet|erörter|erörternd|erörternde|erörternden|erörternder|erörterndes|erörterndem|erörterter|erörtertes|erörtertem	
+bestreiten	-	学术德语	否认，反驳	bestreite|bestreitest|bestreitet|bestritt|bestrittst|bestritten|bestrittet|bestritte|bestrittest|bestreit|bestreitend|bestreitende|bestreitenden|bestreitender|bestreitendes|bestreitendem|bestrittene|bestrittenen|bestrittener|bestrittenes|bestrittenem	
+bezweifeln	-	学术德语	怀疑	bezweifele|bezweifle|bezweifelst|bezweifelt|bezweifelte|bezweifeltest|bezweifelten|bezweifeltet|bezweifel|bezweifelnd|bezweifelnde|bezweifelnden|bezweifelnder|bezweifelndes|bezweifelndem|bezweifelter|bezweifeltes|bezweifeltem	
+zweifeln	-	学术德语	怀疑（an）	zweifele|zweifle|zweifelst|zweifelt|zweifelte|zweifeltest|zweifelten|zweifeltet|zweifelnd|zweifelnde|zweifelnden|zweifelnder|zweifelndes|zweifelndem|gezweifelt|gezweifelte|gezweifelten|gezweifelter|gezweifeltes|gezweifeltem	
+konkretisieren	-	学术德语	使具体	konkretisiere|konkretisierst|konkretisiert|konkretisierest|konkretisieret|konkretisierte|konkretisiertest|konkretisierten|konkretisiertet|konkretisierend|konkretisierende|konkretisierenden|konkretisierender|konkretisierendes|konkretisierendem|konkretisierter|konkretisiertes|konkretisiertem	
+deuten	-	学术德语	解释，解读；deuten auf：表明	deute|deutest|deutet|deutete|deutetest|deuteten|deutetet|deutend|deutende|deutenden|deutender|deutendes|deutendem|gedeutet|gedeutete|gedeuteten|gedeuteter|gedeutetes|gedeutetem	
+übermitteln	-	通信	传送，传达	übermittele|übermittle|übermittelst|übermittelt|übermittelte|übermitteltest|übermittelten|übermitteltet|übermittel|übermittelnd|übermittelnde|übermittelnden|übermittelnder|übermittelndes|übermittelndem|übermittelter|übermitteltes|übermitteltem	
+erarbeiten	-	学术德语	通过学习掌握；制定出	erarbeite|erarbeitest|erarbeitet|erarbeitete|erarbeitetest|erarbeiteten|erarbeitetet|erarbeitend|erarbeitende|erarbeitenden|erarbeitender|erarbeitendes|erarbeitendem|erarbeiteter|erarbeitetes|erarbeitetem	
+überarbeiten	-	学术德语	修改，修订	überarbeite|überarbeitest|überarbeitet|überarbeitete|überarbeitetest|überarbeiteten|überarbeitetet|überarbeitend|überarbeitende|überarbeitenden|überarbeitender|überarbeitendes|überarbeitendem|überarbeiteter|überarbeitetes|überarbeitetem	
+ausarbeiten	-	学术德语	详细拟定，写成完整稿	ausarbeite|ausarbeitest|ausarbeitet|ausarbeitete|ausarbeitetest|ausarbeiteten|ausarbeitetet|arbeite aus|arbeitest aus|arbeitet aus|arbeitete aus|arbeitetest aus|arbeiteten aus|arbeitetet aus|arbeiten aus|auszuarbeiten|ausarbeitend|ausarbeitende|ausarbeitenden|ausarbeitender|ausarbeitendes|ausarbeitendem|ausgearbeitet|ausgearbeitete|ausgearbeiteten|ausgearbeiteter|ausgearbeitetes|ausgearbeitetem	
+nachbereiten	-	学术德语	课后复习整理	nachbereite|nachbereitest|nachbereitet|nachbereitete|nachbereitetest|nachbereiteten|nachbereitetet|bereite nach|bereitest nach|bereitet nach|bereitete nach|bereitetest nach|bereiteten nach|bereitetet nach|bereiten nach|nachzubereiten|nachbereitend|nachbereitende|nachbereitenden|nachbereitender|nachbereitendes|nachbereitendem|nachbereiteter|nachbereitetes|nachbereitetem	
+durchfallen	-	学术德语	（考试）不及格	durchfalle|durchfällst|durchfällt|durchfallt|durchfallest|durchfallet|durchfiel|durchfielst|durchfielen|durchfielt|durchfiele|durchfielest|durchfielet|falle durch|fällst durch|fällt durch|fallt durch|fallest durch|fallet durch|fiel durch|fielst durch|fielen durch|fielt durch|fiele durch|fielest durch|fielet durch|fallen durch|fall durch|durchzufallen|durchfallend|durchfallende|durchfallenden|durchfallender|durchfallendes|durchfallendem|durchgefallen|durchgefallene|durchgefallenen|durchgefallener|durchgefallenes|durchgefallenem	
+antreten	-	学术德语	参加（考试）；开始	antrete|antrittst|antritt|antretet|antretest|antrat|antratst|antraten|antratet|anträte|anträtest|anträten|anträtet|trete an|trittst an|tritt an|tretet an|tretest an|trat an|tratst an|traten an|tratet an|träte an|trätest an|träten an|trätet an|treten an|anzutreten|antretend|antretende|antretenden|antretender|antretendes|antretendem|angetreten|angetretene|angetretenen|angetretener|angetretenes|angetretenem	
+einreichen	-	学术德语	提交，递交	einreiche|einreichst|einreicht|einreichest|einreichet|einreichte|einreichtest|einreichten|einreichtet|reiche ein|reichst ein|reicht ein|reichest ein|reichet ein|reichte ein|reichtest ein|reichten ein|reichtet ein|reichen ein|reich ein|einzureichen|einreichend|einreichende|einreichenden|einreichender|einreichendes|einreichendem|eingereicht|eingereichte|eingereichten|eingereichter|eingereichtes|eingereichtem	
+ausleihen	-	学术德语	借出，借入	ausleihe|ausleihst|ausleiht|ausleihest|ausleihet|auslieh|ausliehst|ausliehen|auslieht|ausliehe|ausliehest|ausliehet|leihe aus|leihst aus|leiht aus|leihest aus|leihet aus|lieh aus|liehst aus|liehen aus|lieht aus|liehe aus|liehest aus|liehet aus|leihen aus|leih aus|auszuleihen|ausleihend|ausleihende|ausleihenden|ausleihender|ausleihendes|ausleihendem|ausgeliehen|ausgeliehene|ausgeliehenen|ausgeliehener|ausgeliehenes|ausgeliehenem	
+hinausgehen	-	学术德语	超出（über）	hinausgehe|hinausgehst|hinausgeht|hinausgehest|hinausgehet|hinausging|hinausgingst|hinausgingen|hinausgingt|hinausginge|hinausgingest|hinausginget|gehe hinaus|gehst hinaus|geht hinaus|gehest hinaus|gehet hinaus|ging hinaus|gingst hinaus|gingen hinaus|gingt hinaus|ginge hinaus|gingest hinaus|ginget hinaus|gehen hinaus|geh hinaus|hinauszugehen|hinausgehend|hinausgehende|hinausgehenden|hinausgehender|hinausgehendes|hinausgehendem|hinausgegangen|hinausgegangene|hinausgegangenen|hinausgegangener|hinausgegangenes|hinausgegangenem	
+stoßen	-	工程力学	碰撞，推；stoßen auf：遇到	stoße|stößt|stoßt|stoßest|stoßet|stieß|stießt|stießen|stieße|stießest|stießet|stoßend|stoßende|stoßenden|stoßender|stoßendes|stoßendem|gestoßen|gestoßene|gestoßenen|gestoßener|gestoßenes|gestoßenem	
+umgekehrt proportional	-	数学	成反比的（zu）	umgekehrt proportionale|umgekehrt proportionalen|umgekehrt proportionaler|umgekehrt proportionales	
+ungleich null	-	数学	不等于零		
+sich handeln um	-	学术德语	es handelt sich um：是，指的是	es handelt sich um	
+abgesehen von	-	学术德语	除……之外，不考虑（+ 第三格）		
+im Laufe	-	学术德语	在……的过程中（+ 第二格）		
+im Rahmen	-	学术德语	在……的范围内（+ 第二格）		
+im Falle	-	学术德语	在……的情况下（+ 第二格）		
+im Verhältnis zu	-	学术德语	与……相比，与……成比例（+ 第三格）		
+in Verbindung mit	-	学术德语	与……结合（+ 第三格）		
+in Richtung	-	物理	沿……方向（+ 第二格）		
+in Form von	-	学术德语	以……的形式（+ 第三格）		
+in der Lage sein	-	学术德语	能够（+ zu 不定式）	in der Lage|ist in der Lage|sind in der Lage	
+auf der Basis	-	学术德语	在……的基础上（+ 第二格或 von）	auf Basis	
+auf der Grundlage	-	学术德语	根据，以……为基础（+ 第二格或 von）	auf Grundlage	
+unter Verwendung	-	学术德语	使用，利用（+ 第二格或 von）		
+unter Beachtung	-	学术德语	注意到，遵守（+ 第二格或 von）		
+unter Angabe	-	学术德语	并写明（+ 第二格或 von）		
+unter Ausnutzung	-	学术德语	利用（+ 第二格或 von）		
+zur Folge haben	-	学术德语	导致，造成	hat zur Folge|haben zur Folge|zur Folge hat	
+zur Anwendung kommen	-	学术德语	得到应用	kommt zur Anwendung|kommen zur Anwendung|zur Anwendung kommt	
+zum Ausdruck bringen	-	学术德语	表达，表明	bringt zum Ausdruck|zum Ausdruck gebracht	
+infrage kommen	-	学术德语	可以考虑，有可能适用	in Frage kommen|kommt infrage|kommen infrage|kommt in Frage|kommen in Frage|infrage kommt|in Frage kommt	
+in Anspruch nehmen	-	学术德语	占用（时间）；使用	nimmt in Anspruch|nehmen in Anspruch|in Anspruch genommen	
+Rechnung tragen	-	学术德语	考虑到，顾及（+ 第三格）	trägt Rechnung|Rechnung getragen	
+Stellung nehmen	-	学术德语	发表看法，说明自己的判断（zu）	nimmt Stellung|nehmen Stellung|Stellung genommen	
+eine Rolle spielen	-	学术德语	起作用，有影响	spielt eine Rolle|spielen eine Rolle|eine Rolle spielt	
+Bezug nehmen	-	学术德语	参照，提到（auf）	nimmt Bezug|nehmen Bezug|Bezug genommen	
+Anwendung finden	-	学术德语	得到应用	findet Anwendung|finden Anwendung|Anwendung findet	
+Verwendung finden	-	学术德语	得到使用	findet Verwendung|finden Verwendung|Verwendung findet	
+eine Aussage treffen	-	学术德语	作出判断，给出结论	trifft eine Aussage|Aussage treffen|Aussagen treffen	
+eine Annahme treffen	-	学术德语	作出假设	Annahme treffen|Annahmen treffen	
+der Fall sein	-	学术德语	情况如此	ist der Fall|der Fall ist	
+imstande	-	学术德语	能够（imstande sein, … zu）	im Stande	
+außer Acht lassen	-	学术德语	不考虑，忽略	außer Acht gelassen	
+laut Aufgabenstellung	-	学术德语	根据题目要求		
+laut Datenblatt	-	电路与器件	根据数据手册		
+in Stichpunkten	-	学术德语	用要点形式，不必写完整句子		
+in ganzen Sätzen	-	学术德语	用完整的句子		
+in eigenen Worten	-	学术德语	用自己的话		
+ohne Rechnung	-	学术德语	不经计算，不写计算过程		
+ohne Begründung	-	学术德语	不写理由		
+ohne Beweis	-	数学	不加证明		
+mit Begründung	-	学术德语	并说明理由		
+wahr oder falsch	-	学术德语	判断对错		
+Zutreffendes ankreuzen	-	学术德语	在符合的选项上打叉		
