@@ -31,11 +31,12 @@ def read_terms(path=ROOT / 'terms.tsv'):
             if plural != '-':
                 forms.add(plural)
                 # Foreign plurals (Maxima, Modi) keep their form in the dative.
-                if not plural.endswith(('n', 's', 'a', 'i')):
+                # In phrases the adjective changes too; aliases list those forms.
+                if ' ' not in plural and not plural.endswith(('n', 's', 'a', 'i')):
                     forms.add(plural + 'n')
             if not word or word in terms or not subject or not re.search('[一-鿿]', meaning):
                 raise ValueError(f'Line {line}: duplicate or missing field')
-            if any(not re.fullmatch(r'[A-Za-zÄÖÜäöüßẞ0-9][A-Za-zÄÖÜäöüßẞ0-9 -]*', x)
+            if any(not re.fullmatch(r"[A-Za-zÄÖÜäöüßẞ0-9][A-Za-zÄÖÜäöüßẞ0-9 .'’-]*", x)
                    for x in forms | {word}) or re.search(r'[@<>\r\n]|https?://|/Users/|\d{7}', subject + meaning):
                 raise ValueError(f'Line {line}: invalid form or non-glossary content')
             articles = gender.split('|') if gender else []
