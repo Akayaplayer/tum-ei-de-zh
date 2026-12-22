@@ -14600,7 +14600,7 @@ Not-Halt	Not-Halte	自动化	紧急停止，急停	Not-Halts|Not-Haltes|Not-Halt
 Schutzzaun	Schutzzäune	自动化	安全围栏	Schutzzaunes|Schutzzauns|Schutzzäunen	der
 Schrittkette	Schrittketten	自动化	步序链，顺序控制中的步骤序列		die
 Funktionsbaustein	Funktionsbausteine	自动化	功能块（FB）	Funktionsbausteins|Funktionsbausteines|Funktionsbausteinen	der
-Funktionsbausteinsprache	Funktionsbausteinsprachen	自动化	功能块图（FUP，PLC 编程语言）		die
+Funktionsbausteinsprache	Funktionsbausteinsprachen	自动化	功能块图（FBS，也称 FUP，PLC 编程语言）		die
 Anweisungsliste	Anweisungslisten	自动化	指令表（AWL，PLC 编程语言）		die
 Prozessabbild	Prozessabbilder	自动化	过程映像，PLC 中输入输出状态的副本	Prozessabbilds|Prozessabbildes|Prozessabbildern	das
 Feldgerät	Feldgeräte	自动化	现场设备	Feldgeräts|Feldgerätes|Feldgeräten	das
@@ -14623,7 +14623,7 @@ Ausfallzeit	Ausfallzeiten	自动化	停机时间		die
 Fehlertoleranz	Fehlertoleranzen	计算机技术	容错，容错能力		die
 Gradientenabstiegsverfahren	Gradientenabstiegsverfahren	机器学习	梯度下降法	Gradientenabstiegsverfahrens	das
 Faltungsnetz	Faltungsnetze	机器学习	卷积网络	Faltungsnetzes|Faltungsnetzen	das
-Zwischenschicht	Zwischenschichten	微电子	中间层		die
+Zwischenschicht	Zwischenschichten	微电子	中间层；（神经网络）隐藏层		die
 Vertrauensbereich	Vertrauensbereiche	概率论	置信区间	Vertrauensbereichs|Vertrauensbereichen	der
 Signalrauschabstand	Signalrauschabstände	信号处理	信噪比（通常以 dB 表示）	Signalrauschabstands|Signalrauschabstandes|Signalrauschabständen	der
 Signalkonstellation	Signalkonstellationen	通信	信号星座图		die
