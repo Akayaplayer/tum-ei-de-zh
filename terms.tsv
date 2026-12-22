@@ -12661,17 +12661,17 @@ Sensitivität	Sensitivitäten	测量技术	灵敏度，敏感度		die
 Umgebungsbedingung	Umgebungsbedingungen	测量技术	环境条件		die
 Temperaturbeständigkeit	-	测量技术	耐温性，温度稳定性		die
 Toleranzzone	Toleranzzonen	测量技术	容差区，公差带		die
-Ampere	Ampere	物理	安培，电流单位 A	Amperes	das
-Volt	Volt	物理	伏特，电压单位 V	Volts	das
-Watt	Watt	物理	瓦特，功率单位 W	Watts	das
-Joule	Joule	物理	焦耳，能量单位 J	Joules	das
-Hertz	Hertz	物理	赫兹，频率单位 Hz		das
-Henry	Henry	物理	亨利，电感单位 H	Henrys	das
-Farad	Farad	物理	法拉，电容单位 F	Farads	das
-Coulomb	Coulomb	物理	库仑，电荷单位 C	Coulombs	das
-Kelvin	Kelvin	物理	开尔文，热力学温度单位 K	Kelvins	das
-Siemens	Siemens	物理	西门子，电导单位 S		das
-Ohm	Ohm	物理	欧姆，电阻单位 Ω	Ohms	das
+Ampere	-	物理	安培，电流单位 A	Amperes	das
+Volt	-	物理	伏特，电压单位 V	Volts	das
+Watt	-	物理	瓦特，功率单位 W	Watts	das
+Joule	-	物理	焦耳，能量单位 J	Joules	das
+Hertz	-	物理	赫兹，频率单位 Hz		das
+Henry	-	物理	亨利，电感单位 H	Henrys	das
+Farad	-	物理	法拉，电容单位 F	Farads	das
+Coulomb	-	物理	库仑，电荷单位 C	Coulombs	das
+Kelvin	-	物理	开尔文，热力学温度单位 K	Kelvins	das
+Siemens	-	物理	西门子，电导单位 S		das
+Ohm	-	物理	欧姆，电阻单位 Ω	Ohms	das
 Normaldruck	-	物理	标准大气压	Normaldrucks|Normaldruckes	der
 Spurhalteassistent	Spurhalteassistenten	自动化	车道保持辅助系统		der
 Bremsassistent	Bremsassistenten	自动化	制动辅助系统		der
