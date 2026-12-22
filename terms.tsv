@@ -1766,7 +1766,7 @@ Injektivität	-	分析	单射性		die
 Surjektivität	-	分析	满射性		die
 Bijektivität	-	分析	双射性		die
 Funktionswert	Funktionswerte	分析	函数值	Funktionswertes|Funktionswerts	der
-Funktionsgraph	Funktionsgraphen	分析	函数图像	Funktionsgraphs	der
+Funktionsgraph	Funktionsgraphen	分析	函数图像		der
 Graph	Graphen	分析	图，图像；图论中的图		der
 Polynom	Polynome	分析	多项式	Polynoms|Polynomes	das
 Polynomdivision	Polynomdivisionen	分析	多项式除法		die
@@ -6704,7 +6704,7 @@ Resistivität	-	电路理论	电阻率；电路理论中也指元件的电压与
 Op-Amp-Eingangstor	Op-Amp-Eingangstore	电路理论	运算放大器的输入端口	Op-Amp-Eingangstors|Op-Amp-Eingangstores	das
 Kontrolleingang	Kontrolleingänge	数字技术	控制输入端	Kontrolleingangs|Kontrolleinganges	der
 Taktpuffer	Taktpuffer	数字技术	时钟缓冲器，增强时钟信号的驱动能力	Taktpuffers|Clk-Buffer|Clock-Buffer	der
-Mehrbitoperand	Mehrbitoperanden	数字技术	多位操作数	Mehrbitoperands|Mehrbit-Operand|Mehrbit-Operanden	der
+Mehrbitoperand	Mehrbitoperanden	数字技术	多位操作数	Mehrbit-Operand|Mehrbit-Operanden	der
 Multibit-Addiererschaltung	Multibit-Addiererschaltungen	数字技术	多位加法电路		die
 Zählwert	Zählwerte	数字技术	计数值	Zählwerts|Zählwertes|Zähl-Wert|Zähl-Werte|Zähl-Wertes|Zähl-Werts|Zähl-Werten	der
 Mehrfachzugang	Mehrfachzugänge	通信	多址接入，多个用户共享同一传输资源	Mehrfachzugangs|Mehrfachzuganges	der
@@ -7257,7 +7257,7 @@ Vergleichsstelle	Vergleichsstellen	测量技术	（热电偶）参考端，冷�
 Heißleiter	Heißleiter	测量技术	负温度系数热敏电阻，NTC	Heißleiters	der
 Kaltleiter	Kaltleiter	测量技术	正温度系数热敏电阻，PTC	Kaltleiters	der
 Thermistor	Thermistoren	测量技术	热敏电阻	Thermistors	der
-Temperaturkoeffizient	Temperaturkoeffizienten	测量技术	温度系数	Temperaturkoeffizients	der
+Temperaturkoeffizient	Temperaturkoeffizienten	测量技术	温度系数		der
 Temperaturmessung	Temperaturmessungen	测量技术	温度测量		die
 Temperaturdifferenz	Temperaturdifferenzen	测量技术	温差		die
 Temperaturänderung	Temperaturänderungen	测量技术	温度变化		die
@@ -7552,7 +7552,7 @@ Kleinste-Quadrate-Schätzung	Kleinste-Quadrate-Schätzungen	概率论	最小二�
 Normalgleichung	Normalgleichungen	概率论	法方程，正规方程		die
 Regressionsanalyse	Regressionsanalysen	概率论	回归分析		die
 Regressionsgerade	Regressionsgeraden	概率论	回归直线		die
-Regressionskoeffizient	Regressionskoeffizienten	概率论	回归系数	Regressionskoeffizients	der
+Regressionskoeffizient	Regressionskoeffizienten	概率论	回归系数		der
 Bestimmtheitsmaß	Bestimmtheitsmaße	概率论	决定系数	Bestimmtheitsmaßes	das
 Ausreißer	Ausreißer	概率论	离群值，异常值	Ausreißers	der
 Hypothese	Hypothesen	概率论	假设		die
@@ -7569,7 +7569,7 @@ Streuungsmaß	Streuungsmaße	概率论	离散程度度量	Streuungsmaßes	das
 Lagemaß	Lagemaße	概率论	位置度量，集中趋势度量	Lagemaßes	das
 Lageparameter	Lageparameter	概率论	位置参数	Lageparameters	der
 Skalenparameter	Skalenparameter	概率论	尺度参数	Skalenparameters	der
-Variationskoeffizient	Variationskoeffizienten	概率论	变异系数	Variationskoeffizients	der
+Variationskoeffizient	Variationskoeffizienten	概率论	变异系数		der
 Standardfehler	Standardfehler	概率论	标准误，标准误差	Standardfehlers	der
 Quartil	Quartile	概率论	四分位数	Quartils	das
 Modalwert	Modalwerte	概率论	众数	Modalwerts|Modalwertes	der
@@ -7709,7 +7709,7 @@ Sintern	-	材料科学	烧结	Sinterns	das
 Spritzguss	-	材料科学	注塑成型	Spritzgusses	der
 Glasübergangstemperatur	Glasübergangstemperaturen	材料科学	玻璃化转变温度		die
 Wärmeausdehnung	Wärmeausdehnungen	材料科学	热膨胀		die
-Ausdehnungskoeffizient	Ausdehnungskoeffizienten	材料科学	膨胀系数	Ausdehnungskoeffizients	der
+Ausdehnungskoeffizient	Ausdehnungskoeffizienten	材料科学	膨胀系数		der
 Restwiderstand	Restwiderstände	材料科学	剩余电阻	Restwiderstands|Restwiderstandes	der
 Stromversorgung	Stromversorgungen	电能技术	供电，电源		die
 Stromerzeugung	Stromerzeugungen	电能技术	发电		die
@@ -8926,7 +8926,7 @@ Gegentaktschaltung	Gegentaktschaltungen	电路理论	推挽电路		die
 Massepotential	Massepotentiale	电路理论	地电位	Massepotentials	das
 Einschaltvorgang	Einschaltvorgänge	电路理论	接通过程	Einschaltvorgangs|Einschaltvorganges	der
 Ausschaltvorgang	Ausschaltvorgänge	电路理论	关断过程	Ausschaltvorgangs|Ausschaltvorganges	der
-Dämpfungskoeffizient	Dämpfungskoeffizienten	电路理论	阻尼系数；衰减系数	Dämpfungskoeffizients	der
+Dämpfungskoeffizient	Dämpfungskoeffizienten	电路理论	阻尼系数；衰减系数		der
 Ausgangskennlinienfeld	Ausgangskennlinienfelder	电路理论	输出特性曲线族	Ausgangskennlinienfelds|Ausgangskennlinienfeldes	das
 Ebers-Moll-Modell	Ebers-Moll-Modelle	电路理论	埃伯斯—莫尔模型	Ebers-Moll-Modells	das
 Bestückungsautomat	Bestückungsautomaten	电路理论	贴片机		der
@@ -10918,7 +10918,7 @@ inertiale Messeinheit	-	机器人学	惯性测量单元（IMU）	inertialen Mess
 Kreuzentropie	Kreuzentropien	机器学习	交叉熵损失函数		die
 stochastischer Gradientenabstieg	-	机器学习	随机梯度下降（SGD）	stochastische Gradientenabstieg|stochastischem Gradientenabstieg|stochastischen Gradientenabstieg|stochastischen Gradientenabstieges|stochastischen Gradientenabstiegs|SGD	der
 Rückwärtspropagierung	Rückwärtspropagierungen	机器学习	反向传播算法（Backpropagation）		die
-verschwindender Gradient	verschwindende Gradienten	机器学习	梯度消失问题	verschwindende Gradient|verschwindende Gradienten|verschwindendem Gradient|verschwindenden Gradient|verschwindenden Gradienten|verschwindenden Gradients|verschwindender Gradienten	der
+verschwindender Gradient	verschwindende Gradienten	机器学习	梯度消失问题	verschwindende Gradient|verschwindende Gradienten|verschwindendem Gradient|verschwindenden Gradient|verschwindenden Gradienten|verschwindender Gradienten	der
 Stapelnormalisierung	Stapelnormalisierungen	机器学习	批归一化（Batch Normalization）		die
 Schichtnormalisierung	Schichtnormalisierungen	机器学习	层归一化（Layer Normalization）		die
 Selbstaufmerksamkeit	Selbstaufmerksamkeiten	人工智能	自注意力机制（Self-Attention）		die
