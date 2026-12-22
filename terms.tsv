@@ -10918,7 +10918,7 @@ inertiale Messeinheit	-	机器人学	惯性测量单元（IMU）	inertialen Mess
 Kreuzentropie	Kreuzentropien	机器学习	交叉熵损失函数		die
 stochastischer Gradientenabstieg	-	机器学习	随机梯度下降（SGD）	stochastische Gradientenabstieg|stochastischem Gradientenabstieg|stochastischen Gradientenabstieg|stochastischen Gradientenabstieges|stochastischen Gradientenabstiegs|SGD	der
 Rückwärtspropagierung	Rückwärtspropagierungen	机器学习	反向传播算法（Backpropagation）		die
-verschwindender Gradient	verschwindende Gradienten	机器学习	梯度消失问题	verschwindende Gradient|verschwindende Gradienten|verschwindendem Gradient|verschwindenden Gradient|verschwindenden Gradienten|verschwindender Gradienten	der
+verschwindender Gradient	verschwindende Gradienten	机器学习	梯度消失问题	verschwindende Gradient|verschwindende Gradienten|verschwindendem Gradienten|verschwindenden Gradienten|verschwindender Gradienten	der
 Stapelnormalisierung	Stapelnormalisierungen	机器学习	批归一化（Batch Normalization）		die
 Schichtnormalisierung	Schichtnormalisierungen	机器学习	层归一化（Layer Normalization）		die
 Selbstaufmerksamkeit	Selbstaufmerksamkeiten	人工智能	自注意力机制（Self-Attention）		die
@@ -11084,9 +11084,9 @@ Multiplikationsverfahren	Multiplikationsverfahren	计算机技术	乘法运算�
 Speicherzugriffszeit	Speicherzugriffszeiten	计算机技术	存储器访问时间		die
 Doppelpunkt	Doppelpunkte	编程	冒号（:）	Doppelpunktes|Doppelpunkts	der
 Fragezeichen	Fragezeichen	编程	问号（?）	Fragezeichens	das
-Buchstabe	Buchstaben	课程基础词汇	字母	Buchstabens|Buchstabes	der
-Großbuchstabe	Großbuchstaben	课程基础词汇	大写字母	Großbuchstabens|Großbuchstabes	der
-Kleinbuchstabe	Kleinbuchstaben	课程基础词汇	小写字母	Kleinbuchstabens|Kleinbuchstabes	der
+Buchstabe	Buchstaben	课程基础词汇	字母	Buchstabens	der
+Großbuchstabe	Großbuchstaben	课程基础词汇	大写字母	Großbuchstabens	der
+Kleinbuchstabe	Kleinbuchstaben	课程基础词汇	小写字母	Kleinbuchstabens	der
 Problemstellung	Problemstellungen	学术德语	问题描述，课题设定		die
 Problemlösung	Problemlösungen	学术德语	问题求解方案，解题过程		die
 Grundprinzip	Grundprinzipien	学术德语	基本原理，核心原则	Grundprinzips	das
