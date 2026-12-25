@@ -62,6 +62,10 @@ python3 scan.py "/path/to/courses" "../private-scan"
 
 首次扫描建立缓存，此后按文件大小和修改时间增量检查。changed.tsv 列出本次重读资料的候选词，candidates.tsv 列出全量候选。扫描重点是德语大写名词，无法直接处理纯图片内容。failed.json 记录未读或无可用文本的文件。结果可能含姓名和识别错误，仅供本地审核，请勿上传。扫描不会自动提交或发布。
 
+## 贡献者
+
+由 [Ayakaplayer](https://github.com/Ayakaplayer) 维护，词条由 Gemini、Claude 和 ChatGPT 协作整理和审校，分工见 [AI 协作规范](AGENTS.md)。
+
 ## 许可
 
 词条采用 [CC BY-SA 4.0](LICENSE-TERMS.md)，脚本采用 [MIT](LICENSE)。
