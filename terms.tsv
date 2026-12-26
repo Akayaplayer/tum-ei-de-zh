@@ -4319,7 +4319,7 @@ Verbrauch	-	课程基础词汇	消耗	Verbrauchs|Verbrauches	der
 Verbraucher	Verbraucher	课程基础词汇	用电器，负载；消费者	Verbrauchers	der
 Verlust	Verluste	课程基础词汇	损耗；损失	Verlustes|Verlusts	der
 Vorgang	Vorgänge	课程基础词汇	过程；事件；（办公）卷宗	Vorgangs|Vorganges	der
-Vorrang	-	课程基础词汇	优先；优先通行权（奥地利用语，德国多用 Vorfahrt）	Vorranges|Vorrangs	der
+Vorrang	-	课程基础词汇	优先；优先通行权（德国路口处多用 Vorfahrt）	Vorranges|Vorrangs	der
 Vorstellung	Vorstellungen	课程基础词汇	想象，概念；介绍；演出		die
 Zerfall	Zerfälle	课程基础词汇	衰变；分解	Zerfalls|Zerfalles	der
 Ziffernfolge	Ziffernfolgen	课程基础词汇	数字序列		die
@@ -7681,7 +7681,7 @@ Zugversuch	Zugversuche	材料科学	拉伸试验	Zugversuchs|Zugversuches	der
 Dehngrenze	Dehngrenzen	材料科学	规定塑性延伸强度，屈服极限		die
 Bruchdehnung	Bruchdehnungen	材料科学	断裂伸长率		die
 Querdehnung	Querdehnungen	材料科学	横向应变		die
-Stauchung	Stauchungen	材料科学	压缩应变，压缩；（关节）挤压伤，戳伤		die
+Stauchung	Stauchungen	材料科学	压缩应变，压缩；（关节、脊柱的）压缩性损伤，戳伤		die
 Verformbarkeit	-	材料科学	可变形性		die
 Steifigkeit	Steifigkeiten	材料科学	刚度		die
 Duktilität	-	材料科学	延展性，塑性		die
@@ -45451,7 +45451,7 @@ Prolog	Prologe	编程	序言，序幕；Prolog 语言	Prologes|Prologs|Prologen	
 Promenade	Promenaden	课程基础词汇	滨水步道		die
 Promi	Promis	课程基础词汇	名人		der
 Prominenz	Prominenzen	课程基础词汇	名流		die
-Promotion	Promotionen	课程与技术	博士学位授予，读博；促销，推广（英语词，复数为 Promotions）	Promotions	die
+Promotion	Promotionen	课程与技术	博士学位授予，读博；促销，推广（该义复数为 Promotions）	Promotions	die
 Promovend	Promovenden	课程与技术	博士生		der
 Propaganda	-	课程基础词汇	宣传		die
 Propan	-	材料科学	丙烷	Propans	das
@@ -47419,7 +47419,7 @@ Zerrspiegel	Zerrspiegel	课程基础词汇	哈哈镜	Zerrspiegels|Zerrspiegeln	d
 Zerrüttung	Zerrüttungen	课程基础词汇	破裂瓦解		die
 Zerschlagung	Zerschlagungen	课程基础词汇	捣毁，拆分		die
 Zersetzung	Zersetzungen	材料科学	分解；瓦解		die
-Zerstreuung	Zerstreuungen	光子学	（光线）发散；驱散；消遣		die
+Zerstreuung	Zerstreuungen	光子学	（光线）发散；散射（现多用 Streuung）；驱散；消遣		die
 Zerstäuber	Zerstäuber	工程力学	雾化器	Zerstäubers|Zerstäubern	der
 Zerstörer	Zerstörer	课程基础词汇	驱逐舰；破坏者	Zerstörers|Zerstörern	der
 Zerstörung	Zerstörungen	学术德语	破坏		die
