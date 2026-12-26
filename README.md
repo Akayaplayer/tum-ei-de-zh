@@ -1,6 +1,6 @@
 # 德汉简体专业词典
 
-面向德语授课的电气工程与信息技术课程。覆盖电路、数字技术、半导体、计算机技术、编程和数学。非 TUM 官方项目。
+面向德语授课的电气工程与信息技术课程的词典。覆盖电路、数字技术、半导体、计算机技术、编程和数学。非 TUM 官方项目。
 
 [浏览和编辑词条](terms.tsv) · [贡献指南](CONTRIBUTING.md) · [AI 协作规范](AGENTS.md) · [下载 macOS 专业版](https://github.com/Ayakaplayer/tum-ei-de-zh/releases/latest)
 
