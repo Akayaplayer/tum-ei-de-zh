@@ -13,8 +13,8 @@ ROOT = Path(__file__).resolve().parent
 HEAD = ['lemma', 'plural', 'subject', 'zh_CN', 'aliases', 'gender']
 GENDERS = ('der', 'die', 'das')
 # Under a noun, "zur Verfügung stehen：可供使用" is a fixed phrase, not a further
-# meaning. "der：…；das：…" and verb patterns like "achten auf：…" are meanings.
-IDIOM = re.compile('(?!(?:der|die|das)：)[A-Za-zÄÖÜäöüß][^一-鿿：]*：')
+# meaning. One-word labels ("das：…", "TSV：…") and verb patterns are meanings.
+IDIOM = re.compile('[A-Za-zÄÖÜäöüß]+ [^一-鿿：]*：')
 
 
 def read_terms(path=ROOT / 'terms.tsv'):
