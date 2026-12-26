@@ -4,7 +4,8 @@
 
 [浏览和编辑词条](terms.tsv) · [贡献指南](CONTRIBUTING.md) · [AI 协作规范](AGENTS.md) · [下载 macOS 专业版](https://github.com/Ayakaplayer/tum-ei-de-zh/releases/latest)
 
-<img width="363" height="231" alt="image" src="https://github.com/user-attachments/assets/2a7e7f58-08aa-49f1-976c-61e889799867" />
+<img width="377" height="281" alt="image" src="https://github.com/user-attachments/assets/4937a777-fea3-413c-840f-b45cf226f04c" />
+
 
 
 | 查询 | 原形 | 简体释义 |
