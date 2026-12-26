@@ -16420,7 +16420,7 @@ Kind	Kinder	课程基础词汇	孩子；（树的）子节点	Kindes|Kinds|Kinde
 Flugzeug	Flugzeuge	工程力学	飞机	Flugzeuges|Flugzeugs|Flugzeugen	das
 Schachbrett	Schachbretter	概率论	国际象棋棋盘	Schachbrettes|Schachbretts|Schachbrettern	das
 Stil	Stile	学术德语	风格	Stils|Stiles|Stilen	der
-Studierende	Studierenden	学术德语	（男女）大学生	Studierender	der|die
+Studierende	Studierenden	学术德语	（男女）大学生	Studierender|Studierendem	der|die
 Montage	Montagen	课程与技术	安装，装配		die
 wechselseitiger Ausschluss	wechselseitige Ausschlüsse	计算机技术	互斥，同一时刻只允许一个线程进入临界区	wechselseitige Ausschluss|wechselseitigem Ausschluss|wechselseitigen Ausschluss|wechselseitigen Ausschlusses|wechselseitigen Ausschlüsse|wechselseitigen Ausschlüssen|wechselseitiger Ausschlüsse	der
 heißer Ladungsträger	heiße Ladungsträger	半导体物理	热载流子	heißem Ladungsträger|heißen Ladungsträger|heißen Ladungsträgern|heißen Ladungsträgers	der
@@ -16510,9 +16510,9 @@ Horizontale	Horizontalen	数学	水平线	Horizontaler	die
 Vertikale	Vertikalen	数学	竖直线	Vertikaler	die
 Mittelsenkrechte	Mittelsenkrechten	数学	垂直平分线	Mittelsenkrechter	die
 Resultierende	Resultierenden	工程力学	合力	Resultierender	die
-Erwachsene	Erwachsenen	课程基础词汇	成年人	Erwachsener	der|die
-Angestellte	Angestellten	课程基础词汇	职员	Angestellter	der|die
-Vorsitzende	Vorsitzenden	学术德语	主席	Vorsitzender	der|die
+Erwachsene	Erwachsenen	课程基础词汇	成年人	Erwachsener|Erwachsenem	der|die
+Angestellte	Angestellten	课程基础词汇	职员	Angestellter|Angestelltem	der|die
+Vorsitzende	Vorsitzenden	学术德语	主席	Vorsitzender|Vorsitzendem	der|die
 Deutsch	-	课程基础词汇	德语	Deutschs|Deutsche|Deutschen	das
 Englisch	-	课程基础词汇	英语	Englischs|Englische|Englischen	das
 Chinesisch	-	课程基础词汇	中文	Chinesischs|Chinesische|Chinesischen	das
@@ -24789,7 +24789,7 @@ Zeugnis	Zeugnisse	课程与技术	成绩单，证明	Zeugnisses|Zeugnissen	das
 Lohn	Löhne	课程基础词汇	工资	Lohns|Lohnes|Löhnen	der
 Urlaub	Urlaube	课程基础词汇	休假	Urlaubes|Urlaubs|Urlauben	der
 Kündigung	Kündigungen	课程基础词汇	解约通知		die
-Vorgesetzte	Vorgesetzten	课程基础词汇	上级，领导	Vorgesetzten|Vorgesetzter	der|die
+Vorgesetzte	Vorgesetzten	课程基础词汇	上级，领导	Vorgesetzten|Vorgesetzter|Vorgesetztem	der|die
 Plagiat	Plagiate	学术德语	抄袭	Plagiates|Plagiats|Plagiaten	das
 Recherche	Recherchen	学术德语	资料检索		die
 Supermarkt	Supermärkte	课程基础词汇	超市	Supermarkts|Supermarktes|Supermärkten	der
@@ -38207,7 +38207,7 @@ verstiften	-	工程力学	用销固定	verstifte|verstiftest|verstiftet|verstift
 aufpressen	-	工程力学	压装	aufpresse|aufpresst|aufpressest|aufpresset|aufpresste|aufpresstest|aufpressten|aufpresstet|presse auf|presst auf|pressest auf|presset auf|presste auf|presstest auf|pressten auf|presstet auf|pressen auf|press auf|aufzupressen|aufpressend|aufpressende|aufpressenden|aufpressender|aufpressendes|aufpressendem|aufgepresst|aufgepresste|aufgepressten|aufgepresster|aufgepresstes|aufgepresstem	
 fluchten	-	工程力学	对齐成一直线	fluchte|fluchtest|fluchtet|fluchtete|fluchtetest|fluchteten|fluchtetet|fluchtend|fluchtende|fluchtenden|fluchtender|fluchtendes|fluchtendem|gefluchtet|gefluchtete|gefluchteten|gefluchteter|gefluchtetes|gefluchtetem	
 lagern	-	工程力学	支承；存放	lagere|lagre|lagerst|lagert|lagerte|lagertest|lagerten|lagertet|lager|lagernd|lagernde|lagernden|lagernder|lagerndes|lagerndem|gelagert|gelagerte|gelagerten|gelagerter|gelagertes|gelagertem	
-nachschmieren	-	工程力学	补充润滑	nachschmiere|nachschmierst|nachschmiert|nachschmierest|nachschmieret|nachschmierte|nachschmiertest|nachschmierten|nachschmiertet|schmiere nach|schmierst nach|schmiert nach|schmierest nach|schmieret nach|schmierte nach|schmiertest nach|schmierten nach|schmiertet nach|schmieren nach|schmier nach|nachzuschmieren|nachschmierend|nachschmierende|nachschmierenden|nachschmierender|nachschmierendes|nachschmierendem|nachschmierter|nachschmiertes|nachschmiertem	
+nachschmieren	-	工程力学	补充润滑	nachschmiere|nachschmierst|nachschmiert|nachschmierest|nachschmieret|nachschmierte|nachschmiertest|nachschmierten|nachschmiertet|schmiere nach|schmierst nach|schmiert nach|schmierest nach|schmieret nach|schmierte nach|schmiertest nach|schmierten nach|schmiertet nach|schmieren nach|schmier nach|nachzuschmieren|nachschmierend|nachschmierende|nachschmierenden|nachschmierender|nachschmierendes|nachschmierendem|nachgeschmiert|nachgeschmierte|nachgeschmierten|nachgeschmierter|nachgeschmiertes|nachgeschmiertem	
 drosseln	-	工程力学	节流	drossele|drossle|drosselst|drosselt|drosselte|drosseltest|drosselten|drosseltet|drossel|drosselnd|drosselnde|drosselnden|drosselnder|drosselndes|drosselndem|gedrosselt|gedrosselte|gedrosselten|gedrosselter|gedrosseltes|gedrosseltem	
 verzahnen	-	工程力学	加工齿；啮合	verzahne|verzahnst|verzahnt|verzahnest|verzahnet|verzahnte|verzahntest|verzahnten|verzahntet|verzahn|verzahnend|verzahnende|verzahnenden|verzahnender|verzahnendes|verzahnendem|verzahnter|verzahntes|verzahntem	
 einkuppeln	-	工程力学	接合	einkuppele|einkupple|einkuppelst|einkuppelt|einkuppelte|einkuppeltest|einkuppelten|einkuppeltet|kuppele ein|kupple ein|kuppelst ein|kuppelt ein|kuppelte ein|kuppeltest ein|kuppelten ein|kuppeltet ein|kuppeln ein|kuppel ein|einzukuppeln|einkuppelnd|einkuppelnde|einkuppelnden|einkuppelnder|einkuppelndes|einkuppelndem|eingekuppelt|eingekuppelte|eingekuppelten|eingekuppelter|eingekuppeltes|eingekuppeltem	
@@ -38252,7 +38252,7 @@ verölen	-	工程力学	油污沾染	veröle|verölst|verölt|verölest|verölet
 einölen	-	工程力学	涂油润滑	einöle|einölst|einölt|einölest|einölet|einölte|einöltest|einölten|einöltet|öle ein|ölst ein|ölt ein|ölest ein|ölet ein|ölte ein|öltest ein|ölten ein|öltet ein|ölen ein|öl ein|einzuölen|einölend|einölende|einölenden|einölender|einölendes|einölendem|eingeölt|eingeölte|eingeölten|eingeölter|eingeöltes|eingeöltem	
 einfetten	-	工程力学	涂润滑脂	einfette|einfettest|einfettet|einfettete|einfettetest|einfetteten|einfettetet|fette ein|fettest ein|fettet ein|fettete ein|fettetest ein|fetteten ein|fettetet ein|fetten ein|einzufetten|einfettend|einfettende|einfettenden|einfettender|einfettendes|einfettendem|eingefettet|eingefettete|eingefetteten|eingefetteter|eingefettetes|eingefettetem	
 nachfetten	-	工程力学	补加润滑脂	nachfette|nachfettest|nachfettet|nachfettete|nachfettetest|nachfetteten|nachfettetet|fette nach|fettest nach|fettet nach|fettete nach|fettetest nach|fetteten nach|fettetet nach|fetten nach|nachzufetten|nachfettend|nachfettende|nachfettenden|nachfettender|nachfettendes|nachfettendem|nachgefettet|nachgefettete|nachgefetteten|nachgefetteter|nachgefettetes|nachgefettetem	
-abschmieren	-	工程力学	加注黄油保养	abschmiere|abschmierst|abschmiert|abschmierest|abschmieret|abschmierte|abschmiertest|abschmierten|abschmiertet|schmiere ab|schmierst ab|schmiert ab|schmierest ab|schmieret ab|schmierte ab|schmiertest ab|schmierten ab|schmiertet ab|schmieren ab|schmier ab|abzuschmieren|abschmierend|abschmierende|abschmierenden|abschmierender|abschmierendes|abschmierendem|abschmierter|abschmiertes|abschmiertem	
+abschmieren	-	工程力学	加注黄油保养	abschmiere|abschmierst|abschmiert|abschmierest|abschmieret|abschmierte|abschmiertest|abschmierten|abschmiertet|schmiere ab|schmierst ab|schmiert ab|schmierest ab|schmieret ab|schmierte ab|schmiertest ab|schmierten ab|schmiertet ab|schmieren ab|schmier ab|abzuschmieren|abschmierend|abschmierende|abschmierenden|abschmierender|abschmierendes|abschmierendem|abgeschmiert|abgeschmierte|abgeschmierten|abgeschmierter|abgeschmiertes|abgeschmiertem	
 abwischen	-	工程力学	擦拭	abwische|abwischst|abwischt|abwischest|abwischet|abwischte|abwischtest|abwischten|abwischtet|wische ab|wischst ab|wischt ab|wischest ab|wischet ab|wischte ab|wischtest ab|wischten ab|wischtet ab|wischen ab|wisch ab|abzuwischen|abwischend|abwischende|abwischenden|abwischender|abwischendes|abwischendem|abgewischt|abgewischte|abgewischten|abgewischter|abgewischtes|abgewischtem	
 abbürsten	-	工程力学	刷净	abbürste|abbürstest|abbürstet|abbürstete|abbürstetest|abbürsteten|abbürstetet|bürste ab|bürstest ab|bürstet ab|bürstete ab|bürstetest ab|bürsteten ab|bürstetet ab|bürsten ab|abzubürsten|abbürstend|abbürstende|abbürstenden|abbürstender|abbürstendes|abbürstendem|abgebürstet|abgebürstete|abgebürsteten|abgebürsteter|abgebürstetes|abgebürstetem	
 ausblasen	-	工程力学	吹净	ausblase|ausbläst|ausblast|ausblasest|ausblaset|ausblies|ausbliesest|ausbliesen|ausbliest|ausbliese|ausblieset|blase aus|bläst aus|blast aus|blasest aus|blaset aus|blies aus|bliesest aus|bliesen aus|bliest aus|bliese aus|blieset aus|blasen aus|blas aus|auszublasen|ausblasend|ausblasende|ausblasenden|ausblasender|ausblasendes|ausblasendem|ausgeblasen|ausgeblasene|ausgeblasenen|ausgeblasener|ausgeblasenes|ausgeblasenem	
@@ -39209,11 +39209,11 @@ illuster	-	学术德语	显赫的，知名的	illustre|illustren|illustrer|illus
 lila	-	课程基础词汇	紫色的		
 saure Lösung	-	材料科学	酸性溶液	sauren Lösung|saurer Lösung|saure Lösungen|sauren Lösungen|saurer Lösungen	die
 Kleingedrucktes	-	课程基础词汇	（合同等的）小字条款	Kleingedruckte|Kleingedruckten|Kleingedrucktem	das
-Alleinerziehende	Alleinerziehenden	课程基础词汇	单亲家长	Alleinerziehender	der|die
-Angeklagte	Angeklagten	课程基础词汇	被告人	Angeklagter	der|die
-Verdächtige	Verdächtigen	课程基础词汇	嫌疑人	Verdächtiger	der|die
-Abgeordnete	Abgeordneten	课程基础词汇	议员	Abgeordneter	der|die
-Ehrenamtliche	Ehrenamtlichen	课程基础词汇	志愿者	Ehrenamtlicher	der|die
+Alleinerziehende	Alleinerziehenden	课程基础词汇	单亲家长	Alleinerziehender|Alleinerziehendem	der|die
+Angeklagte	Angeklagten	课程基础词汇	被告人	Angeklagter|Angeklagtem	der|die
+Verdächtige	Verdächtigen	课程基础词汇	嫌疑人	Verdächtiger|Verdächtigem	der|die
+Abgeordnete	Abgeordneten	课程基础词汇	议员	Abgeordneter|Abgeordnetem	der|die
+Ehrenamtliche	Ehrenamtlichen	课程基础词汇	志愿者	Ehrenamtlicher|Ehrenamtlichem	der|die
 Rote Bete	-	课程基础词汇	甜菜根	Roten Bete|Roter Bete	die
 Kurzwaren	-	课程基础词汇	（复数）针线等小百货		
 Teigwaren	-	课程基础词汇	（复数）面食类食品		
@@ -39224,21 +39224,21 @@ Schwiegereltern	-	课程基础词汇	（复数）公婆，岳父母
 Halsschmerzen	-	医学技术	（复数）喉咙痛		
 Werbungskosten	-	课程基础词汇	（复数）可抵税的工作相关支出		
 Sozialabgaben	-	课程基础词汇	（复数）社会保险缴费		
-Arbeitnehmende	Arbeitnehmenden	课程基础词汇	雇员	Arbeitnehmender	der|die
-Arbeitsverantwortliche	Arbeitsverantwortlichen	电能技术	现场作业负责人	Arbeitsverantwortlicher	der|die
-Anlagenverantwortliche	Anlagenverantwortlichen	电能技术	装置运行负责人	Anlagenverantwortlicher	der|die
+Arbeitnehmende	Arbeitnehmenden	课程基础词汇	雇员	Arbeitnehmender|Arbeitnehmendem	der|die
+Arbeitsverantwortliche	Arbeitsverantwortlichen	电能技术	现场作业负责人	Arbeitsverantwortlicher|Arbeitsverantwortlichem	der|die
+Anlagenverantwortliche	Anlagenverantwortlichen	电能技术	装置运行负责人	Anlagenverantwortlicher|Anlagenverantwortlichem	der|die
 unbeabsichtigtes Wiedereinschalten	-	电能技术	意外重新合闸	unbeabsichtigte Wiedereinschalten|unbeabsichtigten Wiedereinschalten|unbeabsichtigtem Wiedereinschalten|unbeabsichtigten Wiedereinschaltens	das
 Administratorrechte	-	计算机技术	（复数）管理员权限	Administratorrechten	
 Kopfdaten	-	通信	（复数）报头数据		
-Datenschutzbeauftragte	Datenschutzbeauftragten	课程与技术	数据保护专员	Datenschutzbeauftragter	der|die
-Lehrbeauftragte	Lehrbeauftragten	课程与技术	外聘讲师	Lehrbeauftragter	der|die
-Vorstandsvorsitzende	Vorstandsvorsitzenden	课程与技术	董事会主席	Vorstandsvorsitzender	der|die
-Gleichstellungsbeauftragte	Gleichstellungsbeauftragten	课程与技术	平等事务专员	Gleichstellungsbeauftragter	der|die
-Geschworene	Geschworenen	课程与技术	陪审员	Geschworener	der|die
+Datenschutzbeauftragte	Datenschutzbeauftragten	课程与技术	数据保护专员	Datenschutzbeauftragter|Datenschutzbeauftragtem	der|die
+Lehrbeauftragte	Lehrbeauftragten	课程与技术	外聘讲师	Lehrbeauftragter|Lehrbeauftragtem	der|die
+Vorstandsvorsitzende	Vorstandsvorsitzenden	课程与技术	董事会主席	Vorstandsvorsitzender|Vorstandsvorsitzendem	der|die
+Gleichstellungsbeauftragte	Gleichstellungsbeauftragten	课程与技术	平等事务专员	Gleichstellungsbeauftragter|Gleichstellungsbeauftragtem	der|die
+Geschworene	Geschworenen	课程与技术	陪审员	Geschworener|Geschworenem	der|die
 Sachanlagen	-	课程与技术	（复数）有形固定资产		
 Sonderausgaben	-	课程与技术	（复数）特别支出（报税）		
 Verzugszinsen	-	课程与技术	（复数）迟延利息		
-Außenstehende	Außenstehenden	课程基础词汇	局外人	Außenstehender	der|die
+Außenstehende	Außenstehenden	课程基础词汇	局外人	Außenstehender|Außenstehendem	der|die
 abenteuerlustig	-	课程基础词汇	爱冒险的	abenteuerlustige|abenteuerlustigen|abenteuerlustiger|abenteuerlustiges|abenteuerlustigem	
 abgedroschen	-	课程基础词汇	陈词滥调的	abgedroschene|abgedroschenen|abgedroschener|abgedroschenes|abgedroschenem	
 abgefeimt	-	课程基础词汇	狡诈的	abgefeimte|abgefeimten|abgefeimter|abgefeimtes|abgefeimtem	
@@ -45109,7 +45109,7 @@ Monokultur	Monokulturen	课程基础词汇	单一种植		die
 Monolith	Monolithe	课程基础词汇	独块巨石	Monolithen|Monoliths	der
 Monolog	Monologe	课程基础词汇	独白	Monologs|Monologes|Monologen	der
 Monom	Monome	数学	单项式	Monoms|Monomen	das
-Monopol	Monopole	课程基础词汇	垄断	Monopols|Monopolen	das
+Monopol	Monopole	课程基础词汇	垄断；磁单极子，单极天线（此义为 der）	Monopols|Monopolen	das|der
 Monotheismus	-	课程基础词汇	一神论		der
 Monoxid	Monoxide	材料科学	一氧化物	Monoxids|Monoxides|Monoxiden	das
 Monster	Monster	课程基础词汇	怪物	Monsters|Monstern	das
@@ -56406,7 +56406,7 @@ Strahlungskeule	Strahlungskeulen	高频技术	辐射波瓣		die
 Strahlungswirkungsgrad	Strahlungswirkungsgrade	高频技术	辐射效率	Strahlungswirkungsgrades|Strahlungswirkungsgrads|Strahlungswirkungsgraden	der
 Superdirektivität	Superdirektivitäten	高频技术	超方向性		die
 Verlängerungsspule	Verlängerungsspulen	高频技术	加感线圈		die
-Viertelwellenmonopol	Viertelwellenmonopole	高频技术	四分之一波长单极子天线	Viertelwellenmonopols|Viertelwellenmonopolen	das
+Viertelwellenmonopol	Viertelwellenmonopole	高频技术	四分之一波长单极子天线	Viertelwellenmonopols|Viertelwellenmonopolen	der
 Vivaldi-Antenne	Vivaldi-Antennen	高频技术	维瓦尔第天线，渐变槽天线		die
 Vor-Rück-Verhältnis	Vor-Rück-Verhältnisse	高频技术	前后比	Vor-Rück-Verhältnisses|Vor-Rück-Verhältnissen	das
 Yagi-Uda-Antenne	Yagi-Uda-Antennen	高频技术	八木-宇田天线		die
@@ -60127,7 +60127,7 @@ einschläfern	-	课程基础词汇	使入睡；安乐死	einschläfere|einschlä
 einschleichen	-	课程基础词汇	悄悄混入	einschleiche|einschleichst|einschleicht|einschleichest|einschleichet|einschlich|einschlichst|einschlichen|einschlicht|einschliche|einschlichest|einschlichet|schleiche ein|schleichst ein|schleicht ein|schleichest ein|schleichet ein|schlich ein|schlichst ein|schlichen ein|schlicht ein|schliche ein|schlichest ein|schlichet ein|schleichen ein|schleich ein|einzuschleichen|einschleichend|einschleichende|einschleichenden|einschleichender|einschleichendes|einschleichendem|eingeschlichen|eingeschlichene|eingeschlichenen|eingeschlichener|eingeschlichenes|eingeschlichenem	
 einschleppen	-	课程基础词汇	带入传入	einschleppe|einschleppst|einschleppt|einschleppest|einschleppet|einschleppte|einschlepptest|einschleppten|einschlepptet|schleppe ein|schleppst ein|schleppt ein|schleppest ein|schleppet ein|schleppte ein|schlepptest ein|schleppten ein|schlepptet ein|schleppen ein|schlepp ein|einzuschleppen|einschleppend|einschleppende|einschleppenden|einschleppender|einschleppendes|einschleppendem|eingeschleppt|eingeschleppte|eingeschleppten|eingeschleppter|eingeschlepptes|eingeschlepptem	
 einschmelzen	-	材料科学	熔化回收	einschmelze|einschmilzt|einschmelzt|einschmelzest|einschmelzet|einschmolz|einschmolzest|einschmolzen|einschmolzt|einschmölze|einschmölzest|einschmölzen|einschmölzet|schmelze ein|schmilzt ein|schmelzt ein|schmelzest ein|schmelzet ein|schmolz ein|schmolzest ein|schmolzen ein|schmolzt ein|schmölze ein|schmölzest ein|schmölzen ein|schmölzet ein|schmelzen ein|schmilz ein|einzuschmelzen|einschmelzend|einschmelzende|einschmelzenden|einschmelzender|einschmelzendes|einschmelzendem|eingeschmolzen|eingeschmolzene|eingeschmolzenen|eingeschmolzener|eingeschmolzenes|eingeschmolzenem	
-einschmieren	-	课程基础词汇	涂抹润滑	einschmiere|einschmierst|einschmiert|einschmierest|einschmieret|einschmierte|einschmiertest|einschmierten|einschmiertet|schmiere ein|schmierst ein|schmiert ein|schmierest ein|schmieret ein|schmierte ein|schmiertest ein|schmierten ein|schmiertet ein|schmieren ein|schmier ein|einzuschmieren|einschmierend|einschmierende|einschmierenden|einschmierender|einschmierendes|einschmierendem|einschmierter|einschmiertes|einschmiertem	
+einschmieren	-	课程基础词汇	涂抹润滑	einschmiere|einschmierst|einschmiert|einschmierest|einschmieret|einschmierte|einschmiertest|einschmierten|einschmiertet|schmiere ein|schmierst ein|schmiert ein|schmierest ein|schmieret ein|schmierte ein|schmiertest ein|schmierten ein|schmiertet ein|schmieren ein|schmier ein|einzuschmieren|einschmierend|einschmierende|einschmierenden|einschmierender|einschmierendes|einschmierendem|eingeschmiert|eingeschmierte|eingeschmierten|eingeschmierter|eingeschmiertes|eingeschmiertem	
 einschmuggeln	-	课程基础词汇	走私入内	einschmuggele|einschmuggle|einschmuggelst|einschmuggelt|einschmuggelte|einschmuggeltest|einschmuggelten|einschmuggeltet|schmuggele ein|schmuggle ein|schmuggelst ein|schmuggelt ein|schmuggelte ein|schmuggeltest ein|schmuggelten ein|schmuggeltet ein|schmuggeln ein|schmuggel ein|einzuschmuggeln|einschmuggelnd|einschmuggelnde|einschmuggelnden|einschmuggelnder|einschmuggelndes|einschmuggelndem|eingeschmuggelt|eingeschmuggelte|eingeschmuggelten|eingeschmuggelter|eingeschmuggeltes|eingeschmuggeltem	
 einschneiden	-	课程基础词汇	切口；重大影响	einschneide|einschneidest|einschneidet|einschnitt|einschnittest|einschnitten|einschnittet|einschnitte|schneide ein|schneidest ein|schneidet ein|schnitt ein|schnittest ein|schnitten ein|schnittet ein|schnitte ein|schneiden ein|schneid ein|einzuschneiden|einschneidend|einschneidende|einschneidenden|einschneidender|einschneidendes|einschneidendem|eingeschnitten|eingeschnittene|eingeschnittenen|eingeschnittener|eingeschnittenes|eingeschnittenem	
 einschneien	-	课程基础词汇	被雪封住	einschneie|einschneist|einschneit|einschneiest|einschneiet|einschneite|einschneitest|einschneiten|einschneitet|schneie ein|schneist ein|schneit ein|schneiest ein|schneiet ein|schneite ein|schneitest ein|schneiten ein|schneitet ein|schneien ein|schnei ein|einzuschneien|einschneiend|einschneiende|einschneienden|einschneiender|einschneiendes|einschneiendem|eingeschneit|eingeschneite|eingeschneiten|eingeschneiter|eingeschneites|eingeschneitem	
@@ -61356,7 +61356,7 @@ isotrope Verfestigung	-	工程力学	各向同性硬化	isotropen Verfestigung|i
 kinematische Verfestigung	-	工程力学	随动硬化	kinematischen Verfestigung|kinematischer Verfestigung	die
 Social Engineering	-	计算机技术	社会工程攻击，利用人的信任骗取信息	Social Engineerings	das
 5G NR	-	通信	5G 新空口		
-bezeichnenderweise	-	学术德语	颇能说明问题地	bezeichnenderweisen|bezeichnenderweiser|bezeichnenderweises|bezeichnenderweisem	
+bezeichnenderweise	-	学术德语	颇能说明问题地		
 evident	-	学术德语	显而易见的	evidente|evidenten|evidenter|evidentes|evidentem|evidentere|evidenteren|evidenterer|evidenteres|evidenterem|evidenteste|evidentesten|evidentester|evidentestes|evidentestem	
 hieb- und stichfest	-	学术德语	无懈可击的	hieb- und stichfeste|hieb- und stichfesten|hieb- und stichfester|hieb- und stichfestes|hieb- und stichfestem	
 prägnant	-	学术德语	简洁精辟的	prägnante|prägnanten|prägnanter|prägnantes|prägnantem|prägnantere|prägnanteren|prägnanterer|prägnanteres|prägnanterem|prägnanteste|prägnantesten|prägnantester|prägnantestes|prägnantestem	
@@ -79384,7 +79384,7 @@ linearer Operator	lineare Operatoren	量子力学	线性算符	lineare Operator|
 linearer Stark-Effekt	lineare Stark-effekte	量子力学	线性斯塔克效应	lineare Stark-Effekt|linearem Stark-Effekt|linearen Stark-Effekt|linearen Stark-effekte|linearen Stark-effekten|linearen Stark-effektes|linearen Stark-effekts|linearer Stark-effekte	der
 magnetische Abschirmung	magnetische Abschirmungen	电磁场	磁屏蔽	magnetischen Abschirmung|magnetischen Abschirmungen|magnetischer Abschirmung|magnetischer Abschirmungen	die
 magnetisches Flussquant	magnetische Flussquanten	量子力学	磁通量子	magnetische Flussquant|magnetischem Flussquant|magnetischen Flussquant|magnetischen Flussquanten|magnetischen Flussquants|magnetischer Flussquanten	das
-magnetisches Monopol	magnetische Monopole	电磁场	磁单极子	magnetische Monopol|magnetischem Monopol|magnetischen Monopol|magnetischen Monopole|magnetischen Monopolen|magnetischen Monopols|magnetischer Monopole	das
+magnetischer Monopol	magnetische Monopole	电磁场	磁单极子	magnetischen Monopols|magnetischem Monopol|magnetischen Monopol|magnetischen Monopole|magnetischer Monopole|magnetischen Monopolen|magnetische Monopol	der
 magnetischer Quadrupol	magnetische Quadrupole	电磁场	磁四极子	magnetische Quadrupol|magnetischem Quadrupol|magnetischen Quadrupol|magnetischen Quadrupole|magnetischen Quadrupolen|magnetischen Quadrupols|magnetischer Quadrupole	der
 magnetische Sättigung	magnetische Sättigungen	电磁场	磁饱和	magnetischen Sättigung|magnetischen Sättigungen|magnetischer Sättigung|magnetischer Sättigungen	die
 malussches Gesetz	malussche Gesetze	光子学	马吕斯定律	malussche Gesetz|malusschem Gesetz|malusschen Gesetz|malusschen Gesetze|malusschen Gesetzen|malusschen Gesetzes|malusscher Gesetze	das
@@ -79610,7 +79610,7 @@ abfädeln	-	课程基础词汇	从针线上取下	abfädele|abfädle|abfädelst|
 abfeilschen	-	课程基础词汇	讨价还价弄到	abfeilsche|abfeilschst|abfeilscht|abfeilschest|abfeilschet|abfeilschte|abfeilschtest|abfeilschten|abfeilschtet|feilsche ab|feilschst ab|feilscht ab|feilschest ab|feilschet ab|feilschte ab|feilschtest ab|feilschten ab|feilschtet ab|feilschen ab|feilsch ab|abzufeilschen|abfeilschend|abfeilschende|abfeilschenden|abfeilschender|abfeilschendes|abfeilschendem|abgefeilscht|abgefeilschte|abgefeilschten|abgefeilschter|abgefeilschtes|abgefeilschtem	
 abfetten	-	课程基础词汇	脱脂	abfette|abfettest|abfettet|abfettete|abfettetest|abfetteten|abfettetet|fette ab|fettest ab|fettet ab|fettete ab|fettetest ab|fetteten ab|fettetet ab|fetten ab|abzufetten|abfettend|abfettende|abfettenden|abfettender|abfettendes|abfettendem|abgefettet|abgefettete|abgefetteten|abgefetteter|abgefettetes|abgefettetem	
 abfeuern	-	课程基础词汇	开火发射	abfeuere|abfeure|abfeuerst|abfeuert|abfeuerte|abfeuertest|abfeuerten|abfeuertet|feuere ab|feure ab|feuerst ab|feuert ab|feuerte ab|feuertest ab|feuerten ab|feuertet ab|feuern ab|feuer ab|abzufeuern|abfeuernd|abfeuernde|abfeuernden|abfeuernder|abfeuerndes|abfeuerndem|abgefeuert|abgefeuerte|abgefeuerten|abgefeuerter|abgefeuertes|abgefeuertem	
-abfieren	-	课程与技术	放松缆绳放下	abfiere|abfierst|abfiert|abfierest|abfieret|abfierte|abfiertest|abfierten|abfiertet|fiere ab|fierst ab|fiert ab|fierest ab|fieret ab|fierte ab|fiertest ab|fierten ab|fiertet ab|fieren ab|fier ab|abzufieren|abfierend|abfierende|abfierenden|abfierender|abfierendes|abfierendem|abfierter|abfiertes|abfiertem	
+abfieren	-	课程与技术	放松缆绳放下	abfiere|abfierst|abfiert|abfierest|abfieret|abfierte|abfiertest|abfierten|abfiertet|fiere ab|fierst ab|fiert ab|fierest ab|fieret ab|fierte ab|fiertest ab|fierten ab|fiertet ab|fieren ab|fier ab|abzufieren|abfierend|abfierende|abfierenden|abfierender|abfierendes|abfierendem|abgefiert|abgefierte|abgefierten|abgefierter|abgefiertes|abgefiertem	
 abfischen	-	课程基础词汇	捞走，抢走	abfische|abfischst|abfischt|abfischest|abfischet|abfischte|abfischtest|abfischten|abfischtet|fische ab|fischst ab|fischt ab|fischest ab|fischet ab|fischte ab|fischtest ab|fischten ab|fischtet ab|fischen ab|fisch ab|abzufischen|abfischend|abfischende|abfischenden|abfischender|abfischendes|abfischendem|abgefischt|abgefischte|abgefischten|abgefischter|abgefischtes|abgefischtem	
 abflämmen	-	课程与技术	火焰清理表面	abflämme|abflämmst|abflämmt|abflämmest|abflämmet|abflämmte|abflämmtest|abflämmten|abflämmtet|flämme ab|flämmst ab|flämmt ab|flämmest ab|flämmet ab|flämmte ab|flämmtest ab|flämmten ab|flämmtet ab|flämmen ab|flämm ab|abzuflämmen|abflämmend|abflämmende|abflämmenden|abflämmender|abflämmendes|abflämmendem|abgeflämmt|abgeflämmte|abgeflämmten|abgeflämmter|abgeflämmtes|abgeflämmtem	
 abfressen	-	课程基础词汇	啃光	abfresse|abfrisst|abfresst|abfressest|abfresset|abfraß|abfraßest|abfraßen|abfraßt|abfräße|abfräßest|abfräßen|abfräßet|fresse ab|frisst ab|fresst ab|fressest ab|fresset ab|fraß ab|fraßest ab|fraßen ab|fraßt ab|fräße ab|fräßest ab|fräßen ab|fräßet ab|fressen ab|friss ab|abzufressen|abfressend|abfressende|abfressenden|abfressender|abfressendes|abfressendem|abgefressen|abgefressene|abgefressenen|abgefressener|abgefressenes|abgefressenem	
@@ -79863,7 +79863,7 @@ anschleudern	-	课程基础词汇	甩向	anschleudere|anschleudre|anschleuderst|
 anschmachten	-	课程基础词汇	痴望	anschmachte|anschmachtest|anschmachtet|anschmachtete|anschmachtetest|anschmachteten|anschmachtetet|schmachte an|schmachtest an|schmachtet an|schmachtete an|schmachtetest an|schmachteten an|schmachtetet an|schmachten an|anzuschmachten|anschmachtend|anschmachtende|anschmachtenden|anschmachtender|anschmachtendes|anschmachtendem|angeschmachtet|angeschmachtete|angeschmachteten|angeschmachteter|angeschmachtetes|angeschmachtetem	
 anschmeißen	-	课程基础词汇	启动	anschmeiße|anschmeißt|anschmeißest|anschmeißet|anschmiss|anschmissest|anschmissen|anschmisst|anschmisse|anschmisset|schmeiße an|schmeißt an|schmeißest an|schmeißet an|schmiss an|schmissest an|schmissen an|schmisst an|schmisse an|schmisset an|schmeißen an|schmeiß an|anzuschmeißen|anschmeißend|anschmeißende|anschmeißenden|anschmeißender|anschmeißendes|anschmeißendem|angeschmissen|angeschmissene|angeschmissenen|angeschmissener|angeschmissenes|angeschmissenem	
 anschmieden	-	课程与技术	锻接	anschmiede|anschmiedest|anschmiedet|anschmiedete|anschmiedetest|anschmiedeten|anschmiedetet|schmiede an|schmiedest an|schmiedet an|schmiedete an|schmiedetest an|schmiedeten an|schmiedetet an|schmieden an|anzuschmieden|anschmiedend|anschmiedende|anschmiedenden|anschmiedender|anschmiedendes|anschmiedendem|angeschmiedet|angeschmiedete|angeschmiedeten|angeschmiedeter|angeschmiedetes|angeschmiedetem	
-anschmieren	-	课程基础词汇	乱涂；蒙骗	anschmiere|anschmierst|anschmiert|anschmierest|anschmieret|anschmierte|anschmiertest|anschmierten|anschmiertet|schmiere an|schmierst an|schmiert an|schmierest an|schmieret an|schmierte an|schmiertest an|schmierten an|schmiertet an|schmieren an|schmier an|anzuschmieren|anschmierend|anschmierende|anschmierenden|anschmierender|anschmierendes|anschmierendem|anschmierter|anschmiertes|anschmiertem	
+anschmieren	-	课程基础词汇	乱涂；蒙骗	anschmiere|anschmierst|anschmiert|anschmierest|anschmieret|anschmierte|anschmiertest|anschmierten|anschmiertet|schmiere an|schmierst an|schmiert an|schmierest an|schmieret an|schmierte an|schmiertest an|schmierten an|schmiertet an|schmieren an|schmier an|anzuschmieren|anschmierend|anschmierende|anschmierenden|anschmierender|anschmierendes|anschmierendem|angeschmiert|angeschmierte|angeschmierten|angeschmierter|angeschmiertes|angeschmiertem	
 anschmutzen	-	课程基础词汇	弄脏一点	anschmutze|anschmutzt|anschmutzest|anschmutzet|anschmutzte|anschmutztest|anschmutzten|anschmutztet|schmutze an|schmutzt an|schmutzest an|schmutzet an|schmutzte an|schmutztest an|schmutzten an|schmutztet an|schmutzen an|schmutz an|anzuschmutzen|anschmutzend|anschmutzende|anschmutzenden|anschmutzender|anschmutzendes|anschmutzendem|angeschmutzt|angeschmutzte|angeschmutzten|angeschmutzter|angeschmutztes|angeschmutztem	
 anschüren	-	课程基础词汇	拨旺	anschüre|anschürst|anschürt|anschürest|anschüret|anschürte|anschürtest|anschürten|anschürtet|schüre an|schürst an|schürt an|schürest an|schüret an|schürte an|schürtest an|schürten an|schürtet an|schüren an|schür an|anzuschüren|anschürend|anschürende|anschürenden|anschürender|anschürendes|anschürendem|angeschürt|angeschürte|angeschürten|angeschürter|angeschürtes|angeschürtem	
 anschwanken	-	课程基础词汇	摇晃着过来	anschwanke|anschwankst|anschwankt|anschwankest|anschwanket|anschwankte|anschwanktest|anschwankten|anschwanktet|schwanke an|schwankst an|schwankt an|schwankest an|schwanket an|schwankte an|schwanktest an|schwankten an|schwanktet an|schwanken an|schwank an|anzuschwanken|anschwankend|anschwankende|anschwankenden|anschwankender|anschwankendes|anschwankendem|angeschwankt|angeschwankte|angeschwankten|angeschwankter|angeschwanktes|angeschwanktem	
@@ -79994,7 +79994,7 @@ aufschirren	-	课程基础词汇	套马具	aufschirre|aufschirrst|aufschirrt|auf
 aufschlecken	-	课程基础词汇	舔食	aufschlecke|aufschleckst|aufschleckt|aufschleckest|aufschlecket|aufschleckte|aufschlecktest|aufschleckten|aufschlecktet|schlecke auf|schleckst auf|schleckt auf|schleckest auf|schlecket auf|schleckte auf|schlecktest auf|schleckten auf|schlecktet auf|schlecken auf|schleck auf|aufzuschlecken|aufschleckend|aufschleckende|aufschleckenden|aufschleckender|aufschleckendes|aufschleckendem|aufgeschleckt|aufgeschleckte|aufgeschleckten|aufgeschleckter|aufgeschlecktes|aufgeschlecktem	
 aufschlürfen	-	课程基础词汇	啜饮	aufschlürfe|aufschlürfst|aufschlürft|aufschlürfest|aufschlürfet|aufschlürfte|aufschlürftest|aufschlürften|aufschlürftet|schlürfe auf|schlürfst auf|schlürft auf|schlürfest auf|schlürfet auf|schlürfte auf|schlürftest auf|schlürften auf|schlürftet auf|schlürfen auf|schlürf auf|aufzuschlürfen|aufschlürfend|aufschlürfende|aufschlürfenden|aufschlürfender|aufschlürfendes|aufschlürfendem|aufgeschlürft|aufgeschlürfte|aufgeschlürften|aufgeschlürfter|aufgeschlürftes|aufgeschlürftem	
 aufschmettern	-	课程基础词汇	猛摔在地	aufschmettere|aufschmettre|aufschmetterst|aufschmettert|aufschmetterte|aufschmettertest|aufschmetterten|aufschmettertet|schmettere auf|schmettre auf|schmetterst auf|schmettert auf|schmetterte auf|schmettertest auf|schmetterten auf|schmettertet auf|schmettern auf|schmetter auf|aufzuschmettern|aufschmetternd|aufschmetternde|aufschmetternden|aufschmetternder|aufschmetterndes|aufschmetterndem|aufgeschmettert|aufgeschmetterte|aufgeschmetterten|aufgeschmetterter|aufgeschmettertes|aufgeschmettertem	
-aufschmieren	-	课程基础词汇	涂抹上	aufschmiere|aufschmierst|aufschmiert|aufschmierest|aufschmieret|aufschmierte|aufschmiertest|aufschmierten|aufschmiertet|schmiere auf|schmierst auf|schmiert auf|schmierest auf|schmieret auf|schmierte auf|schmiertest auf|schmierten auf|schmiertet auf|schmieren auf|schmier auf|aufzuschmieren|aufschmierend|aufschmierende|aufschmierenden|aufschmierender|aufschmierendes|aufschmierendem|aufschmierter|aufschmiertes|aufschmiertem	
+aufschmieren	-	课程基础词汇	涂抹上	aufschmiere|aufschmierst|aufschmiert|aufschmierest|aufschmieret|aufschmierte|aufschmiertest|aufschmierten|aufschmiertet|schmiere auf|schmierst auf|schmiert auf|schmierest auf|schmieret auf|schmierte auf|schmiertest auf|schmierten auf|schmiertet auf|schmieren auf|schmier auf|aufzuschmieren|aufschmierend|aufschmierende|aufschmierenden|aufschmierender|aufschmierendes|aufschmierendem|aufgeschmiert|aufgeschmierte|aufgeschmierten|aufgeschmierter|aufgeschmiertes|aufgeschmiertem	
 aufschnallen	-	课程基础词汇	扣带解开；扣上	aufschnalle|aufschnallst|aufschnallt|aufschnallest|aufschnallet|aufschnallte|aufschnalltest|aufschnallten|aufschnalltet|schnalle auf|schnallst auf|schnallt auf|schnallest auf|schnallet auf|schnallte auf|schnalltest auf|schnallten auf|schnalltet auf|schnallen auf|schnall auf|aufzuschnallen|aufschnallend|aufschnallende|aufschnallenden|aufschnallender|aufschnallendes|aufschnallendem|aufgeschnallt|aufgeschnallte|aufgeschnallten|aufgeschnallter|aufgeschnalltes|aufgeschnalltem	
 aufschnellen	-	课程基础词汇	猛地弹起	aufschnelle|aufschnellst|aufschnellt|aufschnellest|aufschnellet|aufschnellte|aufschnelltest|aufschnellten|aufschnelltet|schnelle auf|schnellst auf|schnellt auf|schnellest auf|schnellet auf|schnellte auf|schnelltest auf|schnellten auf|schnelltet auf|schnellen auf|schnell auf|aufzuschnellen|aufschnellend|aufschnellende|aufschnellenden|aufschnellender|aufschnellendes|aufschnellendem|aufgeschnellt|aufgeschnellte|aufgeschnellten|aufgeschnellter|aufgeschnelltes|aufgeschnelltem	
 aufschnüren	-	课程基础词汇	解开系带	aufschnüre|aufschnürst|aufschnürt|aufschnürest|aufschnüret|aufschnürte|aufschnürtest|aufschnürten|aufschnürtet|schnüre auf|schnürst auf|schnürt auf|schnürest auf|schnüret auf|schnürte auf|schnürtest auf|schnürten auf|schnürtet auf|schnüren auf|schnür auf|aufzuschnüren|aufschnürend|aufschnürende|aufschnürenden|aufschnürender|aufschnürendes|aufschnürendem|aufgeschnürt|aufgeschnürte|aufgeschnürten|aufgeschnürter|aufgeschnürtes|aufgeschnürtem	
@@ -80124,7 +80124,7 @@ ausschleudern	-	课程与技术	甩干离心	ausschleudere|ausschleudre|ausschle
 ausschlüpfen	-	课程基础词汇	孵化出壳	ausschlüpfe|ausschlüpfst|ausschlüpft|ausschlüpfest|ausschlüpfet|ausschlüpfte|ausschlüpftest|ausschlüpften|ausschlüpftet|schlüpfe aus|schlüpfst aus|schlüpft aus|schlüpfest aus|schlüpfet aus|schlüpfte aus|schlüpftest aus|schlüpften aus|schlüpftet aus|schlüpfen aus|schlüpf aus|auszuschlüpfen|ausschlüpfend|ausschlüpfende|ausschlüpfenden|ausschlüpfender|ausschlüpfendes|ausschlüpfendem|ausgeschlüpft|ausgeschlüpfte|ausgeschlüpften|ausgeschlüpfter|ausgeschlüpftes|ausgeschlüpftem	
 ausschlürfen	-	课程基础词汇	啜干	ausschlürfe|ausschlürfst|ausschlürft|ausschlürfest|ausschlürfet|ausschlürfte|ausschlürftest|ausschlürften|ausschlürftet|schlürfe aus|schlürfst aus|schlürft aus|schlürfest aus|schlürfet aus|schlürfte aus|schlürftest aus|schlürften aus|schlürftet aus|schlürfen aus|schlürf aus|auszuschlürfen|ausschlürfend|ausschlürfende|ausschlürfenden|ausschlürfender|ausschlürfendes|ausschlürfendem|ausgeschlürft|ausgeschlürfte|ausgeschlürften|ausgeschlürfter|ausgeschlürftes|ausgeschlürftem	
 ausschmelzen	-	材料科学	熔出	ausschmelze|ausschmilzt|ausschmelzt|ausschmelzest|ausschmelzet|ausschmolz|ausschmolzest|ausschmolzen|ausschmolzt|ausschmölze|ausschmölzest|ausschmölzen|ausschmölzet|schmelze aus|schmilzt aus|schmelzt aus|schmelzest aus|schmelzet aus|schmolz aus|schmolzest aus|schmolzen aus|schmolzt aus|schmölze aus|schmölzest aus|schmölzen aus|schmölzet aus|schmelzen aus|schmilz aus|auszuschmelzen|ausschmelzend|ausschmelzende|ausschmelzenden|ausschmelzender|ausschmelzendes|ausschmelzendem|ausgeschmolzen|ausgeschmolzene|ausgeschmolzenen|ausgeschmolzener|ausgeschmolzenes|ausgeschmolzenem	
-ausschmieren	-	课程基础词汇	涂抹内壁	ausschmiere|ausschmierst|ausschmiert|ausschmierest|ausschmieret|ausschmierte|ausschmiertest|ausschmierten|ausschmiertet|schmiere aus|schmierst aus|schmiert aus|schmierest aus|schmieret aus|schmierte aus|schmiertest aus|schmierten aus|schmiertet aus|schmieren aus|schmier aus|auszuschmieren|ausschmierend|ausschmierende|ausschmierenden|ausschmierender|ausschmierendes|ausschmierendem|ausschmierter|ausschmiertes|ausschmiertem	
+ausschmieren	-	课程基础词汇	涂抹内壁	ausschmiere|ausschmierst|ausschmiert|ausschmierest|ausschmieret|ausschmierte|ausschmiertest|ausschmierten|ausschmiertet|schmiere aus|schmierst aus|schmiert aus|schmierest aus|schmieret aus|schmierte aus|schmiertest aus|schmierten aus|schmiertet aus|schmieren aus|schmier aus|auszuschmieren|ausschmierend|ausschmierende|ausschmierenden|ausschmierender|ausschmierendes|ausschmierendem|ausgeschmiert|ausgeschmierte|ausgeschmierten|ausgeschmierter|ausgeschmiertes|ausgeschmiertem	
 ausschnauben	-	课程基础词汇	擤净鼻子	ausschnaube|ausschnaubst|ausschnaubt|ausschnaubest|ausschnaubet|ausschnaubte|ausschnaubtest|ausschnaubten|ausschnaubtet|schnaube aus|schnaubst aus|schnaubt aus|schnaubest aus|schnaubet aus|schnaubte aus|schnaubtest aus|schnaubten aus|schnaubtet aus|schnauben aus|schnaub aus|auszuschnauben|ausschnaubend|ausschnaubende|ausschnaubenden|ausschnaubender|ausschnaubendes|ausschnaubendem|ausgeschnaubt|ausgeschnaubte|ausgeschnaubten|ausgeschnaubter|ausgeschnaubtes|ausgeschnaubtem	
 ausschnaufen	-	课程基础词汇	喘口气	ausschnaufe|ausschnaufst|ausschnauft|ausschnaufest|ausschnaufet|ausschnaufte|ausschnauftest|ausschnauften|ausschnauftet|schnaufe aus|schnaufst aus|schnauft aus|schnaufest aus|schnaufet aus|schnaufte aus|schnauftest aus|schnauften aus|schnauftet aus|schnaufen aus|schnauf aus|auszuschnaufen|ausschnaufend|ausschnaufende|ausschnaufenden|ausschnaufender|ausschnaufendes|ausschnaufendem|ausgeschnauft|ausgeschnaufte|ausgeschnauften|ausgeschnaufter|ausgeschnauftes|ausgeschnauftem	
 ausschneuzen	-	课程基础词汇	擤鼻涕	ausschneuze|ausschneuzt|ausschneuzest|ausschneuzet|ausschneuzte|ausschneuztest|ausschneuzten|ausschneuztet|schneuze aus|schneuzt aus|schneuzest aus|schneuzet aus|schneuzte aus|schneuztest aus|schneuzten aus|schneuztet aus|schneuzen aus|schneuz aus|auszuschneuzen|ausschneuzend|ausschneuzende|ausschneuzenden|ausschneuzender|ausschneuzendes|ausschneuzendem|ausgeschneuzt|ausgeschneuzte|ausgeschneuzten|ausgeschneuzter|ausgeschneuztes|ausgeschneuztem	
@@ -80530,7 +80530,7 @@ hinschicken	-	课程基础词汇	派去	hinschicke|hinschickst|hinschickt|hinsch
 hinschlagen	-	课程基础词汇	重重摔倒	hinschlage|hinschlägst|hinschlägt|hinschlagt|hinschlagest|hinschlaget|hinschlug|hinschlugst|hinschlugen|hinschlugt|hinschlüge|hinschlügest|hinschlügen|hinschlüget|schlage hin|schlägst hin|schlägt hin|schlagt hin|schlagest hin|schlaget hin|schlug hin|schlugst hin|schlugen hin|schlugt hin|schlüge hin|schlügest hin|schlügen hin|schlüget hin|schlagen hin|schlag hin|hinzuschlagen|hinschlagend|hinschlagende|hinschlagenden|hinschlagender|hinschlagendes|hinschlagendem|hingeschlagen|hingeschlagene|hingeschlagenen|hingeschlagener|hingeschlagenes|hingeschlagenem	
 hinschleppen	-	课程基础词汇	拖延难熬	hinschleppe|hinschleppst|hinschleppt|hinschleppest|hinschleppet|hinschleppte|hinschlepptest|hinschleppten|hinschlepptet|schleppe hin|schleppst hin|schleppt hin|schleppest hin|schleppet hin|schleppte hin|schlepptest hin|schleppten hin|schlepptet hin|schleppen hin|schlepp hin|hinzuschleppen|hinschleppend|hinschleppende|hinschleppenden|hinschleppender|hinschleppendes|hinschleppendem|hingeschleppt|hingeschleppte|hingeschleppten|hingeschleppter|hingeschlepptes|hingeschlepptem	
 hinschludern	-	课程基础词汇	马虎了事	hinschludere|hinschludre|hinschluderst|hinschludert|hinschluderte|hinschludertest|hinschluderten|hinschludertet|schludere hin|schludre hin|schluderst hin|schludert hin|schluderte hin|schludertest hin|schluderten hin|schludertet hin|schludern hin|schluder hin|hinzuschludern|hinschludernd|hinschludernde|hinschludernden|hinschludernder|hinschluderndes|hinschluderndem|hingeschludert|hingeschluderte|hingeschluderten|hingeschluderter|hingeschludertes|hingeschludertem	
-hinschmieren	-	课程基础词汇	潦草涂写	hinschmiere|hinschmierst|hinschmiert|hinschmierest|hinschmieret|hinschmierte|hinschmiertest|hinschmierten|hinschmiertet|schmiere hin|schmierst hin|schmiert hin|schmierest hin|schmieret hin|schmierte hin|schmiertest hin|schmierten hin|schmiertet hin|schmieren hin|schmier hin|hinzuschmieren|hinschmierend|hinschmierende|hinschmierenden|hinschmierender|hinschmierendes|hinschmierendem|hinschmierter|hinschmiertes|hinschmiertem	
+hinschmieren	-	课程基础词汇	潦草涂写	hinschmiere|hinschmierst|hinschmiert|hinschmierest|hinschmieret|hinschmierte|hinschmiertest|hinschmierten|hinschmiertet|schmiere hin|schmierst hin|schmiert hin|schmierest hin|schmieret hin|schmierte hin|schmiertest hin|schmierten hin|schmiertet hin|schmieren hin|schmier hin|hinzuschmieren|hinschmierend|hinschmierende|hinschmierenden|hinschmierender|hinschmierendes|hinschmierendem|hingeschmiert|hingeschmierte|hingeschmierten|hingeschmierter|hingeschmiertes|hingeschmiertem	
 hinsiechen	-	课程基础词汇	病恹恹拖日子	hinsieche|hinsiechst|hinsiecht|hinsiechest|hinsiechet|hinsiechte|hinsiechtest|hinsiechten|hinsiechtet|sieche hin|siechst hin|siecht hin|siechest hin|siechet hin|siechte hin|siechtest hin|siechten hin|siechtet hin|siechen hin|siech hin|hinzusiechen|hinsiechend|hinsiechende|hinsiechenden|hinsiechender|hinsiechendes|hinsiechendem|hingesiecht|hingesiechte|hingesiechten|hingesiechter|hingesiechtes|hingesiechtem	
 hinsinken	-	课程基础词汇	瘫倒	hinsinke|hinsinkst|hinsinkt|hinsinkest|hinsinket|hinsank|hinsankst|hinsanken|hinsankt|hinsänke|hinsänkest|hinsänken|hinsänket|sinke hin|sinkst hin|sinkt hin|sinkest hin|sinket hin|sank hin|sankst hin|sanken hin|sankt hin|sänke hin|sänkest hin|sänken hin|sänket hin|sinken hin|sink hin|hinzusinken|hinsinkend|hinsinkende|hinsinkenden|hinsinkender|hinsinkendes|hinsinkendem|hingesunken|hingesunkene|hingesunkenen|hingesunkener|hingesunkenes|hingesunkenem	
 hinströmen	-	课程基础词汇	涌去	hinströme|hinströmst|hinströmt|hinströmest|hinströmet|hinströmte|hinströmtest|hinströmten|hinströmtet|ströme hin|strömst hin|strömt hin|strömest hin|strömet hin|strömte hin|strömtest hin|strömten hin|strömtet hin|strömen hin|ström hin|hinzuströmen|hinströmend|hinströmende|hinströmenden|hinströmender|hinströmendes|hinströmendem|hingeströmt|hingeströmte|hingeströmten|hingeströmter|hingeströmtes|hingeströmtem	
@@ -81913,7 +81913,7 @@ ebben	-	物理	退潮；逐渐平息	ebbe|ebbst|ebbt|ebbest|ebbet|ebbte|ebbtest|
 effundieren	-	物理	渗流，经小孔逸出	effundiere|effundierst|effundiert|effundierest|effundieret|effundierte|effundiertest|effundierten|effundiertet|effundierend|effundierende|effundierenden|effundierender|effundierendes|effundierendem|effundierter|effundiertes|effundiertem	
 flotieren	-	物理	浮选，使微粒上浮	flotiere|flotierst|flotiert|flotierest|flotieret|flotierte|flotiertest|flotierten|flotiertet|flotierend|flotierende|flotierenden|flotierender|flotierendes|flotierendem|flotierter|flotiertes|flotiertem	
 fluidisieren	-	物理	流态化，使呈流体状	fluidisiere|fluidisierst|fluidisiert|fluidisierest|fluidisieret|fluidisierte|fluidisiertest|fluidisierten|fluidisiertet|fluidisierend|fluidisierende|fluidisierenden|fluidisierender|fluidisierendes|fluidisierendem|fluidisierter|fluidisiertes|fluidisiertem	
-gieren	-	工程力学	贪求；偏航（绕竖轴）	giere|gierst|giert|gierest|gieret|gierte|giertest|gierten|giertet|gierend|gierende|gierenden|gierender|gierendes|gierendem|gierter|giertes|giertem	
+gieren	-	工程力学	偏航（绕竖轴转动）；贪求	giere|gierst|giert|gierest|gieret|gierte|giertest|gierten|giertet|gierend|gierende|gierenden|gierender|gierendes|gierendem|gegiert|gegierte|gegierten|gegierter|gegiertes|gegiertem	
 kavitieren	-	物理	发生空化，产生空蚀气泡	kavitiere|kavitierst|kavitiert|kavitierest|kavitieret|kavitierte|kavitiertest|kavitierten|kavitiertet|kavitierend|kavitierende|kavitierenden|kavitierender|kavitierendes|kavitierendem|kavitierter|kavitiertes|kavitiertem	
 kentern	-	物理	（船只）倾覆，翻沉	kentere|kentre|kenterst|kentert|kenterte|kentertest|kenterten|kentertet|kenter|kenternd|kenternde|kenternden|kenternder|kenterndes|kenterndem|gekentert|gekenterte|gekenterten|gekenterter|gekentertes|gekentertem	
 knallen	-	物理	砰地炸响，发出巨响	knalle|knallst|knallt|knallest|knallet|knallte|knalltest|knallten|knalltet|knall|knallend|knallende|knallenden|knallender|knallendes|knallendem|geknallt|geknallte|geknallten|geknallter|geknalltes|geknalltem	
@@ -82269,130 +82269,136 @@ Filmfestspiele	-	课程基础词汇	电影节	Filmfestspielen
 Hundstage	-	课程基础词汇	三伏天，盛夏	Hundstagen	
 Flohsamenschalen	-	医学技术	车前子壳		
 Belange	-	学术德语	利益，事务，有关事项	Belangen	
-Abfallbeauftragte	Abfallbeauftragten	课程基础词汇	废弃物管理专员	Abfallbeauftragten|Abfallbeauftragter	der|die
-Abgesandte	Abgesandten	课程基础词汇	使节，特使	Abgesandten|Abgesandter	der|die
-Abtrünnige	Abtrünnigen	课程基础词汇	叛离者	Abtrünnigen|Abtrünniger	der|die
-Adlige	Adligen	课程基础词汇	贵族	Adligen|Adliger|Adelige|Adeligen|Adeliger	der|die
-Alleinstehende	Alleinstehenden	课程基础词汇	单身者	Alleinstehenden|Alleinstehender	der|die
-Andersdenkende	Andersdenkenden	课程基础词汇	持异见者	Andersdenkenden|Andersdenkender	der|die
-Angehörige	Angehörigen	课程基础词汇	家属；成员	Angehörigen|Angehöriger	der|die
-Antisemitismusbeauftragte	Antisemitismusbeauftragten	课程基础词汇	反犹主义事务专员	Antisemitismusbeauftragten|Antisemitismusbeauftragter	der|die
-Anverwandte	Anverwandten	课程基础词汇	亲属	Anverwandten|Anverwandter	der|die
-Asylberechtigte	Asylberechtigten	课程基础词汇	有庇护资格者	Asylberechtigten|Asylberechtigter	der|die
-Asylsuchende	Asylsuchenden	课程基础词汇	寻求庇护者	Asylsuchenden|Asylsuchender	der|die
-Aufsichtsratsvorsitzende	Aufsichtsratsvorsitzenden	课程基础词汇	监事会主席	Aufsichtsratsvorsitzenden|Aufsichtsratsvorsitzender	der|die
-Aufständische	Aufständischen	课程基础词汇	起义者，叛乱者	Aufständischen|Aufständischer	der|die
-Auserwählte	Auserwählten	课程基础词汇	被选中者	Auserwählten|Auserwählter	der|die
-Auslandsdeutsche	Auslandsdeutschen	课程基础词汇	海外德国人	Auslandsdeutschen|Auslandsdeutscher	der|die
-Ausschussvorsitzende	Ausschussvorsitzenden	课程基础词汇	委员会主席	Ausschussvorsitzenden|Ausschussvorsitzender	der|die
-Auszubildende	Auszubildenden	课程基础词汇	学徒	Auszubildenden|Auszubildender	der|die
-Außerirdische	Außerirdischen	课程基础词汇	外星人	Außerirdischen|Außerirdischer	der|die
-Bundesbeauftragte	Bundesbeauftragten	课程基础词汇	联邦专员	Bundesbeauftragten|Bundesbeauftragter	der|die
-Bundestagsabgeordnete	Bundestagsabgeordneten	课程基础词汇	联邦议院议员	Bundestagsabgeordneten|Bundestagsabgeordneter	der|die
-Bundesvorsitzende	Bundesvorsitzenden	课程基础词汇	全国主席	Bundesvorsitzenden|Bundesvorsitzender	der|die
-Bürgerbeauftragte	Bürgerbeauftragten	课程基础词汇	公民事务专员	Bürgerbeauftragten|Bürgerbeauftragter	der|die
-Delegierte	Delegierten	课程基础词汇	代表	Delegierten|Delegierter	der|die
-Drogenabhängige	Drogenabhängigen	医学技术	药物成瘾者	Drogenabhängigen|Drogenabhängiger	der|die
-Drogentote	Drogentoten	课程基础词汇	吸毒致死者	Drogentoten|Drogentoter	der|die
-Filmschaffende	Filmschaffenden	课程基础词汇	电影工作者	Filmschaffenden|Filmschaffender	der|die
-Forschende	Forschenden	课程基础词汇	研究者	Forschenden|Forschender	der|die
-Fraktionsvorsitzende	Fraktionsvorsitzenden	课程基础词汇	议会党团主席	Fraktionsvorsitzenden|Fraktionsvorsitzender	der|die
-Freiwillige	Freiwilligen	课程基础词汇	志愿者	Freiwilligen|Freiwilliger	der|die
-Gefahrgutbeauftragte	Gefahrgutbeauftragten	课程基础词汇	危险品专员	Gefahrgutbeauftragten|Gefahrgutbeauftragter	der|die
-Geflüchtete	Geflüchteten	课程基础词汇	难民	Geflüchteten|Geflüchteter	der|die
-Gehörlose	Gehörlosen	课程基础词汇	聋人	Gehörlosen|Gehörloser	der|die
-Geistliche	Geistlichen	课程基础词汇	神职人员	Geistlichen|Geistlicher	der
-Generalbevollmächtigte	Generalbevollmächtigten	课程基础词汇	全权代表	Generalbevollmächtigten|Generalbevollmächtigter	der|die
-Gesalbte	Gesalbten	课程基础词汇	受膏者	Gesalbten|Gesalbter	der|die
-Gesandte	Gesandten	课程基础词汇	公使	Gesandten|Gesandter	der|die
-Geschädigte	Geschädigten	课程基础词汇	受害人	Geschädigten|Geschädigter	der|die
-Gesetzlose	Gesetzlosen	课程基础词汇	法外之徒	Gesetzlosen|Gesetzloser	der|die
-Großindustrielle	Großindustriellen	课程基础词汇	大工业家	Großindustriellen|Großindustrieller	der|die
-Halbstarke	Halbstarken	课程基础词汇	不良青年	Halbstarken|Halbstarker	der
-Hauptbeschuldigte	Hauptbeschuldigten	课程基础词汇	主要嫌疑人	Hauptbeschuldigten|Hauptbeschuldigter	der|die
-Hausangestellte	Hausangestellten	课程基础词汇	家政雇员	Hausangestellten|Hausangestellter	der|die
-Heilige	Heiligen	课程基础词汇	圣人	Heiligen|Heiliger	der|die
-Heimatlose	Heimatlosen	课程基础词汇	无家可归者	Heimatlosen|Heimatloser	der|die
-Heimatvertriebene	Heimatvertriebenen	课程基础词汇	被驱逐者	Heimatvertriebenen|Heimatvertriebener	der|die
-Heroinabhängige	Heroinabhängigen	医学技术	海洛因成瘾者	Heroinabhängigen|Heroinabhängiger	der|die
-Hinterbliebene	Hinterbliebenen	课程基础词汇	遗属	Hinterbliebenen|Hinterbliebener	der|die
-Homosexuelle	Homosexuellen	课程基础词汇	同性恋者	Homosexuellen|Homosexueller	der|die
-Hygienebeauftragte	Hygienebeauftragten	课程基础词汇	卫生专员	Hygienebeauftragten|Hygienebeauftragter	der|die
-Integrationsbeauftragte	Integrationsbeauftragten	课程基础词汇	融合事务专员	Integrationsbeauftragten|Integrationsbeauftragter	der|die
-Intellektuelle	Intellektuellen	课程基础词汇	知识分子	Intellektuellen|Intellektueller	der|die
-Intersexuelle	Intersexuellen	课程基础词汇	双性人	Intersexuellen|Intersexueller	der|die
-Jugendliche	Jugendlichen	课程基础词汇	青少年	Jugendlichen|Jugendlicher	der|die
-Kleinkriminelle	Kleinkriminellen	课程基础词汇	小偷小摸者	Kleinkriminellen|Kleinkrimineller	der|die
-Kriegsgefangene	Kriegsgefangenen	课程基础词汇	战俘	Kriegsgefangenen|Kriegsgefangener	der|die
-Kriegsversehrte	Kriegsversehrten	课程基础词汇	伤残军人	Kriegsversehrten|Kriegsversehrter	der|die
-Kriminelle	Kriminellen	课程基础词汇	罪犯	Kriminellen|Krimineller	der|die
-Kulturschaffende	Kulturschaffenden	课程基础词汇	文化工作者	Kulturschaffenden|Kulturschaffender	der|die
-Kunstschaffende	Kunstschaffenden	课程基础词汇	艺术工作者	Kunstschaffenden|Kunstschaffender	der|die
-Landesbeauftragte	Landesbeauftragten	课程基础词汇	州专员	Landesbeauftragten|Landesbeauftragter	der|die
-Landesdatenschutzbeauftragte	Landesdatenschutzbeauftragten	计算机技术	州数据保护专员	Landesdatenschutzbeauftragten|Landesdatenschutzbeauftragter	der|die
-Landtagsabgeordnete	Landtagsabgeordneten	课程基础词汇	州议员	Landtagsabgeordneten|Landtagsabgeordneter	der|die
-Langzeitarbeitslose	Langzeitarbeitslosen	课程基础词汇	长期失业者	Langzeitarbeitslosen|Langzeitarbeitsloser	der|die
-Leichtverletzte	Leichtverletzten	课程基础词汇	轻伤员	Leichtverletzten|Leichtverletzter	der|die
-Liberale	Liberalen	课程基础词汇	自由派人士	Liberalen|Liberaler	der|die
-Liebende	Liebenden	课程基础词汇	恋人	Liebenden|Liebender	der|die
-Linksradikale	Linksradikalen	课程基础词汇	极左分子	Linksradikalen|Linksradikaler	der|die
-Minderjährige	Minderjährigen	课程基础词汇	未成年人	Minderjährigen|Minderjähriger	der|die
-Mitangeklagte	Mitangeklagten	课程基础词汇	共同被告	Mitangeklagten|Mitangeklagter	der|die
-Mitgefangene	Mitgefangenen	课程基础词汇	难友	Mitgefangenen|Mitgefangener	der|die
-Nachgeborene	Nachgeborenen	课程基础词汇	后辈	Nachgeborenen|Nachgeborener	der|die
-Obdachlose	Obdachlosen	课程基础词汇	无家可归者	Obdachlosen|Obdachloser	der|die
-Oppositionelle	Oppositionellen	课程基础词汇	反对派人士	Oppositionellen|Oppositioneller	der|die
-Parteivorsitzende	Parteivorsitzenden	课程基础词汇	党主席	Parteivorsitzenden|Parteivorsitzender	der|die
-Privatgelehrte	Privatgelehrten	课程基础词汇	独立学者	Privatgelehrten|Privatgelehrter	der|die
-Prominente	Prominenten	课程基础词汇	名人	Prominenten|Prominenter	der|die
-Protestierende	Protestierenden	课程基础词汇	抗议者	Protestierenden|Protestierender	der|die
-Prozessbevollmächtigte	Prozessbevollmächtigten	课程基础词汇	诉讼代理人	Prozessbevollmächtigten|Prozessbevollmächtigter	der|die
-Pädophile	Pädophilen	课程基础词汇	恋童癖者	Pädophilen|Pädophiler	der|die
-Radikale	Radikalen	课程基础词汇	激进分子	Radikalen|Radikaler	der|die
-Ratsvorsitzende	Ratsvorsitzenden	课程基础词汇	理事会主席	Ratsvorsitzenden|Ratsvorsitzender	der|die
-Rechtsgelehrte	Rechtsgelehrten	课程基础词汇	法学家	Rechtsgelehrten|Rechtsgelehrter	der|die
-Sachverständige	Sachverständigen	课程基础词汇	鉴定专家	Sachverständigen|Sachverständiger	der|die
-Scheintote	Scheintoten	课程基础词汇	假死者	Scheintoten|Scheintoter	der|die
-Schiffbrüchige	Schiffbrüchigen	课程基础词汇	遭海难者	Schiffbrüchigen|Schiffbrüchiger	der|die
-Schutzbefohlene	Schutzbefohlenen	课程基础词汇	受保护人	Schutzbefohlenen|Schutzbefohlener	der|die
-Schutzheilige	Schutzheiligen	课程基础词汇	主保圣人	Schutzheiligen|Schutzheiliger	der|die
-Schwule	Schwulen	课程基础词汇	男同性恋者	Schwulen|Schwuler	der
-Sehbehinderte	Sehbehinderten	课程基础词汇	视障者	Sehbehinderten|Sehbehinderter	der|die
-Staatenlose	Staatenlosen	课程基础词汇	无国籍者	Staatenlosen|Staatenloser	der|die
-Unparteiische	Unparteiischen	课程基础词汇	裁判	Unparteiischen|Unparteiischer	der|die
-Verlobte	Verlobten	课程基础词汇	未婚夫，未婚妻	Verlobten|Verlobter	der|die
-Verstorbene	Verstorbenen	课程基础词汇	逝者	Verstorbenen|Verstorbener	der|die
-Klassenerste	Klassenersten	课程基础词汇	班级第一	Klassenersten|Klassenerster	der|die
-Abfertigungsbeamte	Abfertigungsbeamten	课程基础词汇	办理手续的官员	Abfertigungsbeamten|Abfertigungsbeamter	der
-Finanzbeamte	Finanzbeamten	课程基础词汇	税务官员	Finanzbeamten|Finanzbeamter	der
-Grenzbeamte	Grenzbeamten	课程基础词汇	边检官员	Grenzbeamten|Grenzbeamter	der
-Justizbeamte	Justizbeamten	课程基础词汇	司法官员	Justizbeamten|Justizbeamter	der
-Kriminalbeamte	Kriminalbeamten	课程基础词汇	刑警	Kriminalbeamten|Kriminalbeamter	der
-Polizeibeamte	Polizeibeamten	课程基础词汇	警察	Polizeibeamten|Polizeibeamter	der
-Postbeamte	Postbeamten	课程基础词汇	邮政职员	Postbeamten|Postbeamter	der
-Regierungsbeamte	Regierungsbeamten	课程基础词汇	政府官员	Regierungsbeamten|Regierungsbeamter	der
-Bundesfreiwillige	Bundesfreiwilligen	课程基础词汇	联邦志愿者	Bundesfreiwilligen|Bundesfreiwilliger	der|die
-Brandschutzbeauftragte	Brandschutzbeauftragten	课程基础词汇	消防安全专员	Brandschutzbeauftragten|Brandschutzbeauftragter	der|die
-Gefreite	Gefreiten	课程基础词汇	一等兵	Gefreiten|Gefreiter	der|die
-Gläubige	Gläubigen	课程基础词汇	信徒	Gläubigen	der|die
-Jahrgangsbeste	Jahrgangsbesten	课程基础词汇	同届第一名	Jahrgangsbesten|Jahrgangsbester	der|die
-Neuvermählte	Neuvermählten	课程基础词汇	新婚者	Neuvermählten|Neuvermählter	der|die
+Abfallbeauftragte	Abfallbeauftragten	课程基础词汇	废弃物管理专员	Abfallbeauftragten|Abfallbeauftragter|Abfallbeauftragtem	der|die
+Abgesandte	Abgesandten	课程基础词汇	使节，特使	Abgesandten|Abgesandter|Abgesandtem	der|die
+Abtrünnige	Abtrünnigen	课程基础词汇	叛离者	Abtrünnigen|Abtrünniger|Abtrünnigem	der|die
+Adlige	Adligen	课程基础词汇	贵族	Adligen|Adliger|Adelige|Adeligen|Adeliger|Adligem	der|die
+Alleinstehende	Alleinstehenden	课程基础词汇	单身者	Alleinstehenden|Alleinstehender|Alleinstehendem	der|die
+Andersdenkende	Andersdenkenden	课程基础词汇	持异见者	Andersdenkenden|Andersdenkender|Andersdenkendem	der|die
+Angehörige	Angehörigen	课程基础词汇	家属；成员	Angehörigen|Angehöriger|Angehörigem	der|die
+Antisemitismusbeauftragte	Antisemitismusbeauftragten	课程基础词汇	反犹主义事务专员	Antisemitismusbeauftragten|Antisemitismusbeauftragter|Antisemitismusbeauftragtem	der|die
+Anverwandte	Anverwandten	课程基础词汇	亲属	Anverwandten|Anverwandter|Anverwandtem	der|die
+Asylberechtigte	Asylberechtigten	课程基础词汇	有庇护资格者	Asylberechtigten|Asylberechtigter|Asylberechtigtem	der|die
+Asylsuchende	Asylsuchenden	课程基础词汇	寻求庇护者	Asylsuchenden|Asylsuchender|Asylsuchendem	der|die
+Aufsichtsratsvorsitzende	Aufsichtsratsvorsitzenden	课程基础词汇	监事会主席	Aufsichtsratsvorsitzenden|Aufsichtsratsvorsitzender|Aufsichtsratsvorsitzendem	der|die
+Aufständische	Aufständischen	课程基础词汇	起义者，叛乱者	Aufständischen|Aufständischer|Aufständischem	der|die
+Auserwählte	Auserwählten	课程基础词汇	被选中者	Auserwählten|Auserwählter|Auserwähltem	der|die
+Auslandsdeutsche	Auslandsdeutschen	课程基础词汇	海外德国人	Auslandsdeutschen|Auslandsdeutscher|Auslandsdeutschem	der|die
+Ausschussvorsitzende	Ausschussvorsitzenden	课程基础词汇	委员会主席	Ausschussvorsitzenden|Ausschussvorsitzender|Ausschussvorsitzendem	der|die
+Auszubildende	Auszubildenden	课程基础词汇	学徒	Auszubildenden|Auszubildender|Auszubildendem	der|die
+Außerirdische	Außerirdischen	课程基础词汇	外星人	Außerirdischen|Außerirdischer|Außerirdischem	der|die
+Bundesbeauftragte	Bundesbeauftragten	课程基础词汇	联邦专员	Bundesbeauftragten|Bundesbeauftragter|Bundesbeauftragtem	der|die
+Bundestagsabgeordnete	Bundestagsabgeordneten	课程基础词汇	联邦议院议员	Bundestagsabgeordneten|Bundestagsabgeordneter|Bundestagsabgeordnetem	der|die
+Bundesvorsitzende	Bundesvorsitzenden	课程基础词汇	全国主席	Bundesvorsitzenden|Bundesvorsitzender|Bundesvorsitzendem	der|die
+Bürgerbeauftragte	Bürgerbeauftragten	课程基础词汇	公民事务专员	Bürgerbeauftragten|Bürgerbeauftragter|Bürgerbeauftragtem	der|die
+Delegierte	Delegierten	课程基础词汇	代表	Delegierten|Delegierter|Delegiertem	der|die
+Drogenabhängige	Drogenabhängigen	医学技术	药物成瘾者	Drogenabhängigen|Drogenabhängiger|Drogenabhängigem	der|die
+Drogentote	Drogentoten	课程基础词汇	吸毒致死者	Drogentoten|Drogentoter|Drogentotem	der|die
+Filmschaffende	Filmschaffenden	课程基础词汇	电影工作者	Filmschaffenden|Filmschaffender|Filmschaffendem	der|die
+Forschende	Forschenden	课程基础词汇	研究者	Forschenden|Forschender|Forschendem	der|die
+Fraktionsvorsitzende	Fraktionsvorsitzenden	课程基础词汇	议会党团主席	Fraktionsvorsitzenden|Fraktionsvorsitzender|Fraktionsvorsitzendem	der|die
+Freiwillige	Freiwilligen	课程基础词汇	志愿者	Freiwilligen|Freiwilliger|Freiwilligem	der|die
+Gefahrgutbeauftragte	Gefahrgutbeauftragten	课程基础词汇	危险品专员	Gefahrgutbeauftragten|Gefahrgutbeauftragter|Gefahrgutbeauftragtem	der|die
+Geflüchtete	Geflüchteten	课程基础词汇	难民	Geflüchteten|Geflüchteter|Geflüchtetem	der|die
+Gehörlose	Gehörlosen	课程基础词汇	聋人	Gehörlosen|Gehörloser|Gehörlosem	der|die
+Geistliche	Geistlichen	课程基础词汇	神职人员	Geistlichen|Geistlicher|Geistlichem	der
+Generalbevollmächtigte	Generalbevollmächtigten	课程基础词汇	全权代表	Generalbevollmächtigten|Generalbevollmächtigter|Generalbevollmächtigtem	der|die
+Gesalbte	Gesalbten	课程基础词汇	受膏者	Gesalbten|Gesalbter|Gesalbtem	der|die
+Gesandte	Gesandten	课程基础词汇	公使	Gesandten|Gesandter|Gesandtem	der|die
+Geschädigte	Geschädigten	课程基础词汇	受害人	Geschädigten|Geschädigter|Geschädigtem	der|die
+Gesetzlose	Gesetzlosen	课程基础词汇	法外之徒	Gesetzlosen|Gesetzloser|Gesetzlosem	der|die
+Großindustrielle	Großindustriellen	课程基础词汇	大工业家	Großindustriellen|Großindustrieller|Großindustriellem	der|die
+Halbstarke	Halbstarken	课程基础词汇	不良青年	Halbstarken|Halbstarker|Halbstarkem	der
+Hauptbeschuldigte	Hauptbeschuldigten	课程基础词汇	主要嫌疑人	Hauptbeschuldigten|Hauptbeschuldigter|Hauptbeschuldigtem	der|die
+Hausangestellte	Hausangestellten	课程基础词汇	家政雇员	Hausangestellten|Hausangestellter|Hausangestelltem	der|die
+Heilige	Heiligen	课程基础词汇	圣人	Heiligen|Heiliger|Heiligem	der|die
+Heimatlose	Heimatlosen	课程基础词汇	无家可归者	Heimatlosen|Heimatloser|Heimatlosem	der|die
+Heimatvertriebene	Heimatvertriebenen	课程基础词汇	被驱逐者	Heimatvertriebenen|Heimatvertriebener|Heimatvertriebenem	der|die
+Heroinabhängige	Heroinabhängigen	医学技术	海洛因成瘾者	Heroinabhängigen|Heroinabhängiger|Heroinabhängigem	der|die
+Hinterbliebene	Hinterbliebenen	课程基础词汇	遗属	Hinterbliebenen|Hinterbliebener|Hinterbliebenem	der|die
+Homosexuelle	Homosexuellen	课程基础词汇	同性恋者	Homosexuellen|Homosexueller|Homosexuellem	der|die
+Hygienebeauftragte	Hygienebeauftragten	课程基础词汇	卫生专员	Hygienebeauftragten|Hygienebeauftragter|Hygienebeauftragtem	der|die
+Integrationsbeauftragte	Integrationsbeauftragten	课程基础词汇	融合事务专员	Integrationsbeauftragten|Integrationsbeauftragter|Integrationsbeauftragtem	der|die
+Intellektuelle	Intellektuellen	课程基础词汇	知识分子	Intellektuellen|Intellektueller|Intellektuellem	der|die
+Intersexuelle	Intersexuellen	课程基础词汇	双性人	Intersexuellen|Intersexueller|Intersexuellem	der|die
+Jugendliche	Jugendlichen	课程基础词汇	青少年	Jugendlichen|Jugendlicher|Jugendlichem	der|die
+Kleinkriminelle	Kleinkriminellen	课程基础词汇	小偷小摸者	Kleinkriminellen|Kleinkrimineller|Kleinkriminellem	der|die
+Kriegsgefangene	Kriegsgefangenen	课程基础词汇	战俘	Kriegsgefangenen|Kriegsgefangener|Kriegsgefangenem	der|die
+Kriegsversehrte	Kriegsversehrten	课程基础词汇	伤残军人	Kriegsversehrten|Kriegsversehrter|Kriegsversehrtem	der|die
+Kriminelle	Kriminellen	课程基础词汇	罪犯	Kriminellen|Krimineller|Kriminellem	der|die
+Kulturschaffende	Kulturschaffenden	课程基础词汇	文化工作者	Kulturschaffenden|Kulturschaffender|Kulturschaffendem	der|die
+Kunstschaffende	Kunstschaffenden	课程基础词汇	艺术工作者	Kunstschaffenden|Kunstschaffender|Kunstschaffendem	der|die
+Landesbeauftragte	Landesbeauftragten	课程基础词汇	州专员	Landesbeauftragten|Landesbeauftragter|Landesbeauftragtem	der|die
+Landesdatenschutzbeauftragte	Landesdatenschutzbeauftragten	计算机技术	州数据保护专员	Landesdatenschutzbeauftragten|Landesdatenschutzbeauftragter|Landesdatenschutzbeauftragtem	der|die
+Landtagsabgeordnete	Landtagsabgeordneten	课程基础词汇	州议员	Landtagsabgeordneten|Landtagsabgeordneter|Landtagsabgeordnetem	der|die
+Langzeitarbeitslose	Langzeitarbeitslosen	课程基础词汇	长期失业者	Langzeitarbeitslosen|Langzeitarbeitsloser|Langzeitarbeitslosem	der|die
+Leichtverletzte	Leichtverletzten	课程基础词汇	轻伤员	Leichtverletzten|Leichtverletzter|Leichtverletztem	der|die
+Liberale	Liberalen	课程基础词汇	自由派人士	Liberalen|Liberaler|Liberalem	der|die
+Liebende	Liebenden	课程基础词汇	恋人	Liebenden|Liebender|Liebendem	der|die
+Linksradikale	Linksradikalen	课程基础词汇	极左分子	Linksradikalen|Linksradikaler|Linksradikalem	der|die
+Minderjährige	Minderjährigen	课程基础词汇	未成年人	Minderjährigen|Minderjähriger|Minderjährigem	der|die
+Mitangeklagte	Mitangeklagten	课程基础词汇	共同被告	Mitangeklagten|Mitangeklagter|Mitangeklagtem	der|die
+Mitgefangene	Mitgefangenen	课程基础词汇	难友	Mitgefangenen|Mitgefangener|Mitgefangenem	der|die
+Nachgeborene	Nachgeborenen	课程基础词汇	后辈	Nachgeborenen|Nachgeborener|Nachgeborenem	der|die
+Obdachlose	Obdachlosen	课程基础词汇	无家可归者	Obdachlosen|Obdachloser|Obdachlosem	der|die
+Oppositionelle	Oppositionellen	课程基础词汇	反对派人士	Oppositionellen|Oppositioneller|Oppositionellem	der|die
+Parteivorsitzende	Parteivorsitzenden	课程基础词汇	党主席	Parteivorsitzenden|Parteivorsitzender|Parteivorsitzendem	der|die
+Privatgelehrte	Privatgelehrten	课程基础词汇	独立学者	Privatgelehrten|Privatgelehrter|Privatgelehrtem	der|die
+Prominente	Prominenten	课程基础词汇	名人	Prominenten|Prominenter|Prominentem	der|die
+Protestierende	Protestierenden	课程基础词汇	抗议者	Protestierenden|Protestierender|Protestierendem	der|die
+Prozessbevollmächtigte	Prozessbevollmächtigten	课程基础词汇	诉讼代理人	Prozessbevollmächtigten|Prozessbevollmächtigter|Prozessbevollmächtigtem	der|die
+Pädophile	Pädophilen	课程基础词汇	恋童癖者	Pädophilen|Pädophiler|Pädophilem	der|die
+Radikale	Radikalen	课程基础词汇	激进分子	Radikalen|Radikaler|Radikalem	der|die
+Ratsvorsitzende	Ratsvorsitzenden	课程基础词汇	理事会主席	Ratsvorsitzenden|Ratsvorsitzender|Ratsvorsitzendem	der|die
+Rechtsgelehrte	Rechtsgelehrten	课程基础词汇	法学家	Rechtsgelehrten|Rechtsgelehrter|Rechtsgelehrtem	der|die
+Sachverständige	Sachverständigen	课程基础词汇	鉴定专家	Sachverständigen|Sachverständiger|Sachverständigem	der|die
+Scheintote	Scheintoten	课程基础词汇	假死者	Scheintoten|Scheintoter|Scheintotem	der|die
+Schiffbrüchige	Schiffbrüchigen	课程基础词汇	遭海难者	Schiffbrüchigen|Schiffbrüchiger|Schiffbrüchigem	der|die
+Schutzbefohlene	Schutzbefohlenen	课程基础词汇	受保护人	Schutzbefohlenen|Schutzbefohlener|Schutzbefohlenem	der|die
+Schutzheilige	Schutzheiligen	课程基础词汇	主保圣人	Schutzheiligen|Schutzheiliger|Schutzheiligem	der|die
+Schwule	Schwulen	课程基础词汇	男同性恋者	Schwulen|Schwuler|Schwulem	der
+Sehbehinderte	Sehbehinderten	课程基础词汇	视障者	Sehbehinderten|Sehbehinderter|Sehbehindertem	der|die
+Staatenlose	Staatenlosen	课程基础词汇	无国籍者	Staatenlosen|Staatenloser|Staatenlosem	der|die
+Unparteiische	Unparteiischen	课程基础词汇	裁判	Unparteiischen|Unparteiischer|Unparteiischem	der|die
+Verlobte	Verlobten	课程基础词汇	未婚夫，未婚妻	Verlobten|Verlobter|Verlobtem	der|die
+Verstorbene	Verstorbenen	课程基础词汇	逝者	Verstorbenen|Verstorbener|Verstorbenem	der|die
+Klassenerste	Klassenersten	课程基础词汇	班级第一	Klassenersten|Klassenerster|Klassenerstem	der|die
+Abfertigungsbeamte	Abfertigungsbeamten	课程基础词汇	办理手续的官员	Abfertigungsbeamten|Abfertigungsbeamter|Abfertigungsbeamtem	der
+Finanzbeamte	Finanzbeamten	课程基础词汇	税务官员	Finanzbeamten|Finanzbeamter|Finanzbeamtem	der
+Grenzbeamte	Grenzbeamten	课程基础词汇	边检官员	Grenzbeamten|Grenzbeamter|Grenzbeamtem	der
+Justizbeamte	Justizbeamten	课程基础词汇	司法官员	Justizbeamten|Justizbeamter|Justizbeamtem	der
+Kriminalbeamte	Kriminalbeamten	课程基础词汇	刑警	Kriminalbeamten|Kriminalbeamter|Kriminalbeamtem	der
+Polizeibeamte	Polizeibeamten	课程基础词汇	警察	Polizeibeamten|Polizeibeamter|Polizeibeamtem	der
+Postbeamte	Postbeamten	课程基础词汇	邮政职员	Postbeamten|Postbeamter|Postbeamtem	der
+Regierungsbeamte	Regierungsbeamten	课程基础词汇	政府官员	Regierungsbeamten|Regierungsbeamter|Regierungsbeamtem	der
+Bundesfreiwillige	Bundesfreiwilligen	课程基础词汇	联邦志愿者	Bundesfreiwilligen|Bundesfreiwilliger|Bundesfreiwilligem	der|die
+Brandschutzbeauftragte	Brandschutzbeauftragten	课程基础词汇	消防安全专员	Brandschutzbeauftragten|Brandschutzbeauftragter|Brandschutzbeauftragtem	der|die
+Gefreite	Gefreiten	课程基础词汇	一等兵	Gefreiten|Gefreiter|Gefreitem	der|die
+Gläubige	Gläubigen	课程基础词汇	信徒	Gläubigen|Gläubiger|Gläubigem	der|die
+Jahrgangsbeste	Jahrgangsbesten	课程基础词汇	同届第一名	Jahrgangsbesten|Jahrgangsbester|Jahrgangsbestem	der|die
+Neuvermählte	Neuvermählten	课程基础词汇	新婚者	Neuvermählten|Neuvermählter|Neuvermähltem	der|die
 Prostituierte	Prostituierten	课程基础词汇	妓女	Prostituierten	die
 Schwangere	Schwangeren	课程基础词汇	孕妇	Schwangeren	die
 Geschnetzelte	-	课程基础词汇	肉丝烩	Geschnetzelten|Geschnetzeltes	das
 Geselchte	-	课程基础词汇	熏肉	Geselchten|Geselchtes	das
-Neugeborene	Neugeborenen	医学技术	新生儿	Neugeborenen|Neugeborenes	das
-Studieninteressierte	Studieninteressierten	学术德语	有意报读大学的人	Studieninteressierten|Studieninteressierter	der|die
-Vortragende	Vortragenden	学术德语	报告人	Vortragenden|Vortragender	der|die
-Handlungsreisende	Handlungsreisenden	课程基础词汇	推销员	Handlungsreisenden|Handlungsreisender	der|die
-Forschungsreisende	Forschungsreisenden	课程基础词汇	探险考察者	Forschungsreisenden|Forschungsreisender	der|die
-Europaabgeordnete	Europaabgeordneten	课程基础词汇	欧洲议会议员	Europaabgeordneten|Europaabgeordneter	der|die
-Hotelangestellte	Hotelangestellten	课程基础词汇	酒店员工	Hotelangestellten|Hotelangestellter	der|die
-Verwaltungsangestellte	Verwaltungsangestellten	课程基础词汇	行政职员	Verwaltungsangestellten|Verwaltungsangestellter	der|die
-Tatverdächtige	Tatverdächtigen	课程基础词汇	犯罪嫌疑人	Tatverdächtigen|Tatverdächtiger	der|die
-Stubenälteste	Stubenältesten	课程基础词汇	寝室长	Stubenältesten|Stubenältester	der|die
-Beschuldigte	Beschuldigten	课程基础词汇	被指控者，犯罪嫌疑人	Beschuldigten|Beschuldigter	der|die
-Andersgläubige	Andersgläubigen	课程基础词汇	信仰不同宗教的人	Andersgläubigen|Andersgläubiger	der|die
-Altgläubige	Altgläubigen	课程基础词汇	旧礼仪派信徒	Altgläubigen|Altgläubiger	der|die
-Alkoholkranke	Alkoholkranken	医学技术	酒精依赖患者	Alkoholkranken|Alkoholkranker	der|die
+Neugeborene	Neugeborenen	医学技术	新生儿	Neugeborenen|Neugeborenes|Neugeborenem	das
+Studieninteressierte	Studieninteressierten	学术德语	有意报读大学的人	Studieninteressierten|Studieninteressierter|Studieninteressiertem	der|die
+Vortragende	Vortragenden	学术德语	报告人	Vortragenden|Vortragender|Vortragendem	der|die
+Handlungsreisende	Handlungsreisenden	课程基础词汇	推销员	Handlungsreisenden|Handlungsreisender|Handlungsreisendem	der|die
+Forschungsreisende	Forschungsreisenden	课程基础词汇	探险考察者	Forschungsreisenden|Forschungsreisender|Forschungsreisendem	der|die
+Europaabgeordnete	Europaabgeordneten	课程基础词汇	欧洲议会议员	Europaabgeordneten|Europaabgeordneter|Europaabgeordnetem	der|die
+Hotelangestellte	Hotelangestellten	课程基础词汇	酒店员工	Hotelangestellten|Hotelangestellter|Hotelangestelltem	der|die
+Verwaltungsangestellte	Verwaltungsangestellten	课程基础词汇	行政职员	Verwaltungsangestellten|Verwaltungsangestellter|Verwaltungsangestelltem	der|die
+Tatverdächtige	Tatverdächtigen	课程基础词汇	犯罪嫌疑人	Tatverdächtigen|Tatverdächtiger|Tatverdächtigem	der|die
+Stubenälteste	Stubenältesten	课程基础词汇	寝室长	Stubenältesten|Stubenältester|Stubenältestem	der|die
+Beschuldigte	Beschuldigten	课程基础词汇	被指控者，犯罪嫌疑人	Beschuldigten|Beschuldigter|Beschuldigtem	der|die
+Andersgläubige	Andersgläubigen	课程基础词汇	信仰不同宗教的人	Andersgläubigen|Andersgläubiger|Andersgläubigem	der|die
+Altgläubige	Altgläubigen	课程基础词汇	旧礼仪派信徒	Altgläubigen|Altgläubiger|Altgläubigem	der|die
+Alkoholkranke	Alkoholkranken	医学技术	酒精依赖患者	Alkoholkranken|Alkoholkranker|Alkoholkrankem	der|die
 Brünette	Brünetten	课程基础词汇	深褐发女子	Brünetten	die
+Beamte	Beamten	课程基础词汇	公务员，官员	Beamten|Beamter|Beamtem	der
+Verwandte	Verwandten	课程基础词汇	亲戚	Verwandten|Verwandter|Verwandtem	der|die
+Bekannte	Bekannten	课程基础词汇	熟人	Bekannten|Bekannter|Bekanntem	der|die
+Kranke	Kranken	课程基础词汇	病人	Kranken|Kranker|Krankem	der|die
+Reisende	Reisenden	课程基础词汇	旅客	Reisenden|Reisender|Reisendem	der|die
+Tote	Toten	课程基础词汇	死者	Toten|Toter|Totem	der|die
