@@ -55,6 +55,8 @@ class TestGlossary(unittest.TestCase):
                          senses('Verfügung', '支配；zur Verfügung stehen：可供使用；指令'))
         self.assertEqual('<p>1. der：微米</p><p>2. das：千分尺</p>',
                          senses('Mikrometer', 'der：微米；das：千分尺'))
+        self.assertEqual('<p>1. 过孔，通孔</p><p>2. TSV：硅通孔</p>',
+                         senses('Via', '过孔，通孔；TSV：硅通孔'))
         self.assertEqual('<p>1. 铺开</p><p>2. sich ausbreiten：传播</p>',
                          senses('ausbreiten', '铺开；sich ausbreiten：传播'))
 
