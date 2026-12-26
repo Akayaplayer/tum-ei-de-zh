@@ -20,7 +20,7 @@
 
 ## 在 Mac 上使用
 
-仅支持 macOS 自带的「词典」，不支持 Windows、iPhone 和 iPad。其他系统可以直接在网页上搜索[词条表](terms.tsv)。
+仅支持 macOS 自带的「词典」，不支持 Windows、iPhone 和 iPad。其他系统可以在网页上搜索[词条表](terms.tsv)。
 
 1. 从[发布页](https://github.com/Ayakaplayer/tum-ei-de-zh/releases/latest)下载 EI-Glossary.zip 并解压。
 2. 打开「词典」，点「文件 → 打开词典文件夹」，把 EI-Glossary.dictionary 放进去。
