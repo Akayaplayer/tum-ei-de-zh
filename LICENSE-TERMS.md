@@ -4,7 +4,7 @@
 
 可以自由使用、修改和再分发，包括商业用途，条件是：
 
-- 注明来源：TUM EI 德汉简体专业词典，https://github.com/Ayakaplayer/tum-ei-de-zh
+- 注明来源：德汉简体专业词典，https://github.com/Ayakaplayer/tum-ei-de-zh
 - 说明是否做过修改
 - 修改后的词条以相同许可发布
 
