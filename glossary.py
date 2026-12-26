@@ -1,7 +1,9 @@
 """Build the standalone glossary, or check proposed terminology changes."""
 import argparse
+import collections
 import csv
 import html
+import json
 import os
 from pathlib import Path
 import plistlib
@@ -11,6 +13,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parent
 HEAD = ['lemma', 'plural', 'subject', 'zh_CN', 'aliases', 'gender']
+COUNTS = ROOT / 'counts.tsv'
 GENDERS = ('der', 'die', 'das')
 # Under a noun, "zur Verfügung stehen：可供使用" is a fixed phrase, not a further
 # meaning. "der：…；das：…" and verb patterns like "achten auf：…" are meanings.
@@ -49,7 +52,36 @@ def read_terms(path=ROOT / 'terms.tsv'):
     return terms
 
 
-def render_entry(word, subject, plural, meaning, gender=''):
+def read_counts(path=COUNTS):
+    """How often each word occurs in the course files. The file is optional."""
+    if not path.exists():
+        return {}
+    counts = {}
+    with path.open(encoding='utf-8', newline='') as stream:
+        rows = csv.reader(stream, delimiter='\t')
+        if next(rows, []) != ['lemma', 'count']:
+            raise ValueError('Unexpected counts header')
+        for line, row in enumerate(rows, 2):
+            if len(row) != 2 or row[0] in counts or not re.fullmatch('[1-9][0-9]{0,6}', row[1]):
+                raise ValueError(f'Counts line {line}: expected a new word and its count')
+            counts[row[0]] = int(row[1])
+    return counts
+
+
+def write_counts(terms, scan, path=COUNTS):
+    """Publish totals from the private scan, for words already in the glossary only."""
+    total = collections.Counter()
+    for line in scan.read_text(encoding='utf-8').splitlines():
+        total.update(json.loads(line)[1])
+    known = {word: total[word] for word in sorted(terms) if total[word] > 0}
+    if not known:
+        raise ValueError('No glossary words in the scan. Kept previous counts.')
+    path.write_text('lemma\tcount\n' + ''.join(f'{w}\t{n}\n' for w, n in known.items()),
+                    encoding='utf-8')
+    return known
+
+
+def render_entry(word, subject, plural, meaning, gender='', count=0):
     senses = list(dict.fromkeys(part.strip() for part in meaning.split('；') if part.strip()))
     if not senses:
         raise ValueError(f'No meaning for {word}')
@@ -68,10 +100,11 @@ def render_entry(word, subject, plural, meaning, gender=''):
             lines += f'<p>{number}. {text}</p>'
     note = ' · '.join(filter(None, [subject, gender.replace('|', '/'),
                                     '' if plural == '-' else f'Pl. {plural}']))
-    return f'<h1>{html.escape(word)}</h1>{lines}<p><small>{html.escape(note)}</small></p>'
+    seen = f'<small>TUM EI 课程资料中出现 {count} 次</small>' if count else ''
+    return f'<h1>{html.escape(word)}</h1>{lines}<p><small>{html.escape(note)}</small></p>{seen}'
 
 
-def build(terms, kit):
+def build(terms, kit, counts):
     out = ROOT / 'build'
     out.mkdir(exist_ok=True)
     kit = kit.resolve()
@@ -81,7 +114,8 @@ def build(terms, kit):
             print(f'<d:entry id="e{i}" d:title="{word}">', file=xml)
             for form in [word] + sorted(forms):
                 print(f'<d:index d:value="{form}" d:title="{word}"/>', file=xml)
-            print(render_entry(word, subject, plural, meaning, gender) + '</d:entry>', file=xml)
+            print(render_entry(word, subject, plural, meaning, gender, counts.get(word, 0))
+                  + '</d:entry>', file=xml)
         print('</d:dictionary>', file=xml)
     name = '德汉简体 · EI 专业术语'
     info = dict(CFBundleIdentifier='org.eiglossary.dezh.terms', CFBundleName=name,
@@ -101,8 +135,14 @@ def build(terms, kit):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--kit', type=Path, help='path to build_dict.sh')
+    parser.add_argument('--counts', type=Path, help='private scan output to summarise in counts.tsv')
     args = parser.parse_args()
     data = read_terms()
     print(len(data), 'entries')
+    if args.counts:
+        write_counts(data, args.counts)
+    seen = read_counts()
+    if args.counts:
+        print(len(seen), 'words with counts')
     if args.kit:
-        build(data, args.kit)
+        build(data, args.kit, seen)

@@ -1,6 +1,7 @@
 *
 !/.gitignore
 !/terms.tsv
+!/counts.tsv
 !/glossary.py
 !/test_glossary.py
 !/DefaultStyle.css

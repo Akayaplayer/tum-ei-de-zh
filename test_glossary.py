@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from glossary import read_terms, render_entry
+from glossary import read_counts, read_terms, render_entry, write_counts
 
 
 class TestGlossary(unittest.TestCase):
@@ -57,6 +57,26 @@ class TestGlossary(unittest.TestCase):
                          senses('Mikrometer', 'der：微米；das：千分尺'))
         self.assertEqual('<p>1. 铺开</p><p>2. sich ausbreiten：传播</p>',
                          senses('ausbreiten', '铺开；sich ausbreiten：传播'))
+
+    def test_counts_only_cover_glossary_words(self):
+        with tempfile.TemporaryDirectory() as folder:
+            scan, out = Path(folder, 'counts'), Path(folder, 'counts.tsv')
+            self.assertEqual({}, read_counts(out))
+            scan.write_text('["Kurs", {"Strom": 2, "Mustermann": 5}]\n["Kurs", {"Strom": 3}]\n')
+            write_counts({'Strom': (), 'Netz': ()}, scan, out)
+            self.assertEqual('lemma\tcount\nStrom\t5\n', out.read_text())
+            self.assertEqual({'Strom': 5}, read_counts(out))
+            scan.write_text('["Kurs", {"Mustermann": 5}]\n')
+            with self.assertRaises(ValueError):
+                write_counts({'Strom': ()}, scan, out)
+            self.assertEqual({'Strom': 5}, read_counts(out))
+            for wrong in ['Strom\t0', 'Strom\t-1', 'Strom\tx', 'Strom', 'Strom\t1\nStrom\t2']:
+                out.write_text(f'lemma\tcount\n{wrong}\n')
+                with self.assertRaises(ValueError):
+                    read_counts(out)
+        self.assertTrue(render_entry('Strom', '电路理论', 'Ströme', '电流', 'der', 5).endswith(
+            '</small></p><small>TUM EI 课程资料中出现 5 次</small>'))
+        self.assertNotIn('出现', render_entry('Strom', '电路理论', 'Ströme', '电流', 'der'))
 
     def test_gender_shown_below_senses(self):
         terms = read_terms()
