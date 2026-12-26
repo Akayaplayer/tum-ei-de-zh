@@ -43,8 +43,20 @@ class TestGlossary(unittest.TestCase):
 
     def test_senses_before_metadata(self):
         self.assertEqual(render_entry('Abbildung', '数学', 'Abbildungen', '映射；插图'),
-                         '<h1>Abbildung</h1><p>映射</p><p>插图</p>'
+                         '<h1>Abbildung</h1><p>1. 映射</p><p>2. 插图</p>'
                          '<p><small>数学 · Pl. Abbildungen</small></p>')
+
+    def test_only_distinct_meanings_are_numbered(self):
+        def senses(word, meaning):
+            return render_entry(word, '学术德语', '-', meaning).split('</h1>')[1].split('<p><small>')[0]
+        self.assertEqual('<p>桌子</p>', senses('Tisch', '桌子'))
+        self.assertEqual('<p>房屋</p><p>nach Hause：回家</p>', senses('Haus', '房屋；nach Hause：回家'))
+        self.assertEqual('<p>1. 支配</p><p class="u">zur Verfügung stehen：可供使用</p><p>2. 指令</p>',
+                         senses('Verfügung', '支配；zur Verfügung stehen：可供使用；指令'))
+        self.assertEqual('<p>1. der：微米</p><p>2. das：千分尺</p>',
+                         senses('Mikrometer', 'der：微米；das：千分尺'))
+        self.assertEqual('<p>1. 铺开</p><p>2. sich ausbreiten：传播</p>',
+                         senses('ausbreiten', '铺开；sich ausbreiten：传播'))
 
     def test_gender_shown_below_senses(self):
         terms = read_terms()
@@ -75,5 +87,5 @@ class TestGlossary(unittest.TestCase):
         self.assertIn('bezeichnet', forms)
         html = render_entry('bezeichnen', subject, plural, meaning, gender)
         self.assertEqual('', gender)
-        self.assertIn('<p>表示，指的是</p><p>把……称为……</p><p>标明，标记</p>', html)
+        self.assertIn('<p>1. 表示，指的是</p><p>2. 把……称为……</p><p>3. 标明，标记</p>', html)
         self.assertNotIn('Pl.', html)
