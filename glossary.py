@@ -117,7 +117,7 @@ def build(terms, kit, counts):
             print(render_entry(word, subject, plural, meaning, gender, counts.get(word, 0))
                   + '</d:entry>', file=xml)
         print('</d:dictionary>', file=xml)
-    name = '德汉简体 · EI 专业术语'
+    name = '德汉词典 · EI 专业术语'
     info = dict(CFBundleIdentifier='org.eiglossary.dezh.terms', CFBundleName=name,
                 CFBundleDisplayName=name, CFBundleShortVersionString='1.1.0',
                 DCSDictionaryCSS='DefaultStyle.css',

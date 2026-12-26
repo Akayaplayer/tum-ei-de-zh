@@ -15,7 +15,7 @@
 
 例如 Dotierung 的复数为 Dotierungen。构建时自动收录复数，并为不以 n、s、a 或 i 结尾的复数补充与格复数（Maxima、Modi 等外来复数的与格不加 n）。词组（如 spezifische Widerstände）只收录所填复数，其余变格写入 aliases。词形可以包含句点和撇号，如 z. B.、Don't-Care-Stelle。额外形式可放入 aliases。优先补充复合词、小众术语、同义写法和变格。无法确认的译法请在 PR 中标明疑问，避免将硬拆词当成正式定义。
 
-counts.tsv 是词条在课程资料中的出现次数，由 `python3 glossary.py --counts 扫描结果` 生成，请勿手改。它只含 terms.tsv 已有的词，次数按原形的写法统计，不含变格形式。
+counts.tsv 是词条在课程资料中的出现次数，由 `python3 glossary.py --counts 扫描结果` 生成，请勿手改。它只含 terms.tsv 已有的词，次数按原形的写法统计，不含变格形式。目前只统计大写开头、至少四个字母的单词，因此动词、形容词、词组和 CPU、UTF-8 等缩写没有次数，带数字的复合词可能把其中一部分计入别的词。次数只作参考。
 
 提交前运行 `python3 glossary.py` 和 `python3 -m unittest`。PR 中说明学科、增改数量、可复查的示例。禁止上传课件、试题原文、截图、扫描缓存、个人资料、密钥或第三方词库。只提交有权公开的原创内容。代码变更请单独提 PR，维护者审核后再合并。
 
