@@ -24789,7 +24789,7 @@ Zeugnis	Zeugnisse	课程与技术	成绩单，证明	Zeugnisses|Zeugnissen	das
 Lohn	Löhne	课程基础词汇	工资	Lohns|Lohnes|Löhnen	der
 Urlaub	Urlaube	课程基础词汇	休假	Urlaubes|Urlaubs|Urlauben	der
 Kündigung	Kündigungen	课程基础词汇	解约通知		die
-Vorgesetzte	-	课程基础词汇	上级，领导		die
+Vorgesetzte	Vorgesetzten	课程基础词汇	上级，领导	Vorgesetzten|Vorgesetzter	der|die
 Plagiat	Plagiate	学术德语	抄袭	Plagiates|Plagiats|Plagiaten	das
 Recherche	Recherchen	学术德语	资料检索		die
 Supermarkt	Supermärkte	课程基础词汇	超市	Supermarkts|Supermarktes|Supermärkten	der
@@ -27046,7 +27046,7 @@ Periodogramm	Periodogramme	信号处理	周期图	Periodogramms|Periodogrammen	d
 Kurzzeitspektrum	Kurzzeitspektren	信号处理	短时频谱	Kurzzeitspektra|Kurzzeitspektrums	das
 Wavelet-Zerlegung	Wavelet-Zerlegungen	信号处理	小波分解		die
 Hilbert-Transformierte	Hilbert-Transformierte	信号处理	希尔伯特变换结果	Hilbert-Transformierten	die
-Einhüllende	Einhüllende	信号处理	包络线	Einhüllenden|Einhüllender	die
+Einhüllende	Einhüllenden	信号处理	包络线	Einhüllenden|Einhüllender	die
 Momentanfrequenz	Momentanfrequenzen	信号处理	瞬时频率		die
 Momentanphase	Momentanphasen	信号处理	瞬时相位		die
 Spektralsubtraktion	Spektralsubtraktionen	信号处理	谱减法		die
@@ -62059,7 +62059,7 @@ Besamung	Besamungen	课程基础词汇	授精		die
 Besänftigung	Besänftigungen	课程基础词汇	安抚		die
 Besatzung	Besatzungen	课程基础词汇	全体乘员；占领		die
 Beschädigung	Beschädigungen	课程与技术	损坏		die
-Beschaffung	-	课程与技术	采购		die
+Beschaffung	Beschaffungen	课程与技术	采购		die
 Beschallung	Beschallungen	课程与技术	扩声；超声处理		die
 Beschämung	Beschämungen	课程基础词汇	羞愧		die
 Beschattung	Beschattungen	课程与技术	遮阳		die
@@ -62381,7 +62381,7 @@ Bibelabschnitt	Bibelabschnitte	课程基础词汇	圣经章节段落	Bibelabschn
 Frontabschnitt	Frontabschnitte	课程基础词汇	前线地段	Frontabschnitts|Frontabschnittes|Frontabschnitten	der
 Grenzabschnitt	Grenzabschnitte	课程基础词汇	边境地段	Grenzabschnittes|Grenzabschnitts|Grenzabschnitten	der
 Straßenabschnitt	Straßenabschnitte	课程基础词汇	路段	Straßenabschnittes|Straßenabschnitts|Straßenabschnitten	der
-Technikfolgenabschätzung	-	课程与技术	技术影响评估		die
+Technikfolgenabschätzung	Technikfolgenabschätzungen	课程与技术	技术影响评估		die
 Fluchtabsicht	Fluchtabsichten	课程基础词汇	逃跑意图		die
 Heiratsabsicht	Heiratsabsichten	课程基础词汇	结婚意向		die
 Hochschulabsolvent	Hochschulabsolventen	课程基础词汇	高校毕业生		der
@@ -62805,13 +62805,13 @@ Arsenbelastung	Arsenbelastungen	课程与技术	砷污染		die
 Bleibelastung	Bleibelastungen	课程与技术	铅污染		die
 Emissionsbelastung	Emissionsbelastungen	课程与技术	排放负荷		die
 Quecksilberbelastung	Quecksilberbelastungen	课程与技术	汞污染		die
-Salzbelastung	-	课程与技术	盐分负荷		die
+Salzbelastung	Salzbelastungen	课程与技术	盐分负荷		die
 Durchschnittsbelastung	Durchschnittsbelastungen	课程与技术	平均负荷		die
 Außenbeleuchtung	Außenbeleuchtungen	课程与技术	室外照明		die
 Innenbeleuchtung	Innenbeleuchtungen	课程与技术	室内照明		die
 Ersatzbeleuchtung	Ersatzbeleuchtungen	电能技术	应急备用照明		die
 Gasbeleuchtung	Gasbeleuchtungen	课程与技术	煤气照明		die
-Unterbodenbeleuchtung	-	课程与技术	车底氛围灯		die
+Unterbodenbeleuchtung	Unterbodenbeleuchtungen	课程与技术	车底氛围灯		die
 Instrumentenbeleuchtung	Instrumentenbeleuchtungen	课程与技术	仪表照明		die
 Nachbemerkung	Nachbemerkungen	学术德语	后记，补充说明		die
 Vogelbeobachter	Vogelbeobachter	课程基础词汇	观鸟者	Vogelbeobachters|Vogelbeobachtern	der
@@ -63391,7 +63391,7 @@ Flexodruck	Flexodrucke	课程与技术	柔版印刷	Flexodrucks|Flexodruckes|Fle
 Gegendruck	Gegendrücke	工程力学	背压，反压力	Gegendrucks|Gegendruckes|Gegendrücken	der
 Gleichdruck	Gleichdrücke	物理	等压	Gleichdrucks|Gleichdrücken	der
 Sonderdruck	Sonderdrucke	学术德语	单行本，抽印本	Sonderdrucks|Sonderdruckes|Sonderdrucken	der
-Unterdruck	-	物理	负压	Unterdrucks	der
+Unterdruck	Unterdrücke	物理	负压	Unterdrucks|Unterdruckes|Unterdrücken	der
 Vordruck	Vordrucke	课程基础词汇	印好的表格	Vordrucks|Vordruckes|Vordrucken	der
 Zweitdruck	Zweitdrucke	学术德语	第二次印刷	Zweitdruckes|Zweitdrucks|Zweitdrucken	der
 Kartoffeldruck	-	课程基础词汇	土豆版画	Kartoffeldrucks|Kartoffeldruckes	der
@@ -63437,10 +63437,10 @@ Rätselecke	Rätselecken	课程基础词汇	谜语专栏		die
 Abschreckungseffekt	Abschreckungseffekte	课程基础词汇	威慑效果	Abschreckungseffektes|Abschreckungseffekts|Abschreckungseffekten	der
 Dominoeffekt	Dominoeffekte	课程基础词汇	多米诺效应	Dominoeffektes|Dominoeffekts|Dominoeffekten	der
 Impfeffekt	Impfeffekte	医学技术	接种效果	Impfeffekts|Impfeffektes|Impfeffekten	der
-Lotoseffekt	-	材料科学	荷叶效应	Lotoseffektes|Lotoseffekts	der
+Lotoseffekt	Lotoseffekte	材料科学	荷叶效应	Lotoseffekts|Lotoseffektes|Lotoseffekten	der
 Placeboeffekt	Placeboeffekte	医学技术	安慰剂效应	Placeboeffektes|Placeboeffekts|Placeboeffekten	der
 Überraschungseffekt	Überraschungseffekte	课程基础词汇	出其不意的效果	Überraschungseffektes|Überraschungseffekts|Überraschungseffekten	der
-Wasserfalleffekt	-	课程与技术	瀑布效应	Wasserfalleffektes|Wasserfalleffekts	der
+Wasserfalleffekt	Wasserfalleffekte	课程与技术	瀑布效应	Wasserfalleffekts|Wasserfalleffektes|Wasserfalleffekten	der
 Gravitationslinseneffekt	Gravitationslinseneffekte	物理	引力透镜效应	Gravitationslinseneffektes|Gravitationslinseneffekts|Gravitationslinseneffekten	der
 Lüftungseffizienz	Lüftungseffizienzen	课程与技术	通风效率		die
 Bilderbuchehe	Bilderbuchehen	课程基础词汇	模范婚姻		die
@@ -63540,7 +63540,7 @@ Spieleinsatz	Spieleinsätze	课程基础词汇	赌注；出场比赛	Spieleinsat
 Taleinschnitt	Taleinschnitte	课程与技术	山谷切口	Taleinschnittes|Taleinschnitts|Taleinschnitten	der
 Fehleinschätzung	Fehleinschätzungen	课程基础词汇	误判		die
 Amtseinsetzung	Amtseinsetzungen	课程基础词汇	授职典礼		die
-Zahlungseinstellung	-	课程基础词汇	停止支付		die
+Zahlungseinstellung	Zahlungseinstellungen	课程基础词汇	停止支付		die
 Tageseinteilung	Tageseinteilungen	课程基础词汇	日程安排		die
 Bohneneintopf	Bohneneintöpfe	课程基础词汇	豆子炖菜	Bohneneintopfes|Bohneneintopfs|Bohneneintöpfen	der
 Klassenbucheintrag	Klassenbucheinträge	课程基础词汇	班级日志记录	Klassenbucheintrags|Klassenbucheintrages|Klassenbucheinträgen	der
@@ -63954,7 +63954,7 @@ Rasterfahndung	Rasterfahndungen	课程基础词汇	数据比对追缉		die
 Schleierfahndung	Schleierfahndungen	课程基础词汇	边境地区临检排查		die
 Steuerfahndung	Steuerfahndungen	课程基础词汇	税务稽查		die
 Öffentlichkeitsfahndung	Öffentlichkeitsfahndungen	课程基础词汇	公开通缉		die
-Alkoholfahne	-	课程基础词汇	满嘴酒气		die
+Alkoholfahne	Alkoholfahnen	课程基础词汇	满嘴酒气		die
 Deutschlandfahne	Deutschlandfahnen	课程基础词汇	德国国旗		die
 Rauchfahne	Rauchfahnen	课程与技术	烟羽		die
 Staubfahne	Staubfahnen	课程与技术	扬尘带		die
@@ -64884,7 +64884,7 @@ Mondgebirge	Mondgebirge	物理	月球山脉	Mondgebirges|Mondgebirgen	das
 Wolkengebirge	Wolkengebirge	课程基础词汇	层叠云山	Wolkengebirges|Wolkengebirgen	das
 Einstiegsgebot	Einstiegsgebote	课程基础词汇	起拍价	Einstiegsgebots|Einstiegsgebotes|Einstiegsgeboten	das
 Keuschheitsgebot	Keuschheitsgebote	课程基础词汇	贞洁戒律	Keuschheitsgebotes|Keuschheitsgebots|Keuschheitsgeboten	das
-Maskengebot	-	医学技术	口罩令	Maskengebots	das
+Maskengebot	Maskengebote	医学技术	口罩令	Maskengebots|Maskengebotes|Maskengeboten	das
 Mindestgebot	Mindestgebote	课程基础词汇	最低出价	Mindestgebots|Mindestgebotes|Mindestgeboten	das
 Rechtsfahrgebot	Rechtsfahrgebote	课程与技术	靠右行驶规定	Rechtsfahrgebots|Rechtsfahrgebotes|Rechtsfahrgeboten	das
 Schriftgebrauch	Schriftgebräuche	学术德语	文字使用	Schriftgebrauchs|Schriftgebrauches|Schriftgebräuchen	der
@@ -65816,7 +65816,7 @@ Ersatzhaltestelle	Ersatzhaltestellen	课程基础词汇	临时车站		die
 Straßenbahnhaltestelle	Straßenbahnhaltestellen	课程基础词汇	电车站		die
 Antikriegshaltung	Antikriegshaltungen	课程基础词汇	反战立场		die
 Geflügelhaltung	Geflügelhaltungen	课程基础词汇	家禽饲养		die
-Käfighaltung	-	课程基础词汇	笼养		die
+Käfighaltung	Käfighaltungen	课程基础词汇	笼养		die
 Massenhaltung	Massenhaltungen	课程基础词汇	集约化养殖		die
 Viehhaltung	Viehhaltungen	课程基础词汇	畜牧养殖		die
 Sklavenhaltung	Sklavenhaltungen	课程基础词汇	蓄奴		die
@@ -66093,7 +66093,7 @@ Arbeitslosenhilfe	-	课程基础词汇	失业救济		die
 Aufbauhilfe	Aufbauhilfen	课程基础词汇	重建援助		die
 Beihilfe	Beihilfen	课程基础词汇	补助金；帮助犯		die
 Dürrehilfe	Dürrehilfen	课程基础词汇	旱灾援助		die
-Fluchthilfe	-	课程基础词汇	协助出逃		die
+Fluchthilfe	Fluchthilfen	课程基础词汇	协助出逃		die
 Hausaufgabenhilfe	Hausaufgabenhilfen	课程基础词汇	作业辅导		die
 Kapitalhilfe	Kapitalhilfen	课程基础词汇	资本援助		die
 Nachhilfe	Nachhilfen	课程基础词汇	补习		die
@@ -67372,7 +67372,7 @@ Reiselust	-	课程与技术	旅游欲望		die
 Schaulust	-	课程与技术	看热闹的心理		die
 Unternehmungslust	-	课程与技术	进取心		die
 Kinderlähmung	Kinderlähmungen	医学技术	小儿麻痹症		die
-Querschnittlähmung	-	医学技术	截瘫		die
+Querschnittlähmung	Querschnittlähmungen	医学技术	截瘫		die
 Abduzenslähmung	Abduzenslähmungen	医学技术	展神经麻痹		die
 Halslänge	Halslängen	课程与技术	一个马颈的差距		die
 Nasenlänge	Nasenlängen	课程与技术	毫厘之差		die
@@ -67834,7 +67834,7 @@ Backmischung	Backmischungen	课程与技术	预拌粉		die
 Promenadenmischung	Promenadenmischungen	课程与技术	杂种狗		die
 Sprachmischung	Sprachmischungen	学术德语	语言混合		die
 Asylmissbrauch	Asylmissbräuche	课程与技术	滥用庇护制度	Asylmissbrauches|Asylmissbrauchs|Asylmissbräuchen	der
-Sozialmissbrauch	-	课程与技术	骗取社会福利	Sozialmissbrauchs|Sozialmissbrauches	der
+Sozialmissbrauch	Sozialmissbräuche	课程与技术	骗取社会福利	Sozialmissbrauchs|Sozialmissbrauches|Sozialmissbräuchen	der
 Bahnhofsmission	Bahnhofsmissionen	课程与技术	车站救助站		die
 Mondmission	Mondmissionen	课程与技术	登月任务		die
 Außendienstmitarbeiter	Außendienstmitarbeiter	课程与技术	外勤员工	Außendienstmitarbeiters|Außendienstmitarbeitern	der
@@ -68389,7 +68389,7 @@ Kopierpapier	Kopierpapiere	课程与技术	复印纸	Kopierpapieres|Kopierpapier
 Packpapier	Packpapiere	课程与技术	牛皮包装纸	Packpapieres|Packpapiers|Packpapieren	das
 Sandpapier	Sandpapiere	课程与技术	砂纸	Sandpapiers|Sandpapieres|Sandpapieren	das
 Toilettenpapier	Toilettenpapiere	课程与技术	卫生纸	Toilettenpapiers|Toilettenpapieres|Toilettenpapieren	das
-Transparentpapier	-	课程与技术	硫酸纸	Transparentpapiers	das
+Transparentpapier	Transparentpapiere	课程与技术	硫酸纸	Transparentpapiers|Transparentpapieres|Transparentpapieren	das
 Stanniolpapier	Stanniolpapiere	课程与技术	锡箔纸	Stanniolpapieres|Stanniolpapiers|Stanniolpapieren	das
 Zigarettenpapier	Zigarettenpapiere	课程与技术	卷烟纸	Zigarettenpapieres|Zigarettenpapiers|Zigarettenpapieren	das
 Steuerparadies	Steuerparadiese	课程与技术	避税天堂	Steuerparadieses|Steuerparadiesen	das
@@ -68429,7 +68429,7 @@ Gartenparty	Gartenpartys	课程与技术	花园聚会		die
 Grillparty	Grillpartys	课程与技术	烧烤聚会		die
 Geburtstagsparty	Geburtstagspartys	课程与技术	生日聚会		die
 Einweihungsparty	Einweihungspartys	课程与技术	乔迁聚会		die
-Cocktailparty	-	课程与技术	鸡尾酒会		die
+Cocktailparty	Cocktailpartys	课程与技术	鸡尾酒会		die
 Mottoparty	Mottopartys	课程与技术	主题派对		die
 Einkaufspassage	Einkaufspassagen	课程与技术	购物拱廊		die
 Zahnpasta	Zahnpasten	课程与技术	牙膏		die
@@ -68584,7 +68584,7 @@ Adeliepinguin	Adeliepinguine	课程与技术	阿德利企鹅	Adeliepinguins|Adel
 Felsenpinguin	Felsenpinguine	课程与技术	跳岩企鹅	Felsenpinguins|Felsenpinguinen	der
 Kronenpinguin	Kronenpinguine	课程与技术	凤冠企鹅	Kronenpinguins|Kronenpinguinen	der
 Zwergpinguin	Zwergpinguine	课程与技术	小企鹅	Zwergpinguins|Zwergpinguinen	der
-Rasierpinsel	Rasierpinsel	课程与技术	须刷	Rasierpinsels|Rasierpinseln	der
+Rasierpinsel	Rasierpinsel	课程与技术	剃须刷	Rasierpinsels|Rasierpinseln	der
 Backpinsel	Backpinsel	课程与技术	烘焙刷	Backpinsels|Backpinseln	der
 Schlepppinsel	Schlepppinsel	课程与技术	长毫画笔	Schlepppinsels|Schlepppinseln	der
 Einfaltspinsel	Einfaltspinsel	课程与技术	笨蛋	Einfaltspinsels|Einfaltspinseln	der
@@ -68805,7 +68805,7 @@ Theaterpädagoge	Theaterpädagogen	课程与技术	戏剧教育师		der
 Sprachheilpädagogik	-	课程与技术	言语矫治教育学		die
 Waldorfpädagogik	-	课程与技术	华德福教育		die
 Unpünktlichkeit	-	课程与技术	不守时		die
-Erbspüree	-	课程与技术	豌豆泥	Erbspürees	das
+Erbspüree	Erbspürees	课程与技术	豌豆泥		das
 Antiquark	Antiquarks	物理	反夸克		das
 Streichquartett	Streichquartette	课程与技术	弦乐四重奏	Streichquartetts|Streichquartettes|Streichquartetten	das
 Klavierquartett	Klavierquartette	课程与技术	钢琴四重奏	Klavierquartetts|Klavierquartettes|Klavierquartetten	das
@@ -69247,7 +69247,7 @@ Erdrotation	Erdrotationen	物理	地球自转		die
 Deckrotwein	Deckrotweine	课程基础词汇	调色用深红葡萄酒	Deckrotweins|Deckrotweines|Deckrotweinen	der
 Kohlroulade	Kohlrouladen	课程基础词汇	菜卷包肉		die
 Rinderroulade	Rinderrouladen	课程基础词汇	牛肉卷		die
-Rettungsroutine	-	编程	救援程序，恢复例程		die
+Rettungsroutine	Rettungsroutinen	编程	救援程序，恢复例程		die
 Pistenrowdy	Pistenrowdys	课程基础词汇	滑雪场上横冲直撞的人		der
 Verkehrsrowdy	Verkehrsrowdys	课程基础词汇	马路流氓		der
 Tagesrucksack	Tagesrucksäcke	课程基础词汇	日用小背包	Tagesrucksacks|Tagesrucksackes|Tagesrucksäcken	der
@@ -70226,7 +70226,7 @@ Sulfinsäure	Sulfinsäuren	材料科学	亚磺酸		die
 Terephthalsäure	-	材料科学	对苯二甲酸		die
 Valeriansäure	Valeriansäuren	材料科学	戊酸		die
 Weinsteinsäure	-	材料科学	酒石酸		die
-Zimtsäure	-	材料科学	肉桂酸		die
+Zimtsäure	Zimtsäuren	材料科学	肉桂酸		die
 Äpfelsäure	-	材料科学	苹果酸		die
 Äthansäure	-	材料科学	乙酸		die
 Bausünde	Bausünden	课程与技术	建筑败笔		die
@@ -70569,7 +70569,7 @@ Showtreppe	Showtreppen	课程与技术	舞台大台阶		die
 Rechtstreue	-	课程基础词汇	守法		die
 Standorttreue	-	课程基础词汇	固守原址		die
 Untreue	-	课程基础词汇	不忠；背信挪用		die
-Wintertriathlon	-	课程基础词汇	冬季铁人三项	Wintertriathlons	der
+Wintertriathlon	Wintertriathlons	课程基础词汇	冬季铁人三项		der
 Haupttribüne	Haupttribünen	课程与技术	主看台		die
 Pressetribüne	Pressetribünen	课程与技术	记者席		die
 Bombentrichter	Bombentrichter	课程与技术	弹坑	Bombentrichters|Bombentrichtern	der
@@ -70895,7 +70895,7 @@ Zinsverbot	Zinsverbote	课程基础词汇	利息禁令	Zinsverbotes|Zinsverbots|
 Zutrittsverbot	Zutrittsverbote	课程基础词汇	禁止入内	Zutrittsverbots|Zutrittsverbotes|Zutrittsverboten	das
 Benzinverbrauch	Benzinverbräuche	课程与技术	汽油消耗量	Benzinverbrauchs|Benzinverbrauches|Benzinverbräuchen	der
 Dieselverbrauch	Dieselverbräuche	课程与技术	柴油消耗量	Dieselverbrauchs|Dieselverbrauches|Dieselverbräuchen	der
-Erdgasverbrauch	-	电能技术	天然气消耗量	Erdgasverbrauchs|Erdgasverbrauches	der
+Erdgasverbrauch	Erdgasverbräuche	电能技术	天然气消耗量	Erdgasverbrauchs|Erdgasverbrauches|Erdgasverbräuchen	der
 Erdölverbrauch	Erdölverbräuche	电能技术	石油消耗量	Erdölverbrauchs|Erdölverbrauches|Erdölverbräuchen	der
 Gasverbrauch	Gasverbräuche	电能技术	燃气消耗量	Gasverbrauchs|Gasverbrauches|Gasverbräuchen	der
 Kalorienverbrauch	Kalorienverbräuche	医学技术	热量消耗	Kalorienverbrauchs|Kalorienverbrauches|Kalorienverbräuchen	der
@@ -72105,7 +72105,7 @@ Abandon	Abandons	课程基础词汇	委付；放弃权利		der
 Abartigkeit	Abartigkeiten	课程基础词汇	反常，变态		die
 Abbauwürdigkeit	-	课程与技术	矿藏的可开采性		die
 Abbeizmittel	Abbeizmittel	材料科学	脱漆剂	Abbeizmittels|Abbeizmitteln	das
-Abblendautomatik	-	课程与技术	自动变光装置		die
+Abblendautomatik	Abblendautomatiken	课程与技术	自动变光装置		die
 Abbrecher	Abbrecher	课程基础词汇	辍学者，中途退出者	Abbrechers|Abbrechern	der
 Abbreviatur	Abbreviaturen	课程基础词汇	缩写，缩略符号		die
 Abbruchbirne	Abbruchbirnen	课程与技术	拆房铁球		die
@@ -72387,7 +72387,6 @@ Anatas	Anatase	材料科学	锐钛矿	Anatasen	der
 Anbeter	Anbeter	课程基础词汇	崇拜者	Anbeters|Anbetern	der
 Anchorman	Anchormen	课程基础词汇	新闻主播	Anchormans	der
 Andalusit	Andalusite	材料科学	红柱石	Andalusits|Andalusiten	der
-Andersgläubige	-	课程基础词汇	信仰不同宗教的人		die
 Andragogik	-	学术德语	成人教育学		die
 Androgynie	-	课程基础词汇	雌雄同体气质		die
 Androhung	Androhungen	课程基础词汇	威胁，告诫		die
@@ -72821,7 +72820,6 @@ Brusthaar	Brusthaare	课程基础词汇	胸毛	Brusthaars|Brusthaares|Brusthaare
 Bruttoverdienst	Bruttoverdienste	课程基础词汇	税前收入	Bruttoverdiensts|Bruttoverdienstes|Bruttoverdiensten	der
 Bryologie	-	学术德语	苔藓学		die
 Brückenbauer	Brückenbauer	课程基础词汇	桥梁建造者；沟通者	Brückenbauers|Brückenbauern	der
-Brünette	-	课程基础词汇	深褐发女子		die
 Brünne	Brünnen	课程基础词汇	锁子甲		die
 Buchbesprechung	Buchbesprechungen	课程基础词汇	书评		die
 Buchbinderei	Buchbindereien	课程基础词汇	装订作坊		die
@@ -78793,10 +78791,6 @@ Heizwendel	Heizwendeln	物理	加热灯丝，电热丝		die
 Flüssigstickstoff	-	物理	液氮	Flüssigstickstoffes|Flüssigstickstoffs	der
 Dewargefäß	Dewargefäße	物理	杜瓦瓶，液氮保温瓶	Dewargefäßes|Dewargefäßen	das
 Krepppapier	Krepppapiere	课程基础词汇	皱纹纸	Krepppapieres|Krepppapiers|Krepppapieren	das
-Altgläubige	-	课程基础词汇	旧礼仪派信徒		die
-Alkoholkranke	-	医学技术	酒精依赖患者		die
-Handlungsreisende	-	课程基础词汇	推销员		die
-Forschungsreisende	-	课程基础词汇	探险考察者		die
 Umschaltverlust	Umschaltverluste	微电子	开关损耗	Umschaltverlustes|Umschaltverlusts|Umschaltverlusten	der
 Schallleistungspegel	Schallleistungspegel	物理	声功率级	Schallleistungspegels|Schallleistungspegeln	der
 Tonhöhenempfindung	Tonhöhenempfindungen	物理	音高感知		die
@@ -81285,7 +81279,7 @@ erwehren	-	课程基础词汇	抵御	erwehre|erwehrst|erwehrt|erwehrest|erwehret
 erwirken	-	课程基础词汇	设法取得	erwirke|erwirkst|erwirkt|erwirkest|erwirket|erwirkte|erwirktest|erwirkten|erwirktet|erwirk|erwirkend|erwirkende|erwirkenden|erwirkender|erwirkendes|erwirkendem|erwirkter|erwirktes|erwirktem	
 erwirtschaften	-	课程基础词汇	经营创收	erwirtschafte|erwirtschaftest|erwirtschaftet|erwirtschaftete|erwirtschaftetest|erwirtschafteten|erwirtschaftetet|erwirtschaftend|erwirtschaftende|erwirtschaftenden|erwirtschaftender|erwirtschaftendes|erwirtschaftendem|erwirtschafteter|erwirtschaftetes|erwirtschaftetem	
 erwürgen	-	课程基础词汇	掐死	erwürge|erwürgst|erwürgt|erwürgest|erwürget|erwürgte|erwürgtest|erwürgten|erwürgtet|erwürg|erwürgend|erwürgende|erwürgenden|erwürgender|erwürgendes|erwürgendem|erwürgter|erwürgtes|erwürgtem	
-erzeigen	-	课程基础词汇	表示给予	erzeige|erzeigst|erzeigt|erzeigest|erzeiget|erzeigte|erzeigtest|erzeigten|erzeigtet|erzeig|erzeigend|erzeigende|erzeigenden|erzeigender|erzeigendes|erzeigendem|erzeigter|erzeigtes|erzeigtem	
+erzeigen	-	课程基础词汇	表示，给予（敬意、恩惠等）	erzeige|erzeigst|erzeigt|erzeigest|erzeiget|erzeigte|erzeigtest|erzeigten|erzeigtet|erzeig|erzeigend|erzeigende|erzeigenden|erzeigender|erzeigendes|erzeigendem|erzeigter|erzeigtes|erzeigtem	
 erzürnen	-	课程基础词汇	激怒	erzürne|erzürnst|erzürnt|erzürnest|erzürnet|erzürnte|erzürntest|erzürnten|erzürntet|erzürn|erzürnend|erzürnende|erzürnenden|erzürnender|erzürnendes|erzürnendem|erzürnter|erzürntes|erzürntem	
 veralbern	-	课程基础词汇	戏弄	veralbere|veralbre|veralberst|veralbert|veralberte|veralbertest|veralberten|veralbertet|veralber|veralbernd|veralbernde|veralbernden|veralbernder|veralberndes|veralberndem|veralberter|veralbertes|veralbertem	
 verängstigen	-	课程基础词汇	使害怕	verängstige|verängstigst|verängstigt|verängstigest|verängstiget|verängstigte|verängstigtest|verängstigten|verängstigtet|verängstig|verängstigend|verängstigende|verängstigenden|verängstigender|verängstigendes|verängstigendem|verängstigter|verängstigtes|verängstigtem	
@@ -82390,9 +82384,15 @@ Geselchte	-	课程基础词汇	熏肉	Geselchten|Geselchtes	das
 Neugeborene	Neugeborenen	医学技术	新生儿	Neugeborenen|Neugeborenes	das
 Studieninteressierte	Studieninteressierten	学术德语	有意报读大学的人	Studieninteressierten|Studieninteressierter	der|die
 Vortragende	Vortragenden	学术德语	报告人	Vortragenden|Vortragender	der|die
+Handlungsreisende	Handlungsreisenden	课程基础词汇	推销员	Handlungsreisenden|Handlungsreisender	der|die
+Forschungsreisende	Forschungsreisenden	课程基础词汇	探险考察者	Forschungsreisenden|Forschungsreisender	der|die
 Europaabgeordnete	Europaabgeordneten	课程基础词汇	欧洲议会议员	Europaabgeordneten|Europaabgeordneter	der|die
 Hotelangestellte	Hotelangestellten	课程基础词汇	酒店员工	Hotelangestellten|Hotelangestellter	der|die
 Verwaltungsangestellte	Verwaltungsangestellten	课程基础词汇	行政职员	Verwaltungsangestellten|Verwaltungsangestellter	der|die
 Tatverdächtige	Tatverdächtigen	课程基础词汇	犯罪嫌疑人	Tatverdächtigen|Tatverdächtiger	der|die
 Stubenälteste	Stubenältesten	课程基础词汇	寝室长	Stubenältesten|Stubenältester	der|die
 Beschuldigte	Beschuldigten	课程基础词汇	被指控者，犯罪嫌疑人	Beschuldigten|Beschuldigter	der|die
+Andersgläubige	Andersgläubigen	课程基础词汇	信仰不同宗教的人	Andersgläubigen|Andersgläubiger	der|die
+Altgläubige	Altgläubigen	课程基础词汇	旧礼仪派信徒	Altgläubigen|Altgläubiger	der|die
+Alkoholkranke	Alkoholkranken	医学技术	酒精依赖患者	Alkoholkranken|Alkoholkranker	der|die
+Brünette	Brünetten	课程基础词汇	深褐发女子	Brünetten	die
