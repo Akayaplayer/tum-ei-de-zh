@@ -2058,7 +2058,7 @@ Eintrag	Einträge	线性代数	（矩阵）元素；条目，记录	Eintrags|Ein
 Matrixelement	Matrixelemente	线性代数	矩阵元素	Matrixelements|Matrixelementes	das
 Koeffizient	Koeffizienten	线性代数	系数		der
 Koeffizientenvergleich	Koeffizientenvergleiche	线性代数	比较系数	Koeffizientenvergleichs|Koeffizientenvergleiches	der
-Unbekannte	Unbekannten	线性代数	未知数；陌生人	Unbekannter|Unbekanntem	die|der
+Unbekannte	Unbekannten	线性代数	未知数（die）；陌生人（der，die）	Unbekannter|Unbekanntem	die|der
 Lösbarkeit	-	线性代数	可解性		die
 Unabhängigkeit	Unabhängigkeiten	线性代数	独立性，无关性		die
 Lineare Unabhängigkeit	-	线性代数	线性无关性	Linearen Unabhängigkeit|Linearer Unabhängigkeit|lineare Unabhängigkeit|lineare Unabhängigkeiten|linearen Unabhängigkeit|linearen Unabhängigkeiten|linearer Unabhängigkeit|linearer Unabhängigkeiten	die
@@ -3657,7 +3657,7 @@ Eichung	Eichungen	测量技术	检定，法定计量校验		die
 Auflösung	Auflösungen	测量技术	分辨率；解出；溶解；解散		die
 Empfindlichkeit	Empfindlichkeiten	测量技术	灵敏度（gegenüber：对……）；敏感，娇弱		die
 Genauigkeit	Genauigkeiten	测量技术	准确度，精度		die
-Präzision	Präzisionen	测量技术	精密度；精确		die
+Präzision	-	测量技术	精密度；精确		die
 Reproduzierbarkeit	-	测量技术	可重复性，再现性		die
 Linearitätsfehler	Linearitätsfehler	测量技术	线性误差	Linearitätsfehlers	der
 Offsetfehler	Offsetfehler	测量技术	失调误差，偏移误差	Offsetfehlers	der
@@ -4319,7 +4319,7 @@ Verbrauch	-	课程基础词汇	消耗	Verbrauchs|Verbrauches	der
 Verbraucher	Verbraucher	课程基础词汇	用电器，负载；消费者	Verbrauchers	der
 Verlust	Verluste	课程基础词汇	损耗；损失	Verlustes|Verlusts	der
 Vorgang	Vorgänge	课程基础词汇	过程；事件；（办公）卷宗	Vorgangs|Vorganges	der
-Vorrang	-	课程基础词汇	优先；优先通行权	Vorranges|Vorrangs	der
+Vorrang	-	课程基础词汇	优先；优先通行权（德国路口处多用 Vorfahrt）	Vorranges|Vorrangs	der
 Vorstellung	Vorstellungen	课程基础词汇	想象，概念；介绍；演出		die
 Zerfall	Zerfälle	课程基础词汇	衰变；分解	Zerfalls|Zerfalles	der
 Ziffernfolge	Ziffernfolgen	课程基础词汇	数字序列		die
@@ -7681,7 +7681,7 @@ Zugversuch	Zugversuche	材料科学	拉伸试验	Zugversuchs|Zugversuches	der
 Dehngrenze	Dehngrenzen	材料科学	规定塑性延伸强度，屈服极限		die
 Bruchdehnung	Bruchdehnungen	材料科学	断裂伸长率		die
 Querdehnung	Querdehnungen	材料科学	横向应变		die
-Stauchung	Stauchungen	材料科学	压缩应变，压缩；（关节）挫伤		die
+Stauchung	Stauchungen	材料科学	压缩应变，压缩；（关节、脊柱的）压缩性损伤，戳伤		die
 Verformbarkeit	-	材料科学	可变形性		die
 Steifigkeit	Steifigkeiten	材料科学	刚度		die
 Duktilität	-	材料科学	延展性，塑性		die
@@ -11530,8 +11530,8 @@ Forderung	Forderungen	学术德语	约束要求，设计条件要求		die
 Abkürzung	Abkürzungen	课程基础词汇	缩写简称		die
 Version	Versionen	编程	版本		die
 Konzept	Konzepte	学术德语	概念，方案；草稿	Konzepts	das
-Verständnis	-	课程基础词汇	理解	Verständnises	das
-Gedächtnis	Gedächtnisse	数字技术	（系统的）记忆性；记忆力，记忆	Gedächtnises	das
+Verständnis	-	课程基础词汇	理解	Verständnisses	das
+Gedächtnis	Gedächtnisse	数字技术	（系统的）记忆性；记忆力，记忆	Gedächtnisses	das
 Modus	Modi	计算机技术	工作模式	Moduses	der
 Muster	Muster	计算机技术	模式，样板；花纹，图案；样品；榜样	Musters	das
 Ausschnitt	Ausschnitte	学术德语	局部片段	Ausschnittes|Ausschnitts	der
@@ -11815,7 +11815,7 @@ MIMO-System	MIMO-Systeme	通信	多输入多输出多天线通信系统	MIMO-Sys
 Spreizspektrum	Spreizspektren	通信	扩频通信技术	Spreizspektrums	das
 weiche Entscheidung	-	通信	软判决译码（Soft-Decision）	weichen Entscheidung|weicher Entscheidung|Soft-Decision	die
 harte Entscheidung	-	通信	硬判决译码（Hard-Decision）	harten Entscheidung|harter Entscheidung|Hard-Decision	die
-Log-Likelihood-Verhältnis	Log-Likelihood-Verhältnisse	通信	对数似然比 LLR = ln(P(b=0|y)/P(b=1|y))	LLR|Log-Likelihood-Verhältnises	das
+Log-Likelihood-Verhältnis	Log-Likelihood-Verhältnisse	通信	对数似然比 LLR = ln(P(b=0|y)/P(b=1|y))	LLR|Log-Likelihood-Verhältnisses	das
 Kammfilter	Kammfilter	信号处理	梳状滤波器	Kammfilters	das
 Allpassfilter	Allpassfilter	信号处理	全通数字或模拟滤波器	Allpassfilters	das
 Wortlängeneffekt	Wortlängeneffekte	信号处理	有限字长效应	Wortlängeneffekts	der
@@ -15552,7 +15552,7 @@ Ausgangslage	Ausgangslagen	学术德语	初始情况		die
 Zwischenzustand	Zwischenzustände	数字技术	中间状态	Zwischenzustandes|Zwischenzustands|Zwischenzuständen	der
 Extremfall	Extremfälle	学术德语	极端情况	Extremfalls|Extremfalles|Extremfällen	der
 Idealfall	Idealfälle	学术德语	理想情况	Idealfalls|Idealfalles|Idealfällen	der
-Störfall	Störfälle	电能技术	（核电站等）故障，事故	Störfalls|Störfalles|Störfällen	der
+Störfall	Störfälle	电能技术	（核电站、化工厂等的）故障，事故	Störfalls|Störfalles|Störfällen	der
 Zweifelsfall	Zweifelsfälle	学术德语	有疑问的情况；im Zweifelsfall：拿不准时	Zweifelsfalls|Zweifelsfalles|Zweifelsfällen	der
 Anwendungsgebiet	Anwendungsgebiete	学术德语	应用领域	Anwendungsgebiets|Anwendungsgebietes|Anwendungsgebieten	das
 Einsatzgebiet	Einsatzgebiete	学术德语	应用领域，使用场合	Einsatzgebiets|Einsatzgebietes|Einsatzgebieten	das
@@ -15757,7 +15757,7 @@ Aufenthalt	Aufenthalte	学术德语	停留，逗留	Aufenthalts|Aufenthaltes|Auf
 Gehalt	Gehalte	材料科学	含量；das Gehalt（复数 Gehälter）：工资	Gehalts|Gehaltes|Gehalten|Gehälter|Gehältern	der|das
 Erhalt	-	学术德语	收到；保持	Erhaltes|Erhalts	der
 Schlag	Schläge	工程力学	撞击，击；触电；（心跳）搏动；中风；一份（饭菜）	Schlags|Schlages|Schlägen	der
-Aufschlag	Aufschläge	工程力学	落地撞击；附加值，加价；（网球）发球	Aufschlags|Aufschlages|Aufschlägen	der
+Aufschlag	Aufschläge	工程力学	落地撞击；加价，附加费；（网球）发球	Aufschlags|Aufschlages|Aufschlägen	der
 Anschlag	Anschläge	课程与技术	限位，止挡；按键；袭击；告示	Anschlags|Anschlages|Anschlägen	der
 Vorschlag	Vorschläge	学术德语	建议	Vorschlages|Vorschlags|Vorschlägen	der
 Zuschlag	Zuschläge	学术德语	附加量；附加费；中标	Zuschlages|Zuschlags|Zuschlägen	der
@@ -21782,7 +21782,7 @@ Schließfach	Schließfächer	课程基础词汇	储物柜，保险箱	Schließfa
 Schulfach	Schulfächer	课程基础词汇	学校科目	Schulfachs|Schulfaches|Schulfächern	das
 Studienfach	Studienfächer	课程基础词汇	学科专业	Studienfachs|Studienfaches|Studienfächern	das
 Unterrichtsfach	Unterrichtsfächer	课程基础词汇	授课科目	Unterrichtsfachs|Unterrichtsfaches|Unterrichtsfächern	das
-Durchsicht	Durchsichten	学术德语	审阅，过目；透视		die
+Durchsicht	Durchsichten	学术德语	审阅，过目；透过……看		die
 Nachsicht	-	课程基础词汇	宽容		die
 Zuversicht	Zuversichten	课程基础词汇	信心		die
 Umsicht	-	课程基础词汇	审慎		die
@@ -45451,7 +45451,7 @@ Prolog	Prologe	编程	序言，序幕；Prolog 语言	Prologes|Prologs|Prologen	
 Promenade	Promenaden	课程基础词汇	滨水步道		die
 Promi	Promis	课程基础词汇	名人		der
 Prominenz	Prominenzen	课程基础词汇	名流		die
-Promotion	Promotionen	课程与技术	博士学位授予，读博；促销，推广		die
+Promotion	Promotionen	课程与技术	博士学位授予，读博；促销，推广（该义复数为 Promotions）	Promotions	die
 Promovend	Promovenden	课程与技术	博士生		der
 Propaganda	-	课程基础词汇	宣传		die
 Propan	-	材料科学	丙烷	Propans	das
@@ -47419,7 +47419,7 @@ Zerrspiegel	Zerrspiegel	课程基础词汇	哈哈镜	Zerrspiegels|Zerrspiegeln	d
 Zerrüttung	Zerrüttungen	课程基础词汇	破裂瓦解		die
 Zerschlagung	Zerschlagungen	课程基础词汇	捣毁，拆分		die
 Zersetzung	Zersetzungen	材料科学	分解；瓦解		die
-Zerstreuung	Zerstreuungen	光子学	散射；驱散；消遣		die
+Zerstreuung	Zerstreuungen	光子学	（光线）发散；散射（现多用 Streuung）；驱散；消遣		die
 Zerstäuber	Zerstäuber	工程力学	雾化器	Zerstäubers|Zerstäubern	der
 Zerstörer	Zerstörer	课程基础词汇	驱逐舰；破坏者	Zerstörers|Zerstörern	der
 Zerstörung	Zerstörungen	学术德语	破坏		die
@@ -48307,7 +48307,7 @@ Schlichtheit	-	学术德语	质朴		die
 Schlichtung	Schlichtungen	课程基础词汇	调解		die
 Schlick	Schlicke	材料科学	海泥	Schlickes|Schlicks|Schlicken	der
 Schliere	Schlieren	光子学	纹影，条纹		die
-Schließung	Schließungen	课程与技术	关闭；（学校、企业的）停办；（合同的）缔结		die
+Schließung	Schließungen	课程与技术	关闭；（学校、企业的）停办；（合同、婚姻的）缔结		die
 Schlips	Schlipse	课程基础词汇	领带	Schlipses|Schlipsen	der
 Schlitzohr	Schlitzohren	课程基础词汇	狡猾的人	Schlitzohres|Schlitzohrs	das
 Schlosserei	Schlossereien	课程与技术	钳工车间		die
@@ -49747,7 +49747,7 @@ Wasserwerfer	Wasserwerfer	课程基础词汇	高压水炮车	Wasserwerfers|Wasse
 Granatwerfer	Granatwerfer	课程与技术	迫击炮	Granatwerfers|Granatwerfern	der
 Eisbrecher	Eisbrecher	课程与技术	破冰船；打破僵局的话题	Eisbrechers|Eisbrechern	der
 Streikbrecher	Streikbrecher	课程基础词汇	罢工时照常上工者	Streikbrechers|Streikbrechern	der
-Wellenbrecher	Wellenbrecher	课程与技术	防波堤；中流砥柱	Wellenbrechers|Wellenbrechern	der
+Wellenbrecher	Wellenbrecher	课程与技术	防波堤；（比喻）遏制蔓延的措施	Wellenbrechers|Wellenbrechern	der
 Tabubrecher	Tabubrecher	课程基础词汇	打破禁忌者	Tabubrechers|Tabubrechern	der
 Sperrbrecher	Sperrbrecher	课程与技术	扫雷突破船	Sperrbrechers|Sperrbrechern	der
 Bodenreform	Bodenreformen	课程基础词汇	土地改革		die
@@ -58816,7 +58816,7 @@ juristische Person	juristische Personen	课程基础词汇	法人	juristischen P
 natürliche Person	natürliche Personen	课程基础词汇	自然人	natürlichen Person|natürlichen Personen|natürlicher Person|natürlicher Personen	die
 natürliche Auslese	natürliche Auslesen	课程基础词汇	自然选择	natürlichen Auslese|natürlichen Auslesen|natürlicher Auslese|natürlicher Auslesen	die
 gesetzlicher Feiertag	gesetzliche Feiertage	课程基础词汇	法定节假日	gesetzliche Feiertag|gesetzlichem Feiertag|gesetzlichen Feiertag|gesetzlichen Feiertage|gesetzlichen Feiertagen|gesetzlichen Feiertages|gesetzlichen Feiertags|gesetzlicher Feiertage	der
-polizeiliches Führungszeugnis	polizeiliche Führungszeugnisse	课程基础词汇	无犯罪记录证明	polizeiliche Führungszeugnis|polizeilichem Führungszeugnis|polizeilichen Führungszeugnis|polizeilichen Führungszeugnisse|polizeilichen Führungszeugnissen|polizeilicher Führungszeugnisse	das
+polizeiliches Führungszeugnis	polizeiliche Führungszeugnisse	课程基础词汇	无犯罪记录证明	polizeiliche Führungszeugnis|polizeilichem Führungszeugnis|polizeilichen Führungszeugnis|polizeilichen Führungszeugnisse|polizeilichen Führungszeugnissen|polizeilichen Führungszeugnisses|polizeilicher Führungszeugnisse	das
 eidesstattliche Erklärung	eidesstattliche Erklärungen	课程与技术	代宣誓声明	eidesstattlichen Erklärung|eidesstattlichen Erklärungen|eidesstattlicher Erklärung|eidesstattlicher Erklärungen	die
 mündliche Prüfung	mündliche Prüfungen	课程与技术	口试	mündlichen Prüfung|mündlichen Prüfungen|mündlicher Prüfung|mündlicher Prüfungen	die
 schriftliche Prüfung	schriftliche Prüfungen	课程与技术	笔试	schriftlichen Prüfung|schriftlichen Prüfungen|schriftlicher Prüfung|schriftlicher Prüfungen	die
@@ -83252,7 +83252,7 @@ Lückenbüßer	Lückenbüßer	课程基础词汇	临时替补，凑数的人	Lü
 Maschinengewehr	Maschinengewehre	课程基础词汇	机枪	Maschinengewehrs|Maschinengewehres|Maschinengewehren	das
 Mundstück	Mundstücke	课程与技术	吹嘴，咬嘴；喷嘴口	Mundstückes|Mundstücks|Mundstücken	das
 Mutterplatine	Mutterplatinen	计算机技术	主板		die
-Raumklang	-	课程与技术	立体声，环绕声	Raumklangs|Raumklanges	der
+Raumklang	-	课程与技术	环绕声，空间音效	Raumklangs|Raumklanges	der
 Reibungspunkt	Reibungspunkte	课程基础词汇	摩擦点，争执点	Reibungspunkts|Reibungspunktes|Reibungspunkten	der
 Rohrleitung	Rohrleitungen	课程与技术	管道		die
 Schauplatz	Schauplätze	课程基础词汇	发生地，现场	Schauplatzes|Schauplätzen	der
